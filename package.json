@@ -1,5 +1,5 @@
 {
-  "name": "upwisebank-konten",
+  "name": "upwisecontents-production-skills",
   "private": true,
   "scripts": {
     "konten:audio": "node scripts/audio.mjs",
@@ -13,7 +13,8 @@
     "doctor": "node scripts/doctor.mjs",
     "smoke": "node scripts/smoke.mjs",
     "konten:mix": "node scripts/stickman/mix.mjs",
-    "setup:device": "npm ci --no-audit --no-fund && npm run test && npm run smoke"
+    "setup:device": "node scripts/device.mjs",
+    "konten:baru": "node scripts/episode.mjs"
   },
   "dependencies": {
     "@remotion/bundler": "^4.0.550",

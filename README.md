@@ -1,9 +1,20 @@
-# Studio video vertikal
+# Upwise Contents Production Skills
 
-Buka folder ini sebagai workspace Codex. Skill `setup-konten-video` dan `stickman-video` berada di .agents/skills. Baca AGENTS.md untuk batas penggunaan layanan, media dan kredit. Seluruh proses instalasi dan uji lokal berjalan tanpa HeyGen.
+Di Codex Desktop, gunakan workspace yang bisa ditulis. Cukup kirim pesan ini di chat.
 
-## Pasang di Windows
+> Jalankan https://github.com/john-upteam/upwisecontents-production-skills.git dan siapkan perangkat ini sampai siap menerima ZIP, avatar ID dan voice ID. Baca AGENTS.md repo dan kerjakan setup otomatis.
 
+Codex menangani terminal. Izinkan akses jaringan dan pemasangan aplikasi saat diminta. Setelah siap, lanjutkan di workspace yang sama dengan melampirkan ZIP dan menuliskan avatar ID serta voice ID. Untuk sesi baru buka folder repo atau sertakan lagi URL. Repo tidak memasang skill global.
+
+## Petunjuk untuk Codex
+
+Jika repo belum tersedia, clone ke subfolder kosong. Bila Git belum terpasang, gunakan pengelola paket resmi perangkat atau unduh snapshot sumber GitHub dari cabang main ke folder baru. Jangan menimpa folder proyek yang sudah ada. Baca [AGENTS.md](AGENTS.md) dan ikuti alur di sana.
+
+Di Windows jalankan `.\setup.cmd` dari akar repo. Peluncur memeriksa PowerShell 7, Git, Node.js, FFmpeg, ffprobe dan Chrome serta memasang alat yang belum tersedia melalui WinGet. Selanjutnya Codex memasang paket npm terkunci, menjalankan tes dan memeriksa render. Pengulangan pada instalasi yang sama hanya memeriksa kesiapan. Untuk uji lengkap ulang gunakan `node scripts/device.mjs --full`.
+
+Koneksi HeyGen melekat pada akun. Login atau otorisasi mungkin perlu dilakukan sekali di perangkat baru. Musik berizin boleh disimpan sekali di bahan/bgm-1.MP3 atau ditunjuk lewat variabel UPWISE_BGM. Keduanya tetap di luar Git. Jangan menaruh data sensitif di repo publik.
+
+### Panduan cadangan untuk Codex
 Jika belum terpasang, jalankan perintah berikut di PowerShell. Lewati paket yang sudah tersedia. Gunakan Node LTS 24 atau lebih baru, PowerShell 7, Chrome, FFmpeg dengan libx264 dan ffprobe.
 
 ```powershell
@@ -14,15 +25,14 @@ winget install -e --id Gyan.FFmpeg
 winget install -e --id Google.Chrome
 ```
 
-Buka terminal baru. Setelah repo privat tersedia, masuk ke GitHub dengan akun yang punya akses dan jalankan
+Buka terminal baru. Jika setup otomatis belum berjalan, Codex dapat menggunakan perintah berikut
 
 ```powershell
-git clone https://github.com/john-upteam/upwisebank-konten.git
-cd upwisebank-konten
+git clone https://github.com/john-upteam/upwisecontents-production-skills.git
+cd upwisecontents-production-skills
 npm.cmd run setup:device
 ```
 
-Jika memakai bundle sebelum push, ganti perintah clone dengan `git clone .\upwisebank-konten.bundle upwisebank-konten`. Origin dari bundle mengarah ke berkas lokal. Ganti dengan `git remote set-url origin https://github.com/john-upteam/upwisebank-konten.git` saat repo tersedia. Jika memakai ZIP, ekstrak dan jalankan setup dari folder yang berisi package.json.
 
 Setup menjalankan npm ci dari lockfile, tes, pemeriksaan alat, lalu render uji lokal. Perlu internet untuk registry npm. Render memakai Chrome lokal tanpa membuka profil pengguna. Jika Chrome berada di lokasi lain, isi `$env:REEL_CHROME` dengan path executable. Untuk diagnosis jalankan `npm.cmd run doctor`, `npm.cmd run test` dan `npm.cmd run smoke` secara terpisah.
 
@@ -89,5 +99,5 @@ npm.cmd run stickman:input -- -Id 2027-01-01-02-belanja -Zip exports/AGY-Stickma
 
 - [Explainer Video](https://github.com/doorlessai/explainer-video) memakai motion.js di vendor/explainer-video dan scripts/stickman beserta lisensi MIT. Snapshot mengikuti modul produksi lokal.
 - [Stickman Video Director](https://github.com/doorlessai/stickman-video-director/tree/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88) memakai modul dan adaptasi di config/stickman, termasuk lisensi MIT. Lihat [asal modul](config/stickman/README.md). Repo hulu penuh dan koleksi medianya tidak dibutuhkan. Tidak ada submodule atau symlink eksternal.
-- vendor/remotion-finance-50 berisi seluruh sumber dari remotion-finance-50-assets.zip dengan SHA-256 E5C41D0A290CB7569F15BEABAD3E20FCA2E2EEFE87B3012F9EC9CF4B5409CF29. Arsip tidak menyertakan lisensi distribusi. Simpan repo privat dan periksa hak penggunaan sebelum berbagi. Periksa juga lisensi Remotion untuk tim.
+- vendor/remotion-finance-50 berisi seluruh sumber dari remotion-finance-50-assets.zip dengan SHA-256 E5C41D0A290CB7569F15BEABAD3E20FCA2E2EEFE87B3012F9EC9CF4B5409CF29. Arsip tidak menyertakan lisensi distribusi. Ketersediaan kode di GitHub tidak memberikan lisensi tambahan. Periksa hak penggunaan sebelum menggunakan atau mendistribusikan ulang. Periksa juga lisensi Remotion untuk tim.
 - Git mengabaikan contents, bahan lokal, node_modules, kredensial dan hasil render. Pindahkan bahan episode secara terpisah lewat penyimpanan yang berizin. Data uji pilot hanya berupa JSON. Jangan menaruh token di kode, mapping atau URL Git.
