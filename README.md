@@ -32,6 +32,51 @@ Lanjutkan hingga MP4 final 9:16, 1080×1920, 30 fps dan periksa hasilnya.
 
 Jika membuka sesi baru, pilih folder repo agar Codex menemukan skill proyek. Perangkat baru mungkin meminta izin instalasi atau login HeyGen.
 
+## Cara memperbarui skill di perangkat lain
+
+Perubahan lokal belum otomatis tersedia di perangkat lain. Jalankan prompt pertama sekali setelah mengubah skill. Setelah Codex mengonfirmasi push berhasil, jalankan prompt kedua di setiap perangkat yang ingin diperbarui. Keduanya cukup dikirim lewat chat Codex.
+
+### 1. Perangkat utama — terbitkan perubahan
+
+Buka folder tempat Anda mengedit skill. Pada perangkat asal, folder kerja `konten` dan salinan Git di `konten/upwisebank-konten` terpisah.
+
+```text
+Terbitkan pembaruan skill yang baru saya buat ke cabang main di
+https://github.com/john-upteam/upwisecontents-production-skills.git
+
+Periksa folder sumber dan pastikan origin repo tujuan benar. Ambil info terbaru dari GitHub.
+Jika skill diedit di luar repo, bandingkan .agents/skills di kedua folder.
+Gabungkan hanya perubahan yang relevan beserta skrip dan dependensi yang dibutuhkan.
+Pertahankan penyesuaian untuk perangkat lain. Jangan menyalin seluruh proyek.
+Jika ada konflik atau perubahan yang asalnya tidak jelas, berhenti dan laporkan.
+Jalankan tes proyek dan uji render jika renderer berubah. Periksa diff sebelum commit.
+Repo ini publik. Jangan sertakan contents, media produksi, arsip, token atau data pribadi.
+Jika tes lulus, commit hanya perubahan terkait dan push tanpa force.
+Verifikasi commit di GitHub dan berikan hash singkatnya.
+```
+
+### 2. Perangkat lain — ambil versi terbaru
+
+Buka folder repo yang biasa dipakai untuk produksi. Anda bisa menyertakan hash dari perangkat utama untuk memeriksa apakah pembaruan sudah masuk.
+
+```text
+Perbarui skill dan proyek video di perangkat ini dari cabang main
+https://github.com/john-upteam/upwisecontents-production-skills.git
+
+Pastikan folder, origin dan cabang main benar. Periksa status Git dan ambil info terbaru.
+Jika ada perubahan lokal yang belum disimpan di Git, commit lokal yang belum terkirim,
+atau riwayat bercabang, berhenti dan jelaskan tanpa menimpa pekerjaan saya.
+Jika aman, jalankan git pull --ff-only origin main. Pertahankan contents dan bahan lokal.
+Jangan gunakan reset --hard, clean atau force. Jika folder berasal dari ZIP tanpa .git,
+clone ke folder baru, pertahankan folder lama dan beri tahu saya lokasi yang baru.
+Baca ulang AGENTS.md, README.md dan SKILL.md terbaru dari .agents/skills.
+Jalankan setup perangkat, tes proyek dan uji render lokal jika renderer berubah.
+Jangan gunakan kredit HeyGen. Cocokkan commit lokal dengan GitHub, lalu laporkan
+versi sebelum dan sesudah, perubahan skill serta hasil pemeriksaan.
+```
+
+Jika sesi lama masih memakai petunjuk sebelumnya, buka chat Codex baru di folder repo yang sudah diperbarui.
+
 ## Petunjuk untuk Codex
 
 Jika repo belum tersedia, clone ke subfolder kosong. Bila Git belum terpasang, gunakan pengelola paket resmi perangkat atau unduh snapshot sumber GitHub dari cabang main ke folder baru. Jangan menimpa folder proyek yang sudah ada. Baca [AGENTS.md](AGENTS.md) dan ikuti alur di sana.
