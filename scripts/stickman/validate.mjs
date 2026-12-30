@@ -1,3 +1,4 @@
+import {select} from './director.mjs'
 import fs from 'node:fs'
 import {pathToFileURL} from 'node:url'
 import catalog from '../../config/stickman/catalog.json' with {type:'json'}
@@ -6,6 +7,7 @@ const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b)
 const clean=t=>t.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'')
 const label=(s,n)=>typeof s==='string'&&s.trim().length>0&&s.length<=n&&!/[|\r\n]/.test(s)
 export function validate(book,manifest){
+ select(book)
  const b=book
  ok(b.schemaVersion===catalog.schemaVersion&&['1.0.0',catalog.version].includes(b.catalogVersion?.animations)&&b.mode==='plan-only','versi')
  ok(b.fps===30&&b.format?.width===1080&&b.format.height===1920&&b.duration>0&&b.duration<=600,'format/durasi')

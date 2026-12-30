@@ -7,7 +7,7 @@
     "konten:input": "pwsh -NoProfile -File scripts/input.ps1",
     "preview": "node scripts/preview.mjs",
     "konten:setup": "node scripts/konten.mjs",
-    "test": "node --test tests/konten.test.mjs tests/stickman-library.test.mjs tests/stickman-pilot.test.mjs tests/stickman-shopping.test.mjs tests/update.test.mjs",
+    "test": "node --test tests/konten.test.mjs tests/stickman-library.test.mjs tests/stickman-pilot.test.mjs tests/stickman-shopping.test.mjs tests/update.test.mjs tests/director.test.mjs",
     "stickman:input": "pwsh -NoProfile -File scripts/input-stickman.ps1",
     "stickman:mix": "node scripts/stickman/mix.mjs",
     "doctor": "node scripts/doctor.mjs",
@@ -15,7 +15,8 @@
     "konten:mix": "node scripts/stickman/mix.mjs",
     "setup:device": "node scripts/device.mjs",
     "konten:baru": "node scripts/episode.mjs",
-    "skill:update": "node scripts/update.mjs"
+    "skill:update": "node scripts/update.mjs",
+    "director": "node scripts/stickman/director.mjs"
   },
   "dependencies": {
     "@remotion/bundler": "^4.0.550",

@@ -17,6 +17,12 @@ const final=process.argv[3]==='--final'
 plan.production=final||process.argv[3]==='--avatar'
 const mapPath=path.join(dir,'input/mapping.json')
 const mapping=fs.existsSync(mapPath)?JSON.parse(fs.readFileSync(mapPath,'utf8').replace(/^\uFEFF/,'')):{}
+if(mapping.directorStyle){
+  const {deliver}=await import('./stickman/deliver.mjs')
+  if(!final)throw Error('Gunakan preview native sesuai work/director/plan.json dan panduan gaya.')
+  deliver(dir,mapping.directorStyle,plan.durationInFrames)
+  process.exit(0)
+}
 const useLibrary=mapping.stickmanLibrary===true
 const stereoEntry=mapping.template
 if(stereoEntry!==undefined&&!['DanaDarurat','KprMbt','DepositoP2P','Pesangon','Pendidikan','Kris'].includes(stereoEntry))throw Error('Template tidak dikenal')

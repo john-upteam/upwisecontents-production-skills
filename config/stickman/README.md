@@ -1,3 +1,5 @@
+Untuk integrasi native 25 gaya lihat [Director](../../DIRECTOR.md). Catatan berikut menjelaskan jalur Remotion klasik.
+
 # Integrasi stickman untuk Remotion
 
 Sumber [Stickman Video Director](https://github.com/doorlessai/stickman-video-director/tree/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88/skills/directing-stickman-videos) versi a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88. Lisensi MIT di LICENSE. b-style-portrait.mjs, b-word-cues.mjs, manifest B1 vertikal dan referensi B1 berasal dari versi itu. ik.mjs mengambil fungsi twoBoneIK dari scripts/b-code-motion-kit.mjs agar Remotion dapat memakainya tanpa dependensi Canvas untuk Node.

@@ -1,0 +1,30 @@
+{
+  "revision": "758c938b79fd0a03be614f926d134d12db1e76ef",
+  "styles": {
+    "A1": "Classic Black & White",
+    "A2": "Modern Pop",
+    "A3": "Prehistoric Cave",
+    "A4": "Cozy Storytelling",
+    "A5": "Historical Cartoon",
+    "A6": "Amber Noir",
+    "A7": "Rubber Hose Animation",
+    "A8": "Studio Ghibli",
+    "A9": "Voxel Sandbox",
+    "A10": "Paper Stop Motion",
+    "B1": "Minimal Line Art",
+    "B2": "Colorful Hand-Drawn",
+    "B3": "Retro TV",
+    "B4": "Survival Thriller",
+    "B5": "Avatar Explainer",
+    "B6": "Meme Story Animation",
+    "B7": "Pixel Theater",
+    "B8": "Greek Mythology",
+    "B9": "Whiteboard Animation",
+    "B10": "Slice of Life",
+    "B11": "Mind Games",
+    "B12": "Parallax Animation",
+    "B13": "Deadpan History",
+    "B14": "Day-by-Day Survival",
+    "B15": "Storybook Economics"
+  }
+}

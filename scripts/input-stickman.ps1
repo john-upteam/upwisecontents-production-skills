@@ -1,4 +1,4 @@
-param([Parameter(Mandatory)][string]$Id,[Parameter(Mandatory)][string]$Zip,[switch]$CheckOnly)
+param([Parameter(Mandatory)][string]$Id,[Parameter(Mandatory)][string]$Zip,[switch]$CheckOnly,[string]$Style)
 $ErrorActionPreference='Stop'
 node (Join-Path $PSScriptRoot 'update.mjs') --entry
 if($LASTEXITCODE -eq 42){
@@ -6,6 +6,8 @@ if($LASTEXITCODE -eq 42){
   exit $LASTEXITCODE
 }
 if($LASTEXITCODE -ne 0){throw 'Pemeriksaan versi gagal. ZIP belum diproses.'}
+node (Join-Path $PSScriptRoot 'stickman/director.mjs') sync
+if($LASTEXITCODE -ne 0){throw 'Periksa pembaruan DoorlessAI sebelum membaca ZIP.'}
 $source=(Resolve-Path -LiteralPath $Zip).Path
 Set-Location (Split-Path $PSScriptRoot)
 if($Id -cnotmatch '^\d{4}-\d\d-\d\d-\d\d-[a-z0-9]+(-[a-z0-9]+)*$'){throw 'ID tidak valid'}
@@ -34,6 +36,12 @@ try {
   @{book=$story;manifest=$manifest;srt=$parts[$srt]}|ConvertTo-Json -Depth 60 -Compress|node scripts/stickman/validate.mjs
   if($LASTEXITCODE){throw 'Perbaiki mapper AGY'}
  }elseif($story.catalogVersion.animations -ne '0.0.0-stub'){throw 'Versi katalog tidak dikenal'}
+ if(!$Style){$Style=$story.director.style}
+ if($Style){
+   $Style=$Style.ToUpperInvariant()
+   if(!$isLibrary -or $Style -cnotmatch '^(A([1-9]|10)|B([1-9]|1[0-5]))$' -or ($Style -eq 'B12' -and $story.duration -gt 120)){throw 'Periksa gaya, versi dan durasi'}
+   Write-Output "Director $Style"
+ }
  $components=(Get-Content config/remotion-assets.json -Raw|ConvertFrom-Json -AsHashtable).components
  $cursor=0
  $rows=foreach($sc in $story.scenes){
@@ -53,9 +61,11 @@ try {
  [IO.File]::Copy($source,"$base/input/assets.zip",$false)
  foreach($entry in $archive.Entries){[IO.Compression.ZipFileExtensions]::ExtractToFile($entry,"$base/input/$($entry.Name)",$false)}
  [IO.File]::WriteAllText("$base/work/normalized.md",$brief)
- @{version=1;stickmanLibrary=$isLibrary;avatar=@{voiceName=$story.voiceName;voiceId=$story.voiceId};components=@{}}|ConvertTo-Json -Depth 5|Set-Content "$base/input/mapping.json"
+ @{version=1;stickmanLibrary=$isLibrary;directorStyle=$Style;avatar=@{voiceName=$story.voiceName;voiceId=$story.voiceId};components=@{}}|ConvertTo-Json -Depth 5|Set-Content "$base/input/mapping.json"
 }finally{$archive.Dispose()}
 node scripts/konten.mjs $Id "$base/work/normalized.md" "$base/input/$srt"
 if($LASTEXITCODE){exit $LASTEXITCODE}
 node scripts/audio.mjs $Id --plan
+if($LASTEXITCODE){exit $LASTEXITCODE}
+if($Style){node scripts/stickman/director.mjs prepare $Id}
 exit $LASTEXITCODE

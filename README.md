@@ -177,6 +177,10 @@ ffprobe -v error -show_streams "contents/$id/output/final_video.mp4"
 
 Periksa sampel adegan sebelum final. Sesudahnya dengarkan VO, cek sinkronisasi bibir, keterbacaan teks dan batas awal/akhir. Renderer memilih work/mix-stereo.wav lalu work/master.wav jika mix belum dibuat. Sisakan ruang untuk frame JPEG di work. MP4 final tidak ditimpa.
 
+## DoorlessAI untuk ZIP stickman
+
+Baca [panduan Director](DIRECTOR.md). Setiap ZIP stickman memeriksa main repo produksi dan DoorlessAI sebelum impor. AGY lama tetap memakai Remotion. Sebutkan gaya di chat, misalnya "Gunakan B15", atau tambahkan `"director":{"style":"B15"}` di storyboard.json. Pemetaan A1–A10 dan B1–B15 beserta [kontrak praproduksi](exports/AGY-Stickman-v1.1.0/DIRECTOR.md) tersedia. Kode gaya memilih alur produksi sesuai mesin, termasuk langkah penyusunan adegan dan QA.
+
 ## Stickman
 
 Ikuti [skill stickman](.agents/skills/stickman-video/SKILL.md) dan [panduan AGY](exports/AGY-Stickman-v1.1.0/PANDUAN.md). Untuk memeriksa contoh tanpa menulis episode jalankan
@@ -188,6 +192,6 @@ npm.cmd run stickman:input -- -Id 2027-01-01-02-belanja -Zip exports/AGY-Stickma
 ## Portabilitas dan hak akses
 
 - [Explainer Video](https://github.com/doorlessai/explainer-video) memakai motion.js di vendor/explainer-video dan scripts/stickman beserta lisensi MIT. Snapshot mengikuti modul produksi lokal.
-- [Stickman Video Director](https://github.com/doorlessai/stickman-video-director/tree/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88) memakai modul dan adaptasi di config/stickman, termasuk lisensi MIT. Lihat [asal modul](config/stickman/README.md). Repo hulu penuh dan koleksi medianya tidak dibutuhkan. Tidak ada submodule atau symlink eksternal.
+- [Stickman Video Director](https://github.com/doorlessai/stickman-video-director/tree/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88) memakai modul dan adaptasi di config/stickman, termasuk lisensi MIT. Lihat [asal modul](config/stickman/README.md). Untuk jalur Director, lihat DIRECTOR.md dan kebutuhan referensi lokal. Tidak ada submodule atau symlink eksternal.
 - vendor/remotion-finance-50 berisi seluruh sumber dari remotion-finance-50-assets.zip dengan SHA-256 E5C41D0A290CB7569F15BEABAD3E20FCA2E2EEFE87B3012F9EC9CF4B5409CF29. Arsip tidak menyertakan lisensi distribusi. Ketersediaan kode di GitHub tidak memberikan lisensi tambahan. Periksa hak penggunaan sebelum menggunakan atau mendistribusikan ulang. Periksa juga lisensi Remotion untuk tim.
 - Git mengabaikan contents, bahan lokal, node_modules, kredensial dan hasil render. Pindahkan bahan episode secara terpisah lewat penyimpanan yang berizin. Data uji pilot hanya berupa JSON. Jangan menaruh token di kode, mapping atau URL Git.

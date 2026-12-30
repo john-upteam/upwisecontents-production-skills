@@ -18,3 +18,5 @@ Thumbs.db
 /bahan/
 *.pfx
 .npmrc
+!/exports/AGY-Director.zip
+!/exports/AGY-Stickman-v1.1.0/contoh-b15.zip
