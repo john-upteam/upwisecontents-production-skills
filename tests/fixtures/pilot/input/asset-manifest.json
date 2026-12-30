@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeSlug": "freelancer-tanpa-gaji-tetap",
+  "mode": "plan-only",
+  "summary": {
+    "libraryCount": 0,
+    "codeGraphicCount": 13,
+    "attachedCount": 0,
+    "newNeedCount": 3,
+    "availableCount": 0,
+    "plannedCount": 16,
+    "missingCount": 0
+  },
+  "codexImporterNotes": {
+    "legacyImporterCompatible": false,
+    "reason": "Importer Codex lama hanya membaca berkas datar (.md, .srt, broll-prompts.txt, broll-scene-XX.png) di root ZIP dan belum tentu mengenali storyboard.json, asset-manifest.json, atau aset berlapis.",
+    "requiredCodexAdaptations": [
+      "Tambahkan parser storyboard.json (schemaVersion 1.0.0) untuk membaca narrator, voiceId, cast, scenes, dan cue-triggered actions.",
+      "Tambahkan parser asset-manifest.json yang menghormati status availability (available/planned/missing) dan menolak render jika aset wajib belum available.",
+      "Daftarkan katalog animasi stickman terverifikasi ke catalogs/animations.json agar componentId dapat di-resolve.",
+      "Sesuaikan 7 komponen finansial Remotion (19, 07, 28, 20, 25, 22, 30) agar kontras dan terbaca di latar krem (#F2DEC4)."
+    ],
+    "optionalLegacyMediaZipNote": "Jika diperlukan uji sementara pada importer lama, buat ZIP media datar terpisah di luar ZIP utama tanpa mengubah proyek Codex."
+  },
+  "assets": [
+    {
+      "id": "bg-cream-lineart-canvas",
+      "category": "code_graphic",
+      "layer": "environment",
+      "availability": "planned",
+      "catalogId": null,
+      "relativePath": null,
+      "reusedInScenes": ["scene-01", "scene-02", "scene-03", "scene-04", "scene-05", "scene-06", "scene-07"],
+      "spec": "Kanvas 1080x1920 latar krem (#F2DEC4) dengan garis lantai/meja tipis navy (#1F3552) digambar lewat kode Remotion."
+    },
+    {
+      "id": "char-devlin-poses",
+      "category": "new_need",
+      "layer": "character",
+      "availability": "planned",
+      "catalogId": "characters.json#devlin",
+      "relativePath": "layers/char-devlin-poses.png",
+      "reusedInScenes": ["scene-01", "scene-02", "scene-03", "scene-04", "scene-05", "scene-06", "scene-07"],
+      "spec": "Lembar pose stickman orisinal Devlin (rambut pendek, dasi navy #1F3552, 6 pose berulang, latar transparan/krem bersih, tanpa teks). Dapat digambar sebagai SVG rig di Codex atau digenerate per layer saat mode generate-aset."
+    },
+    {
+      "id": "prop-desk-laptop-phone",
+      "category": "new_need",
+      "layer": "prop",
+      "availability": "planned",
+      "catalogId": null,
+      "relativePath": "layers/prop-desk-laptop-phone.png",
+      "reusedInScenes": ["scene-01", "scene-02"],
+      "spec": "Layer properti terpisah: meja kerja garis navy, laptop polos, dan ponsel notifikasi minimal tanpa teks terbaca."
+    },
+    {
+      "id": "prop-wallet-coin",
+      "category": "new_need",
+      "layer": "prop",
+      "availability": "planned",
+      "catalogId": null,
+      "relativePath": "layers/prop-wallet-coin.png",
+      "reusedInScenes": ["scene-01", "scene-04", "scene-06"],
+      "spec": "Layer properti terpisah: dompet garis navy terbalik dan koin aksen emas (#D99B52), tanpa latar belakang."
+    },
+    {
+      "id": "prop-lifestyle-calendar",
+      "category": "code_graphic",
+      "layer": "prop",
+      "availability": "planned",
+      "catalogId": null,
+      "relativePath": null,
+      "reusedInScenes": ["scene-03"],
+      "spec": "Ikon vektor minimal kantong belanja, gelas kopi, dan kalender halaman kosong digambar lewat SVG kode."
+    },
+    {
+      "id": "code-liquidity-vs-locked-boxes",
+      "category": "code_graphic",
+      "layer": "graphic",
+      "availability": "planned",
+      "catalogId": null,
+      "relativePath": null,
+      "reusedInScenes": ["scene-04", "scene-06"],
+      "spec": "Diagram SVG dua wadah: laci cair hijau sage (#6B7A5A) vs kotak terkunci emas (#D99B52)."
+    },
+    {
+      "id": "code-buffer-tank-valve",
+      "category": "code_graphic",
+      "layer": "graphic",
+      "availability": "planned",
+      "catalogId": null,
+      "relativePath": null,
+      "reusedInScenes": ["scene-05"],
+      "spec": "Diagram SVG tangki penampung dengan gelombang koin masuk dan katup berikon Tgl 1 menghasilkan aliran lurus emas."
+    },
+    {
+      "id": "code-split-prism-3way",
+      "category": "code_graphic",
+      "layer": "graphic",
+      "availability": "planned",
+      "catalogId": null,
+      "relativePath": null,
+      "reusedInScenes": ["scene-05"],
+      "spec": "Diagram SVG prisma pemilah memecah aliran koin ke 3 jalur (Hidup, Darurat Likuid, Investasi)."
+    },
+    {
+      "id": "code-liquidity-gauge-shield",
+      "category": "code_graphic",
+      "layer": "graphic",
+      "availability": "planned",
+      "catalogId": null,
+      "relativePath": null,
+      "reusedInScenes": ["scene-05"],
+      "spec": "Diagram SVG meteran cairan hijau sage (#6B7A5A) 0 -> 6-12 bulan dengan perisai emas (#D99B52)."
+    },
+    {
+      "id": "fin-asset-19-hook-card",
+      "category": "code_graphic",
+      "layer": "graphic",
+      "availability": "planned",
+      "catalogId": "financial-components.json#19",
+      "relativePath": null,
+      "reusedInScenes": ["scene-01"],
+      "spec": "Asset19HookCard (HTML) — status unverified di renderer Codex."
+    },
+    {
+      "id": "fin-asset-07-line-chart",
+      "category": "code_graphic",
+      "layer": "graphic",
+      "availability": "planned",
+      "catalogId": "financial-components.json#07",
+      "relativePath": null,
+      "reusedInScenes": ["scene-02"],
+      "spec": "Asset07LineChart (SVG) — status unverified di renderer Codex."
+    },
+    {
+      "id": "fin-asset-28-warning-strip",
+      "category": "code_graphic",
+      "layer": "graphic",
+      "availability": "planned",
+      "catalogId": "financial-components.json#28",
+      "relativePath": null,
+      "reusedInScenes": ["scene-03"],
+      "spec": "Asset28WarningStrip (SVG) — status unverified di renderer Codex."
+    },
+    {
+      "id": "fin-asset-20-quote-callout",
+      "category": "code_graphic",
+      "layer": "graphic",
+      "availability": "planned",
+      "catalogId": "financial-components.json#20",
+      "relativePath": null,
+      "reusedInScenes": ["scene-04"],
+      "spec": "Asset20QuoteCallout (HTML) — status unverified di renderer Codex."
+    },
+    {
+      "id": "fin-asset-25-side-by-side",
+      "category": "code_graphic",
+      "layer": "graphic",
+      "availability": "planned",
+      "catalogId": "financial-components.json#25",
+      "relativePath": null,
+      "reusedInScenes": ["scene-05"],
+      "spec": "Asset25SideBySideCard (HTML) — status unverified di renderer Codex."
+    },
+    {
+      "id": "fin-asset-22-checklist",
+      "category": "code_graphic",
+      "layer": "graphic",
+      "availability": "planned",
+      "catalogId": "financial-components.json#22",
+      "relativePath": null,
+      "reusedInScenes": ["scene-06"],
+      "spec": "Asset22Checklist (HTML) — status unverified di renderer Codex."
+    },
+    {
+      "id": "fin-asset-30-closing-cta",
+      "category": "code_graphic",
+      "layer": "graphic",
+      "availability": "planned",
+      "catalogId": "financial-components.json#30",
+      "relativePath": null,
+      "reusedInScenes": ["scene-07"],
+      "spec": "Asset30ClosingCta (HTML) — status unverified di renderer Codex."
+    }
+  ]
+}

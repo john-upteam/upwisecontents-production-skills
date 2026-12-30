@@ -1,0 +1,372 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeSlug": "belanja-impulsif",
+  "mode": "plan-only",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16"
+  },
+  "duration": 24,
+  "fps": 30,
+  "narrator": "sari-dewi",
+  "voiceName": "sari-dewi",
+  "voiceId": "8747b89fc93c4eada119e0fa6edb57cd",
+  "multiVoice": false,
+  "cast": [
+    {
+      "alias": "devlin",
+      "voiceId": "2176094a92fc4008a0aa6e981dae3d2f",
+      "voiceName": "sampel",
+      "speaks": false,
+      "role": "silent_companion"
+    },
+    {
+      "alias": "sari-dewi",
+      "voiceId": "8747b89fc93c4eada119e0fa6edb57cd",
+      "voiceName": "sari-dewi",
+      "speaks": true,
+      "role": "narrator"
+    },
+    {
+      "alias": "anya-geraldine",
+      "voiceId": "04f272957cc04779b67afd7a648e5783",
+      "voiceName": "Putri - Soft & Friendly",
+      "speaks": false,
+      "role": "silent_companion"
+    }
+  ],
+  "catalogVersion": {
+    "animations": "1.1.0"
+  },
+  "cues": [
+    {
+      "cueId": 1,
+      "start": 0,
+      "end": 3.9,
+      "speaker": "sari-dewi",
+      "text": "Lihat tumpukan paket ini. Semuanya benar-benar perlu?"
+    },
+    {
+      "cueId": 2,
+      "start": 4,
+      "end": 7.9,
+      "speaker": "sari-dewi",
+      "text": "Iseng scroll sebentar, tahu-tahu sudah bayar."
+    },
+    {
+      "cueId": 3,
+      "start": 8,
+      "end": 11.9,
+      "speaker": "sari-dewi",
+      "text": "Saat stres, rasa lega setelah belanja bisa cepat hilang."
+    },
+    {
+      "cueId": 4,
+      "start": 12,
+      "end": 15.9,
+      "speaker": "sari-dewi",
+      "text": "Buka feed teman, kok rasanya harus punya juga?"
+    },
+    {
+      "cueId": 5,
+      "start": 16,
+      "end": 19.9,
+      "speaker": "sari-dewi",
+      "text": "Ada promo sebentar, kita buru-buru ambil kartu."
+    },
+    {
+      "cueId": 6,
+      "start": 20,
+      "end": 23.9,
+      "speaker": "sari-dewi",
+      "text": "Langsung sikat? Cek dulu sisa uang bulan ini."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-01",
+      "start": 0,
+      "end": 4,
+      "cueIds": [
+        1
+      ],
+      "visibleCharacters": [
+        "devlin"
+      ],
+      "setting": {
+        "environmentId": "paper"
+      },
+      "actions": [
+        {
+          "componentId": "ST21",
+          "cueId": 1,
+          "triggerWord": "tumpukan",
+          "timeOffsetSec": 0.55,
+          "character": "devlin",
+          "labels": [
+            "Barang tak perlu"
+          ],
+          "values": [],
+          "startAction": "Paket dan tas menumpuk, tokoh panik memegang kepala"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "push"
+      },
+      "overlay": {
+        "tag": "BELANJA IMPULSIF",
+        "title": "Paket datang",
+        "subtitle": "perlu semuanya?",
+        "onScreenText": "Paket datang perlu semuanya?"
+      },
+      "financialComponent": {
+        "id": "19",
+        "name": "Asset19HookCard",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST21"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-02",
+      "start": 4,
+      "end": 8,
+      "cueIds": [
+        2
+      ],
+      "visibleCharacters": [
+        "sari-dewi"
+      ],
+      "setting": {
+        "environmentId": "home"
+      },
+      "actions": [
+        {
+          "componentId": "ST22",
+          "cueId": 2,
+          "triggerWord": "scroll",
+          "timeOffsetSec": 4.55,
+          "character": "sari-dewi",
+          "labels": [
+            "Check Out"
+          ],
+          "values": [],
+          "startAction": "Tokoh bosan menggulir tiga produk, mengetuk tombol dan menerima paket"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "static"
+      },
+      "overlay": {
+        "tag": "BELANJA IMPULSIF",
+        "title": "Lagi bosan,",
+        "subtitle": "jadi belanja?",
+        "onScreenText": "Lagi bosan, jadi belanja?"
+      },
+      "financialComponent": {
+        "id": "28",
+        "name": "Asset28WarningStrip",
+        "format": "SVG"
+      },
+      "assetRefs": [
+        "art-ST22"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-03",
+      "start": 8,
+      "end": 12,
+      "cueIds": [
+        3
+      ],
+      "visibleCharacters": [
+        "anya-geraldine"
+      ],
+      "setting": {
+        "environmentId": "office"
+      },
+      "actions": [
+        {
+          "componentId": "ST23",
+          "cueId": 3,
+          "triggerWord": "stres",
+          "timeOffsetSec": 8.55,
+          "character": "anya-geraldine",
+          "labels": [
+            "Pelarian stres"
+          ],
+          "values": [],
+          "startAction": "Troli terisi saat stres, hati lega sejenak lalu retak"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pan-left"
+      },
+      "overlay": {
+        "tag": "BELANJA IMPULSIF",
+        "title": "Belanja bikin",
+        "subtitle": "stres hilang?",
+        "onScreenText": "Belanja bikin stres hilang?"
+      },
+      "financialComponent": {
+        "id": "28",
+        "name": "Asset28WarningStrip",
+        "format": "SVG"
+      },
+      "assetRefs": [
+        "art-ST23"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-04",
+      "start": 12,
+      "end": 16,
+      "cueIds": [
+        4
+      ],
+      "visibleCharacters": [
+        "devlin"
+      ],
+      "setting": {
+        "environmentId": "city"
+      },
+      "actions": [
+        {
+          "componentId": "ST24",
+          "cueId": 4,
+          "triggerWord": "feed",
+          "timeOffsetSec": 12.55,
+          "character": "devlin",
+          "labels": [
+            "Tekanan sosial"
+          ],
+          "values": [],
+          "startAction": "Melihat barang di linimasa, merasa minder dan meraih tas"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pull"
+      },
+      "overlay": {
+        "tag": "BELANJA IMPULSIF",
+        "title": "Lihat teman,",
+        "subtitle": "jadi ikut ingin?",
+        "onScreenText": "Lihat teman, jadi ikut ingin?"
+      },
+      "financialComponent": {
+        "id": "20",
+        "name": "Asset20QuoteCallout",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST24"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-05",
+      "start": 16,
+      "end": 20,
+      "cueIds": [
+        5
+      ],
+      "visibleCharacters": [
+        "sari-dewi"
+      ],
+      "setting": {
+        "environmentId": "paper"
+      },
+      "actions": [
+        {
+          "componentId": "ST25",
+          "cueId": 5,
+          "triggerWord": "promo",
+          "timeOffsetSec": 16.55,
+          "character": "sari-dewi",
+          "labels": [
+            "PROMO KILAT"
+          ],
+          "values": [],
+          "startAction": "Berlari membawa kartu menuju tenda promo dan jam hitung mundur"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pan-right"
+      },
+      "overlay": {
+        "tag": "BELANJA IMPULSIF",
+        "title": "Waktu menipis,",
+        "subtitle": "harus beli?",
+        "onScreenText": "Waktu menipis, harus beli?"
+      },
+      "financialComponent": {
+        "id": "28",
+        "name": "Asset28WarningStrip",
+        "format": "SVG"
+      },
+      "assetRefs": [
+        "art-ST25"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-06",
+      "start": 20,
+      "end": 24,
+      "cueIds": [
+        6
+      ],
+      "visibleCharacters": [
+        "anya-geraldine"
+      ],
+      "setting": {
+        "environmentId": "home"
+      },
+      "actions": [
+        {
+          "componentId": "ST26",
+          "cueId": 6,
+          "triggerWord": "sikat",
+          "timeOffsetSec": 20.55,
+          "character": "anya-geraldine",
+          "labels": [
+            "Pos bulanan",
+            "Puas sesaat"
+          ],
+          "values": [],
+          "startAction": "Menyambar tas belanja, koin berjatuhan dan tabungan menyusut"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "static"
+      },
+      "overlay": {
+        "tag": "BELANJA IMPULSIF",
+        "title": "Senang sebentar,",
+        "subtitle": "tabungan menipis",
+        "onScreenText": "Senang sebentar, tabungan menipis"
+      },
+      "financialComponent": {
+        "id": "28",
+        "name": "Asset28WarningStrip",
+        "format": "SVG"
+      },
+      "assetRefs": [
+        "art-ST26"
+      ],
+      "status": "mapped"
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Stickman AGY"
+  short_description: "Impor ZIP AGY, periksa mapper, dan render Reel stickman"
+  default_prompt: "Gunakan $stickman-video untuk memeriksa ZIP AGY ini dan membuat video stickman sesuai izin produksi."

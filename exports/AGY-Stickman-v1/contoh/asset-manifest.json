@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeSlug": "uji-library",
+  "mode": "plan-only",
+  "assets": [
+    {
+      "id": "art-ST01",
+      "category": "code_graphic",
+      "catalogId": "ST01",
+      "reusedInScenes": [
+        "scene-01"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST03",
+      "category": "code_graphic",
+      "catalogId": "ST03",
+      "reusedInScenes": [
+        "scene-02"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST04",
+      "category": "code_graphic",
+      "catalogId": "ST04",
+      "reusedInScenes": [
+        "scene-03"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST07",
+      "category": "code_graphic",
+      "catalogId": "ST07",
+      "reusedInScenes": [
+        "scene-04"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST06",
+      "category": "code_graphic",
+      "catalogId": "ST06",
+      "reusedInScenes": [
+        "scene-05"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST05",
+      "category": "code_graphic",
+      "catalogId": "ST05",
+      "reusedInScenes": [
+        "scene-06"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST20",
+      "category": "code_graphic",
+      "catalogId": "ST20",
+      "reusedInScenes": [
+        "scene-07"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST16",
+      "category": "code_graphic",
+      "catalogId": "ST16",
+      "reusedInScenes": [
+        "scene-08"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST14",
+      "category": "code_graphic",
+      "catalogId": "ST14",
+      "reusedInScenes": [
+        "scene-09"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST17",
+      "category": "code_graphic",
+      "catalogId": "ST17",
+      "reusedInScenes": [
+        "scene-10"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST09",
+      "category": "code_graphic",
+      "catalogId": "ST09",
+      "reusedInScenes": [
+        "scene-11"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST10",
+      "category": "code_graphic",
+      "catalogId": "ST10",
+      "reusedInScenes": [
+        "scene-12"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST08",
+      "category": "code_graphic",
+      "catalogId": "ST08",
+      "reusedInScenes": [
+        "scene-13"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST11",
+      "category": "code_graphic",
+      "catalogId": "ST11",
+      "reusedInScenes": [
+        "scene-14"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST02",
+      "category": "code_graphic",
+      "catalogId": "ST02",
+      "reusedInScenes": [
+        "scene-15"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST12",
+      "category": "code_graphic",
+      "catalogId": "ST12",
+      "reusedInScenes": [
+        "scene-16"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST15",
+      "category": "code_graphic",
+      "catalogId": "ST15",
+      "reusedInScenes": [
+        "scene-17"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST19",
+      "category": "code_graphic",
+      "catalogId": "ST19",
+      "reusedInScenes": [
+        "scene-18"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST18",
+      "category": "code_graphic",
+      "catalogId": "ST18",
+      "reusedInScenes": [
+        "scene-19"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST13",
+      "category": "code_graphic",
+      "catalogId": "ST13",
+      "reusedInScenes": [
+        "scene-20"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    }
+  ]
+}

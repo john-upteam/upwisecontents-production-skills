@@ -1,0 +1,1145 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeSlug": "uji-library",
+  "mode": "plan-only",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16"
+  },
+  "duration": 60,
+  "fps": 30,
+  "narrator": "sari-dewi",
+  "voiceName": "sari-dewi",
+  "voiceId": "8747b89fc93c4eada119e0fa6edb57cd",
+  "multiVoice": false,
+  "cast": [
+    {
+      "alias": "devlin",
+      "voiceId": "2176094a92fc4008a0aa6e981dae3d2f",
+      "voiceName": "sampel",
+      "speaks": false,
+      "role": "silent_companion"
+    },
+    {
+      "alias": "sari-dewi",
+      "voiceId": "8747b89fc93c4eada119e0fa6edb57cd",
+      "voiceName": "sari-dewi",
+      "speaks": true,
+      "role": "narrator"
+    },
+    {
+      "alias": "anya-geraldine",
+      "voiceId": "04f272957cc04779b67afd7a648e5783",
+      "voiceName": "Putri - Soft & Friendly",
+      "speaks": false,
+      "role": "silent_companion"
+    }
+  ],
+  "catalogVersion": {
+    "animations": "1.0.0"
+  },
+  "cues": [
+    {
+      "cueId": 1,
+      "start": 0,
+      "end": 2.9,
+      "speaker": "sari-dewi",
+      "text": "Baru gajian, kok sudah habis?"
+    },
+    {
+      "cueId": 2,
+      "start": 3,
+      "end": 5.9,
+      "speaker": "sari-dewi",
+      "text": "Coba ingat pengeluaran kemarin."
+    },
+    {
+      "cueId": 3,
+      "start": 6,
+      "end": 8.9,
+      "speaker": "sari-dewi",
+      "text": "Catat pembayaran dari klien."
+    },
+    {
+      "cueId": 4,
+      "start": 9,
+      "end": 11.9,
+      "speaker": "sari-dewi",
+      "text": "Bandingkan pemasukan enam bulan."
+    },
+    {
+      "cueId": 5,
+      "start": 12,
+      "end": 14.9,
+      "speaker": "sari-dewi",
+      "text": "Saat proyek ramai, belanja ikut naik."
+    },
+    {
+      "cueId": 6,
+      "start": 15,
+      "end": 17.9,
+      "speaker": "sari-dewi",
+      "text": "Akhirnya dompet terasa ringan."
+    },
+    {
+      "cueId": 7,
+      "start": 18,
+      "end": 20.9,
+      "speaker": "sari-dewi",
+      "text": "Tagihan tetap datang setiap bulan."
+    },
+    {
+      "cueId": 8,
+      "start": 21,
+      "end": 23.9,
+      "speaker": "sari-dewi",
+      "text": "Coba bandingkan tiga pengeluaran ini."
+    },
+    {
+      "cueId": 9,
+      "start": 24,
+      "end": 26.9,
+      "speaker": "sari-dewi",
+      "text": "Kopi saja sembilan puluh ribu."
+    },
+    {
+      "cueId": 10,
+      "start": 27,
+      "end": 29.9,
+      "speaker": "sari-dewi",
+      "text": "Pilih nominal tetap atau persentase?"
+    },
+    {
+      "cueId": 11,
+      "start": 30,
+      "end": 32.9,
+      "speaker": "sari-dewi",
+      "text": "Tampung dulu, lalu transfer berkala."
+    },
+    {
+      "cueId": 12,
+      "start": 33,
+      "end": 35.9,
+      "speaker": "sari-dewi",
+      "text": "Saat dibayar, bagi ke tiga pos."
+    },
+    {
+      "cueId": 13,
+      "start": 36,
+      "end": 38.9,
+      "speaker": "sari-dewi",
+      "text": "Pisahkan kebutuhan dekat dan jauh."
+    },
+    {
+      "cueId": 14,
+      "start": 39,
+      "end": 41.9,
+      "speaker": "sari-dewi",
+      "text": "Misalnya enam sampai dua belas bulan."
+    },
+    {
+      "cueId": 15,
+      "start": 42,
+      "end": 44.9,
+      "speaker": "sari-dewi",
+      "text": "Sesuaikan dengan kebutuhan rutin."
+    },
+    {
+      "cueId": 16,
+      "start": 45,
+      "end": 47.9,
+      "speaker": "sari-dewi",
+      "text": "Arahkan surplus ke tujuan berikutnya."
+    },
+    {
+      "cueId": 17,
+      "start": 48,
+      "end": 50.9,
+      "speaker": "sari-dewi",
+      "text": "Catat, pisahkan, lalu evaluasi."
+    },
+    {
+      "cueId": 18,
+      "start": 51,
+      "end": 53.9,
+      "speaker": "sari-dewi",
+      "text": "Mulai dari satu pengeluaran hari ini."
+    },
+    {
+      "cueId": 19,
+      "start": 54,
+      "end": 56.9,
+      "speaker": "sari-dewi",
+      "text": "Rayakan kemajuan sekecil apa pun."
+    },
+    {
+      "cueId": 20,
+      "start": 57,
+      "end": 59.9,
+      "speaker": "sari-dewi",
+      "text": "Nominal atau persentase? Tulis pilihanmu."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-01",
+      "start": 0,
+      "end": 3,
+      "cueIds": [
+        1
+      ],
+      "visibleCharacters": [
+        "devlin"
+      ],
+      "setting": {
+        "environmentId": "paper"
+      },
+      "actions": [
+        {
+          "componentId": "ST01",
+          "cueId": 1,
+          "triggerWord": "Baru",
+          "timeOffsetSec": 0.06,
+          "character": "devlin",
+          "labels": [],
+          "values": [],
+          "startAction": "Menoleh, kaget, dan garis kejutan"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "static"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Uang habis",
+        "subtitle": "sebelum gajian?",
+        "onScreenText": "Uang habis sebelum gajian?"
+      },
+      "financialComponent": {
+        "id": "19",
+        "name": "Asset19HookCard",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST01"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-02",
+      "start": 3,
+      "end": 6,
+      "cueIds": [
+        2
+      ],
+      "visibleCharacters": [
+        "anya-geraldine"
+      ],
+      "setting": {
+        "environmentId": "office"
+      },
+      "actions": [
+        {
+          "componentId": "ST03",
+          "cueId": 2,
+          "triggerWord": "ingat",
+          "timeOffsetSec": 3.73,
+          "character": "anya-geraldine",
+          "labels": [],
+          "values": [],
+          "startAction": "Berpikir, tangan di dagu dan tanda tanya"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "push"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Mulai dari",
+        "subtitle": "catatan kecil",
+        "onScreenText": "Mulai dari catatan kecil"
+      },
+      "financialComponent": {
+        "id": "20",
+        "name": "Asset20QuoteCallout",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST03"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-03",
+      "start": 6,
+      "end": 9,
+      "cueIds": [
+        3
+      ],
+      "visibleCharacters": [
+        "sari-dewi"
+      ],
+      "setting": {
+        "environmentId": "home"
+      },
+      "actions": [
+        {
+          "componentId": "ST04",
+          "cueId": 3,
+          "triggerWord": "Catat",
+          "timeOffsetSec": 6.06,
+          "character": "sari-dewi",
+          "labels": [
+            "+ Proyek"
+          ],
+          "values": [],
+          "startAction": "Mengetik saat notifikasi pesanan masuk"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pull"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Pemasukan",
+        "subtitle": "bulan ini",
+        "onScreenText": "Pemasukan bulan ini"
+      },
+      "financialComponent": {
+        "id": "19",
+        "name": "Asset19HookCard",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST04"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-04",
+      "start": 9,
+      "end": 12,
+      "cueIds": [
+        4
+      ],
+      "visibleCharacters": [
+        "sari-dewi"
+      ],
+      "setting": {
+        "environmentId": "city"
+      },
+      "actions": [
+        {
+          "componentId": "ST07",
+          "cueId": 4,
+          "triggerWord": "Bandingkan",
+          "timeOffsetSec": 9.06,
+          "character": "sari-dewi",
+          "labels": [
+            "Ilustrasi 6 bulan"
+          ],
+          "values": [
+            3,
+            6,
+            4,
+            8,
+            3,
+            5
+          ],
+          "startAction": "Menunjuk grafik enam titik dari kiri ke kanan"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pan-left"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Penghasilan",
+        "subtitle": "bisa berubah",
+        "onScreenText": "Penghasilan bisa berubah"
+      },
+      "financialComponent": {
+        "id": "07",
+        "name": "Asset07LineChart",
+        "format": "SVG"
+      },
+      "assetRefs": [
+        "art-ST07"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-05",
+      "start": 12,
+      "end": 15,
+      "cueIds": [
+        5
+      ],
+      "visibleCharacters": [
+        "devlin"
+      ],
+      "setting": {
+        "environmentId": "paper"
+      },
+      "actions": [
+        {
+          "componentId": "ST06",
+          "cueId": 5,
+          "triggerWord": "belanja",
+          "timeOffsetSec": 13.41,
+          "character": "devlin",
+          "labels": [],
+          "values": [],
+          "startAction": "Berjalan dengan belanjaan lalu panik"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pan-right"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Belanja spontan",
+        "subtitle": "saat ramai",
+        "onScreenText": "Belanja spontan saat ramai"
+      },
+      "financialComponent": {
+        "id": "28",
+        "name": "Asset28WarningStrip",
+        "format": "SVG"
+      },
+      "assetRefs": [
+        "art-ST06"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-06",
+      "start": 15,
+      "end": 18,
+      "cueIds": [
+        6
+      ],
+      "visibleCharacters": [
+        "anya-geraldine"
+      ],
+      "setting": {
+        "environmentId": "office"
+      },
+      "actions": [
+        {
+          "componentId": "ST05",
+          "cueId": 6,
+          "triggerWord": "dompet",
+          "timeOffsetSec": 15.74,
+          "character": "anya-geraldine",
+          "labels": [],
+          "values": [],
+          "startAction": "Membalik dompet, koin jatuh dan menggelinding"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "static"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Dompet mulai",
+        "subtitle": "menipis",
+        "onScreenText": "Dompet mulai menipis"
+      },
+      "financialComponent": {
+        "id": "28",
+        "name": "Asset28WarningStrip",
+        "format": "SVG"
+      },
+      "assetRefs": [
+        "art-ST05"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-07",
+      "start": 18,
+      "end": 21,
+      "cueIds": [
+        7
+      ],
+      "visibleCharacters": [
+        "sari-dewi"
+      ],
+      "setting": {
+        "environmentId": "home"
+      },
+      "actions": [
+        {
+          "componentId": "ST20",
+          "cueId": 7,
+          "triggerWord": "Tagihan",
+          "timeOffsetSec": 18.06,
+          "character": "sari-dewi",
+          "labels": [
+            "Cek jatuh tempo"
+          ],
+          "values": [],
+          "startAction": "Panik dan tanda peringatan"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "push"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Waspadai",
+        "subtitle": "tagihan rutin",
+        "onScreenText": "Waspadai tagihan rutin"
+      },
+      "financialComponent": {
+        "id": "28",
+        "name": "Asset28WarningStrip",
+        "format": "SVG"
+      },
+      "assetRefs": [
+        "art-ST20"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-08",
+      "start": 21,
+      "end": 24,
+      "cueIds": [
+        8
+      ],
+      "visibleCharacters": [
+        "devlin"
+      ],
+      "setting": {
+        "environmentId": "city"
+      },
+      "actions": [
+        {
+          "componentId": "ST16",
+          "cueId": 8,
+          "triggerWord": "bandingkan",
+          "timeOffsetSec": 21.6,
+          "character": "devlin",
+          "labels": [
+            "Makan",
+            "Bus",
+            "Kopi"
+          ],
+          "values": [
+            450,
+            200,
+            90
+          ],
+          "startAction": "Membandingkan tiga nilai nonnegatif dari dasar nol"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pull"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Cek tiga pos",
+        "subtitle": "dalam ribuan",
+        "onScreenText": "Cek tiga pos dalam ribuan"
+      },
+      "financialComponent": {
+        "id": "08",
+        "name": "Asset08BarChart",
+        "format": "SVG"
+      },
+      "assetRefs": [
+        "art-ST16"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-09",
+      "start": 24,
+      "end": 27,
+      "cueIds": [
+        9
+      ],
+      "visibleCharacters": [
+        "anya-geraldine"
+      ],
+      "setting": {
+        "environmentId": "paper"
+      },
+      "actions": [
+        {
+          "componentId": "ST14",
+          "cueId": 9,
+          "triggerWord": "Kopi",
+          "timeOffsetSec": 24.06,
+          "character": "anya-geraldine",
+          "labels": [
+            "Rp90.000",
+            "per bulan"
+          ],
+          "values": [],
+          "startAction": "Menunjuk angka utama dan satuan"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pan-left"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Biaya kopi",
+        "subtitle": "dalam contoh",
+        "onScreenText": "Biaya kopi dalam contoh"
+      },
+      "financialComponent": {
+        "id": "01",
+        "name": "Asset01BigStatCard",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST14"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-10",
+      "start": 27,
+      "end": 30,
+      "cueIds": [
+        10
+      ],
+      "visibleCharacters": [
+        "devlin",
+        "sari-dewi"
+      ],
+      "setting": {
+        "environmentId": "office"
+      },
+      "actions": [
+        {
+          "componentId": "ST17",
+          "cueId": 10,
+          "triggerWord": "Pilih",
+          "timeOffsetSec": 27.06,
+          "character": "devlin",
+          "labels": [
+            "Nominal",
+            "Persentase"
+          ],
+          "values": [],
+          "startAction": "Dua tokoh menimbang dua pilihan, tetap satu narator"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pan-right"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Pilih cara",
+        "subtitle": "atur uang",
+        "onScreenText": "Pilih cara atur uang"
+      },
+      "financialComponent": {
+        "id": "26",
+        "name": "Asset26ProsConsCard",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST17"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-11",
+      "start": 30,
+      "end": 33,
+      "cueIds": [
+        11
+      ],
+      "visibleCharacters": [
+        "sari-dewi"
+      ],
+      "setting": {
+        "environmentId": "home"
+      },
+      "actions": [
+        {
+          "componentId": "ST09",
+          "cueId": 11,
+          "triggerWord": "lalu",
+          "timeOffsetSec": 31.14,
+          "character": "sari-dewi",
+          "labels": [
+            "Rekening",
+            "Gaji bulanan"
+          ],
+          "values": [],
+          "startAction": "Rekening penampung, katup dan gaji bulanan"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "static"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Cara pertama",
+        "subtitle": "beri diri gaji",
+        "onScreenText": "Cara pertama beri diri gaji"
+      },
+      "financialComponent": {
+        "id": "17",
+        "name": "Asset17FinancialBucket",
+        "format": "SVG"
+      },
+      "assetRefs": [
+        "art-ST09"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-12",
+      "start": 33,
+      "end": 36,
+      "cueIds": [
+        12
+      ],
+      "visibleCharacters": [
+        "anya-geraldine"
+      ],
+      "setting": {
+        "environmentId": "city"
+      },
+      "actions": [
+        {
+          "componentId": "ST10",
+          "cueId": 12,
+          "triggerWord": "bagi",
+          "timeOffsetSec": 33.96,
+          "character": "anya-geraldine",
+          "labels": [
+            "Hidup",
+            "Darurat",
+            "Tujuan"
+          ],
+          "values": [],
+          "startAction": "Membagi koin ke tiga tujuan"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "push"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Cara kedua",
+        "subtitle": "bagi langsung",
+        "onScreenText": "Cara kedua bagi langsung"
+      },
+      "financialComponent": {
+        "id": "25",
+        "name": "Asset25SideBySideCard",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST10"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-13",
+      "start": 36,
+      "end": 39,
+      "cueIds": [
+        13
+      ],
+      "visibleCharacters": [
+        "devlin"
+      ],
+      "setting": {
+        "environmentId": "paper"
+      },
+      "actions": [
+        {
+          "componentId": "ST08",
+          "cueId": 13,
+          "triggerWord": "kebutuhan",
+          "timeOffsetSec": 36.6,
+          "character": "devlin",
+          "labels": [
+            "Sekarang",
+            "Nanti"
+          ],
+          "values": [],
+          "startAction": "Memisahkan dua kotak lalu menunjuk alternatif"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pull"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Pisahkan dana",
+        "subtitle": "sesuai waktu",
+        "onScreenText": "Pisahkan dana sesuai waktu"
+      },
+      "financialComponent": {
+        "id": "25",
+        "name": "Asset25SideBySideCard",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST08"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-14",
+      "start": 39,
+      "end": 42,
+      "cueIds": [
+        14
+      ],
+      "visibleCharacters": [
+        "sari-dewi"
+      ],
+      "setting": {
+        "environmentId": "office"
+      },
+      "actions": [
+        {
+          "componentId": "ST11",
+          "cueId": 14,
+          "triggerWord": "enam",
+          "timeOffsetSec": 39.51,
+          "character": "sari-dewi",
+          "labels": [],
+          "values": [
+            6,
+            12
+          ],
+          "startAction": "Meteran cadangan dalam bulan biaya hidup, rentang ilustratif"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pan-left"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Siapkan",
+        "subtitle": "dana cadangan",
+        "onScreenText": "Siapkan dana cadangan"
+      },
+      "financialComponent": {
+        "id": "17",
+        "name": "Asset17FinancialBucket",
+        "format": "SVG"
+      },
+      "assetRefs": [
+        "art-ST11"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-15",
+      "start": 42,
+      "end": 45,
+      "cueIds": [
+        15
+      ],
+      "visibleCharacters": [
+        "sari-dewi"
+      ],
+      "setting": {
+        "environmentId": "home"
+      },
+      "actions": [
+        {
+          "componentId": "ST02",
+          "cueId": 15,
+          "triggerWord": "Sesuaikan",
+          "timeOffsetSec": 42.06,
+          "character": "sari-dewi",
+          "labels": [
+            "Biaya hidup"
+          ],
+          "values": [],
+          "startAction": "Menjelaskan sambil mengangkat tangan ke catatan"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pan-right"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Tujuan dana",
+        "subtitle": "cadangan",
+        "onScreenText": "Tujuan dana cadangan"
+      },
+      "financialComponent": {
+        "id": "20",
+        "name": "Asset20QuoteCallout",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST02"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-16",
+      "start": 45,
+      "end": 48,
+      "cueIds": [
+        16
+      ],
+      "visibleCharacters": [
+        "anya-geraldine"
+      ],
+      "setting": {
+        "environmentId": "city"
+      },
+      "actions": [
+        {
+          "componentId": "ST12",
+          "cueId": 16,
+          "triggerWord": "Arahkan",
+          "timeOffsetSec": 45.06,
+          "character": "anya-geraldine",
+          "labels": [
+            "Cadangan",
+            "Tujuan"
+          ],
+          "values": [],
+          "startAction": "Menabung koin dari kotak kiri ke kanan, gembok dan tunas"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "static"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Dana tersisa",
+        "subtitle": "punya tujuan",
+        "onScreenText": "Dana tersisa punya tujuan"
+      },
+      "financialComponent": {
+        "id": "22",
+        "name": "Asset22Checklist",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST12"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-17",
+      "start": 48,
+      "end": 51,
+      "cueIds": [
+        17
+      ],
+      "visibleCharacters": [
+        "devlin"
+      ],
+      "setting": {
+        "environmentId": "paper"
+      },
+      "actions": [
+        {
+          "componentId": "ST15",
+          "cueId": 17,
+          "triggerWord": "Catat",
+          "timeOffsetSec": 48.06,
+          "character": "devlin",
+          "labels": [
+            "Catat",
+            "Pisahkan",
+            "Evaluasi"
+          ],
+          "values": [],
+          "startAction": "Mencentang tiga langkah berurutan"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "push"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Cek sebelum",
+        "subtitle": "belanja",
+        "onScreenText": "Cek sebelum belanja"
+      },
+      "financialComponent": {
+        "id": "22",
+        "name": "Asset22Checklist",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST15"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-18",
+      "start": 51,
+      "end": 54,
+      "cueIds": [
+        18
+      ],
+      "visibleCharacters": [
+        "sari-dewi"
+      ],
+      "setting": {
+        "environmentId": "office"
+      },
+      "actions": [
+        {
+          "componentId": "ST19",
+          "cueId": 18,
+          "triggerWord": "Mulai",
+          "timeOffsetSec": 51.06,
+          "character": "sari-dewi",
+          "labels": [
+            "Langkah awal"
+          ],
+          "values": [],
+          "startAction": "Berjalan melewati penanda tujuan"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pull"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Mulai dari",
+        "subtitle": "langkah kecil",
+        "onScreenText": "Mulai dari langkah kecil"
+      },
+      "financialComponent": {
+        "id": "24",
+        "name": "Asset24StepTimeline",
+        "format": "SVG"
+      },
+      "assetRefs": [
+        "art-ST19"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-19",
+      "start": 54,
+      "end": 57,
+      "cueIds": [
+        19
+      ],
+      "visibleCharacters": [
+        "anya-geraldine"
+      ],
+      "setting": {
+        "environmentId": "home"
+      },
+      "actions": [
+        {
+          "componentId": "ST18",
+          "cueId": 19,
+          "triggerWord": "Rayakan",
+          "timeOffsetSec": 54.06,
+          "character": "anya-geraldine",
+          "labels": [
+            "Target tercapai"
+          ],
+          "values": [],
+          "startAction": "Melompat merayakan hasil dengan konfeti"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pan-left"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Ulangi",
+        "subtitle": "setiap bulan",
+        "onScreenText": "Ulangi setiap bulan"
+      },
+      "financialComponent": {
+        "id": "30",
+        "name": "Asset30ClosingCta",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST18"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "scene-20",
+      "start": 57,
+      "end": 60,
+      "cueIds": [
+        20
+      ],
+      "visibleCharacters": [
+        "devlin"
+      ],
+      "setting": {
+        "environmentId": "city"
+      },
+      "actions": [
+        {
+          "componentId": "ST13",
+          "cueId": 20,
+          "triggerWord": "Tulis",
+          "timeOffsetSec": 58.68,
+          "character": "devlin",
+          "labels": [
+            "Nominal",
+            "Persentase",
+            "Tulis pilihanmu"
+          ],
+          "values": [],
+          "startAction": "Menunjuk dua pilihan dan ajakan komentar"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "movement": "pan-right"
+      },
+      "overlay": {
+        "tag": "ILUSTRASI",
+        "title": "Kamu pilih",
+        "subtitle": "cara yang mana?",
+        "onScreenText": "Kamu pilih cara yang mana?"
+      },
+      "financialComponent": {
+        "id": "30",
+        "name": "Asset30ClosingCta",
+        "format": "HTML"
+      },
+      "assetRefs": [
+        "art-ST13"
+      ],
+      "status": "mapped"
+    }
+  ],
+  "unresolved": []
+}

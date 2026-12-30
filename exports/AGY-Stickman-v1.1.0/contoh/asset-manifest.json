@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeSlug": "belanja-impulsif",
+  "mode": "plan-only",
+  "assets": [
+    {
+      "id": "art-ST21",
+      "category": "code_graphic",
+      "catalogId": "ST21",
+      "reusedInScenes": [
+        "scene-01"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST22",
+      "category": "code_graphic",
+      "catalogId": "ST22",
+      "reusedInScenes": [
+        "scene-02"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST23",
+      "category": "code_graphic",
+      "catalogId": "ST23",
+      "reusedInScenes": [
+        "scene-03"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST24",
+      "category": "code_graphic",
+      "catalogId": "ST24",
+      "reusedInScenes": [
+        "scene-04"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST25",
+      "category": "code_graphic",
+      "catalogId": "ST25",
+      "reusedInScenes": [
+        "scene-05"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST26",
+      "category": "code_graphic",
+      "catalogId": "ST26",
+      "reusedInScenes": [
+        "scene-06"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    }
+  ]
+}

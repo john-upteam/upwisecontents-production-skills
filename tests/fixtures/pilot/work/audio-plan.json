@@ -1,0 +1,208 @@
+{
+  "voiceId": "8747b89fc93c4eada119e0fa6edb57cd",
+  "duration": 60,
+  "sampleRate": 48000,
+  "channels": 1,
+  "clips": [],
+  "cues": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 4.8,
+      "text": "Bulan ini ramai order, bulan depan sepi— gimana nabungnya?"
+    },
+    {
+      "id": 2,
+      "start": 5,
+      "end": 8.112,
+      "text": "Ini tantangan nyata buat freelancer, kreator,"
+    },
+    {
+      "id": 3,
+      "start": 8.112,
+      "end": 10.8,
+      "text": "dan pengusaha muda tanpa gaji bulanan tetap."
+    },
+    {
+      "id": 4,
+      "start": 11,
+      "end": 15.259,
+      "text": "Jebakannya klasik: pas proyek ramai gaya hidup ikut naik,"
+    },
+    {
+      "id": 5,
+      "start": 15.259,
+      "end": 16.8,
+      "text": "pas sepi langsung panik."
+    },
+    {
+      "id": 6,
+      "start": 17,
+      "end": 20.045,
+      "text": "Makanya alokasi kekayaanmu wajib membedakan"
+    },
+    {
+      "id": 7,
+      "start": 20.045,
+      "end": 22.8,
+      "text": "aset likuid cair dan aset jangka panjang."
+    },
+    {
+      "id": 8,
+      "start": 23,
+      "end": 27.8,
+      "text": "Nah, biasanya ada dua kubu strategi di luar sana."
+    },
+    {
+      "id": 9,
+      "start": 28,
+      "end": 31.975,
+      "text": "Pertama, tim gaji diri sendiri: semua duit masuk ditampung,"
+    },
+    {
+      "id": 10,
+      "start": 31.975,
+      "end": 34.2,
+      "text": "lalu transfer nominal tetap tiap bulan."
+    },
+    {
+      "id": 11,
+      "start": 34.25,
+      "end": 38.167,
+      "text": "Kedua, tim split persentase: tiap cair langsung dipecah"
+    },
+    {
+      "id": 12,
+      "start": 38.167,
+      "end": 41,
+      "text": "ke hidup, darurat, dan investasi."
+    },
+    {
+      "id": 13,
+      "start": 41.05,
+      "end": 44.895,
+      "text": "Apa pun metodenya, pertebal dulu aset likuid"
+    },
+    {
+      "id": 14,
+      "start": 44.895,
+      "end": 48.8,
+      "text": "minimal enam sampai dua belas bulan."
+    },
+    {
+      "id": 15,
+      "start": 49,
+      "end": 54.8,
+      "text": "Sisa surplus saat musim ramai baru dikunci di aset jangka panjang."
+    },
+    {
+      "id": 16,
+      "start": 55,
+      "end": 59.8,
+      "text": "Kamu tim gaji diri sendiri atau split persentase? Komen!"
+    }
+  ],
+  "missing": [],
+  "groups": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 4.8,
+      "text": "Bulan ini ramai order, bulan depan sepi— gimana nabungnya?",
+      "file": "input/assets/vo-master.wav",
+      "sourceStart": 0.08,
+      "sourceEnd": 4.135,
+      "tempo": 0.8447916666666667
+    },
+    {
+      "id": 2,
+      "start": 5,
+      "end": 10.8,
+      "text": "Ini tantangan nyata buat freelancer, kreator, dan pengusaha muda tanpa gaji bulanan tetap.",
+      "file": "input/assets/vo-master.wav",
+      "sourceStart": 4.135,
+      "sourceEnd": 9.629999999999999,
+      "tempo": 0.9474137931034483
+    },
+    {
+      "id": 3,
+      "start": 11,
+      "end": 16.8,
+      "text": "Jebakannya klasik: pas proyek ramai gaya hidup ikut naik, pas sepi langsung panik.",
+      "file": "input/assets/vo-master.wav",
+      "sourceStart": 9.72,
+      "sourceEnd": 15.09,
+      "tempo": 0.9258620689655173
+    },
+    {
+      "id": 4,
+      "start": 17,
+      "end": 22.8,
+      "text": "Makanya alokasi kekayaanmu wajib membedakan aset likuid cair dan aset jangka panjang.",
+      "file": "input/assets/vo-master.wav",
+      "sourceStart": 15.09,
+      "sourceEnd": 20.255000000000003,
+      "tempo": 0.8905172413793103
+    },
+    {
+      "id": 5,
+      "start": 23,
+      "end": 27.8,
+      "text": "Nah, biasanya ada dua kubu strategi di luar sana.",
+      "file": "input/assets/vo-master.wav",
+      "sourceStart": 20.255000000000003,
+      "sourceEnd": 23.87,
+      "tempo": 0.8
+    },
+    {
+      "id": 6,
+      "start": 28,
+      "end": 34.2,
+      "text": "Pertama, tim gaji diri sendiri: semua duit masuk ditampung, lalu transfer nominal tetap tiap bulan.",
+      "file": "input/assets/vo-master.wav",
+      "sourceStart": 23.87,
+      "sourceEnd": 30.48,
+      "tempo": 1.0661290322580645
+    },
+    {
+      "id": 7,
+      "start": 34.25,
+      "end": 41,
+      "text": "Kedua, tim split persentase: tiap cair langsung dipecah ke hidup, darurat, dan investasi.",
+      "file": "input/assets/vo-master.wav",
+      "sourceStart": 30.6,
+      "sourceEnd": 36.790000000000006,
+      "tempo": 0.917037037037037
+    },
+    {
+      "id": 8,
+      "start": 41.05,
+      "end": 48.8,
+      "text": "Apa pun metodenya, pertebal dulu aset likuid minimal enam sampai dua belas bulan.",
+      "file": "input/assets/vo-master.wav",
+      "sourceStart": 36.790000000000006,
+      "sourceEnd": 42.03,
+      "tempo": 0.8
+    },
+    {
+      "id": 9,
+      "start": 49,
+      "end": 54.8,
+      "text": "Sisa surplus saat musim ramai baru dikunci di aset jangka panjang.",
+      "file": "input/assets/vo-master.wav",
+      "sourceStart": 42.03,
+      "sourceEnd": 46.17,
+      "tempo": 0.8
+    },
+    {
+      "id": 10,
+      "start": 55,
+      "end": 59.8,
+      "text": "Kamu tim gaji diri sendiri atau split persentase? Komen!",
+      "file": "input/assets/vo-master.wav",
+      "sourceStart": 46.17,
+      "sourceEnd": 49.84375,
+      "tempo": 0.8
+    }
+  ]
+}

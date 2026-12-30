@@ -1,0 +1,499 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeSlug": "freelancer-tanpa-gaji-tetap",
+  "mode": "plan-only",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16"
+  },
+  "duration": 60,
+  "fps": 30,
+  "narrator": "sari-dewi",
+  "voiceName": "sari-dewi",
+  "voiceId": "8747b89fc93c4eada119e0fa6edb57cd",
+  "multiVoice": false,
+  "multiVoiceSupportRequired": false,
+  "cast": [
+    {
+      "alias": "sari-dewi",
+      "role": "narrator",
+      "speaks": true,
+      "voiceName": "sari-dewi",
+      "voiceId": "8747b89fc93c4eada119e0fa6edb57cd"
+    },
+    {
+      "alias": "devlin",
+      "role": "silent_companion",
+      "speaks": false,
+      "voiceName": "sampel",
+      "voiceId": "2176094a92fc4008a0aa6e981dae3d2f"
+    }
+  ],
+  "catalogVersion": {
+    "characters": "1.0.0",
+    "animations": "0.0.0-stub",
+    "financialComponents": "1.0.0-design-reference"
+  },
+  "style": {
+    "artStyle": "minimal line art, everyday situations, light humor",
+    "lineColor": "#1F3552",
+    "backgroundColor": "#F2DEC4",
+    "savingsAccentColor": "#6B7A5A",
+    "highlightAccentColor": "#D99B52",
+    "warningAccentColor": "#6E472B"
+  },
+  "cues": [
+    { "cueId": 1, "start": 0.0, "end": 4.8, "speaker": "sari-dewi", "text": "Bulan ini ramai order, bulan depan sepi— gimana nabungnya?" },
+    { "cueId": 2, "start": 5.0, "end": 7.9, "speaker": "sari-dewi", "text": "Ini tantangan nyata buat freelancer, kreator," },
+    { "cueId": 3, "start": 7.95, "end": 10.8, "speaker": "sari-dewi", "text": "dan pengusaha muda tanpa gaji bulanan tetap." },
+    { "cueId": 4, "start": 11.0, "end": 13.9, "speaker": "sari-dewi", "text": "Jebakannya klasik: pas proyek ramai gaya hidup ikut naik," },
+    { "cueId": 5, "start": 13.95, "end": 16.8, "speaker": "sari-dewi", "text": "pas sepi langsung panik." },
+    { "cueId": 6, "start": 17.0, "end": 19.9, "speaker": "sari-dewi", "text": "Makanya alokasi kekayaanmu wajib membedakan" },
+    { "cueId": 7, "start": 19.95, "end": 22.8, "speaker": "sari-dewi", "text": "aset likuid cair dan aset jangka panjang." },
+    { "cueId": 8, "start": 23.0, "end": 27.8, "speaker": "sari-dewi", "text": "Nah, biasanya ada dua kubu strategi di luar sana." },
+    { "cueId": 9, "start": 28.0, "end": 31.2, "speaker": "sari-dewi", "text": "Pertama, tim gaji diri sendiri: semua duit masuk ditampung," },
+    { "cueId": 10, "start": 31.25, "end": 34.2, "speaker": "sari-dewi", "text": "lalu transfer nominal tetap tiap bulan." },
+    { "cueId": 11, "start": 34.25, "end": 37.8, "speaker": "sari-dewi", "text": "Kedua, tim split persentase: tiap cair langsung dipecah" },
+    { "cueId": 12, "start": 37.85, "end": 41.0, "speaker": "sari-dewi", "text": "ke hidup, darurat, dan investasi." },
+    { "cueId": 13, "start": 41.05, "end": 44.9, "speaker": "sari-dewi", "text": "Apa pun metodenya, pertebal dulu aset likuid" },
+    { "cueId": 14, "start": 44.95, "end": 48.8, "speaker": "sari-dewi", "text": "minimal enam sampai dua belas bulan." },
+    { "cueId": 15, "start": 49.0, "end": 54.8, "speaker": "sari-dewi", "text": "Sisa surplus saat musim ramai baru dikunci di aset jangka panjang." },
+    { "cueId": 16, "start": 55.0, "end": 59.8, "speaker": "sari-dewi", "text": "Kamu tim gaji diri sendiri atau split persentase? Komen!" }
+  ],
+  "scenes": [
+    {
+      "id": "scene-01",
+      "start": 0.0,
+      "end": 5.0,
+      "cueIds": [1],
+      "visibleCharacters": ["devlin"],
+      "setting": {
+        "location": "Meja kerja minimal dengan laptop dan ponsel di ruang kerja rumahan",
+        "backgroundColor": "#F2DEC4",
+        "continuityNotes": "Devlin duduk di sisi kiri-tengah menghadap kanan-depan; skala badan 45% tinggi kanvas, menyisakan ruang atas dan bawah."
+      },
+      "actions": [
+        {
+          "character": "devlin",
+          "cueId": 1,
+          "triggerWord": "ramai",
+          "timeOffsetSec": 0.6,
+          "startAction": "Devlin mengetik cepat di laptop dengan senyum lega saat gelembung notifikasi order bermunculan di atas ponsel.",
+          "endAction": "Devlin menoleh ke ponsel dengan bahu rileks.",
+          "expression": "senang-lega",
+          "storyFunction": "Menunjukkan kondisi musim ramai proyek secara instan tanpa teks panjang.",
+          "componentId": null,
+          "status": "needs_implementation"
+        },
+        {
+          "character": "devlin",
+          "cueId": 1,
+          "triggerWord": "sepi",
+          "timeOffsetSec": 2.3,
+          "startAction": "Gelembung notifikasi berhenti mendadak; Devlin mengangkat dan membalik dompet kosong.",
+          "endAction": "Satu koin emas jatuh dari dompet ke meja dan menggelinding berhenti.",
+          "expression": "kaget-bingung",
+          "storyFunction": "Memvisualkan kontras ekstrem pemasukan freelancer dengan humor ringan.",
+          "componentId": null,
+          "status": "needs_implementation"
+        }
+      ],
+      "props": ["laptop-minimal", "smartphone-notif", "dompet-kosong", "koin-emas"],
+      "camera": {
+        "framing": "Medium shot meja kerja -> tight follow pada koin jatuh",
+        "movement": "Static -> Follow-Cam Coin Drop",
+        "eyeline": "Devlin melihat ke layar lalu turun mengikuti koin jatuh"
+      },
+      "overlay": {
+        "onScreenText": "Income Naik-Turun: Gimana Nabungnya?",
+        "safeZoneCompliant": true
+      },
+      "financialComponent": {
+        "id": "19",
+        "name": "Asset19HookCard",
+        "format": "HTML",
+        "status": "unverified"
+      },
+      "assetRefs": [
+        "bg-cream-lineart-canvas",
+        "char-devlin-poses",
+        "prop-desk-laptop-phone",
+        "prop-wallet-coin",
+        "fin-asset-19-hook-card"
+      ],
+      "status": "needs_implementation"
+    },
+    {
+      "id": "scene-02",
+      "start": 5.0,
+      "end": 11.0,
+      "cueIds": [2, 3],
+      "visibleCharacters": ["devlin"],
+      "setting": {
+        "location": "Meja kerja yang sama dengan papan dinding garis tipis di belakang",
+        "backgroundColor": "#F2DEC4",
+        "continuityNotes": "Pertahankan posisi meja dan skala Devlin dari scene-01; papan grafik muncul di belakang kanan atas."
+      },
+      "actions": [
+        {
+          "character": "devlin",
+          "cueId": 2,
+          "triggerWord": "freelancer",
+          "timeOffsetSec": 5.8,
+          "startAction": "Devlin berdiri dari kursi dan menunjuk kurva garis naik-turun di papan belakang.",
+          "endAction": "Devlin mengangkat kedua bahu dengan ekspresi pasrah humoris.",
+          "expression": "pasrah-humoris",
+          "storyFunction": "Mengaitkan karakter Devlin dengan realitas freelancer, kreator, dan pengusaha muda.",
+          "componentId": null,
+          "status": "needs_implementation"
+        }
+      ],
+      "props": ["laptop-minimal", "kurva-income-gelombang"],
+      "camera": {
+        "framing": "Medium wide shot",
+        "movement": "Slow Pan Left -> Right",
+        "eyeline": "Devlin melirik kurva naik-turun lalu ke penonton"
+      },
+      "overlay": {
+        "onScreenText": "Kurva Income Freelancer: Naik-Turun!",
+        "safeZoneCompliant": true
+      },
+      "financialComponent": {
+        "id": "07",
+        "name": "Asset07LineChart",
+        "format": "SVG",
+        "status": "unverified"
+      },
+      "assetRefs": [
+        "bg-cream-lineart-canvas",
+        "char-devlin-poses",
+        "prop-desk-laptop-phone",
+        "fin-asset-07-line-chart"
+      ],
+      "status": "needs_implementation"
+    },
+    {
+      "id": "scene-03",
+      "start": 11.0,
+      "end": 17.0,
+      "cueIds": [4, 5],
+      "visibleCharacters": ["devlin"],
+      "setting": {
+        "location": "Ruang transisi split halus: sisi kiri belanja santai, sisi kanan kalender sepi",
+        "backgroundColor": "#F2DEC4",
+        "continuityNotes": "Devlin berpindah langkah dari kiri ke kanan menjaga ukuran figur sama."
+      },
+      "actions": [
+        {
+          "character": "devlin",
+          "cueId": 4,
+          "triggerWord": "naik",
+          "timeOffsetSec": 12.6,
+          "startAction": "Devlin berjalan santai menenteng kantong belanja dan gelas kopi dengan langkah ringan.",
+          "endAction": "Ikon panah pengeluaran naik beraksen cokelat muncul di samping Devlin.",
+          "expression": "percaya-diri-berlebihan",
+          "storyFunction": "Menggambarkan lifestyle creep saat proyek ramai.",
+          "componentId": null,
+          "status": "needs_implementation"
+        },
+        {
+          "character": "devlin",
+          "cueId": 5,
+          "triggerWord": "panik",
+          "timeOffsetSec": 15.2,
+          "startAction": "Kalender dinding membalik halaman kosong; Devlin menjatuhkan kantong belanja dan memegang kepala.",
+          "endAction": "Garis keringat komik muncul di pelipis Devlin saat strip peringatan masuk.",
+          "expression": "panik-berkeringat",
+          "storyFunction": "Menegaskan konsekuensi langsung jika tidak memisahkan pos uang.",
+          "componentId": null,
+          "status": "needs_implementation"
+        }
+      ],
+      "props": ["kantong-belanja-kopi", "kalender-dinding"],
+      "camera": {
+        "framing": "Medium shot -> quick push-in saat panik",
+        "movement": "Quick Cut-In -> Pull-Back",
+        "eyeline": "Devlin menatap kalender kosong dengan mata melebar"
+      },
+      "overlay": {
+        "onScreenText": "Jebakan: Boros Saat Ramai, Panik Sepi",
+        "safeZoneCompliant": true
+      },
+      "financialComponent": {
+        "id": "28",
+        "name": "Asset28WarningStrip",
+        "format": "SVG",
+        "status": "unverified"
+      },
+      "assetRefs": [
+        "bg-cream-lineart-canvas",
+        "char-devlin-poses",
+        "prop-lifestyle-calendar",
+        "fin-asset-28-warning-strip"
+      ],
+      "status": "needs_implementation"
+    },
+    {
+      "id": "scene-04",
+      "start": 17.0,
+      "end": 28.0,
+      "cueIds": [6, 7, 8],
+      "visibleCharacters": ["devlin"],
+      "setting": {
+        "location": "Papan tulis konsep minimal dengan dua laci: cair (hijau sage) dan terkunci (emas)",
+        "backgroundColor": "#F2DEC4",
+        "continuityNotes": "Devlin berada di tengah bawah papan, menghadap kanan lalu menoleh dua arah untuk mengantar scene-05."
+      },
+      "actions": [
+        {
+          "character": "devlin",
+          "cueId": 7,
+          "triggerWord": "likuid",
+          "timeOffsetSec": 20.2,
+          "startAction": "Devlin menggeser koin ke laci kiri beraksen hijau sage (#6B7A5A) berlabel cair dan memisahkan kotak terkunci emas (#D99B52) di kanan.",
+          "endAction": "Devlin mengangguk mantap.",
+          "expression": "fokus-tenang",
+          "storyFunction": "Membedakan secara visual aset likuid cair dan aset jangka panjang.",
+          "componentId": null,
+          "status": "needs_implementation"
+        },
+        {
+          "character": "devlin",
+          "cueId": 8,
+          "triggerWord": "dua kubu",
+          "timeOffsetSec": 24.4,
+          "startAction": "Devlin merentangkan kedua tangan ke kiri dan kanan seperti membuka dua jalur strategi.",
+          "endAction": "Dua panah garis navy mengarah ke babak explainer berikutnya.",
+          "expression": "mengajak-diskusi",
+          "storyFunction": "Menjadi jembatan alami menuju perbandingan dua kubu strategi.",
+          "componentId": null,
+          "status": "needs_implementation"
+        }
+      ],
+      "props": ["koin-emas", "kotak-likuid-vs-terkunci"],
+      "camera": {
+        "framing": "Medium wide shot simetris",
+        "movement": "Slow Pan Right -> Left",
+        "eyeline": "Devlin melihat laci kiri, laci kanan, lalu lurus ke penonton"
+      },
+      "overlay": {
+        "onScreenText": "Pisahkan Aset Likuid & Jangka Panjang",
+        "safeZoneCompliant": true
+      },
+      "financialComponent": {
+        "id": "20",
+        "name": "Asset20QuoteCallout",
+        "format": "HTML",
+        "status": "unverified"
+      },
+      "assetRefs": [
+        "bg-cream-lineart-canvas",
+        "char-devlin-poses",
+        "prop-wallet-coin",
+        "code-liquidity-vs-locked-boxes",
+        "fin-asset-20-quote-callout"
+      ],
+      "status": "needs_implementation"
+    },
+    {
+      "id": "scene-05",
+      "start": 28.0,
+      "end": 49.0,
+      "cueIds": [9, 10, 11, 12, 13, 14],
+      "visibleCharacters": ["devlin"],
+      "setting": {
+        "location": "Kanvas explainer line-art 3 babak: Tangki Gaji Diri Sendiri (kiri), Prisma Split % (kanan), dan Meteran Aset Likuid 6-12 Bulan (bawah)",
+        "backgroundColor": "#F2DEC4",
+        "continuityNotes": "Devlin berukuran sedikit lebih kecil (30% tinggi) sebagai operator diagram agar grafik dan angka tetap dominan dan terbaca di ponsel."
+      },
+      "actions": [
+        {
+          "character": "devlin",
+          "cueId": 9,
+          "triggerWord": "ditampung",
+          "timeOffsetSec": 29.8,
+          "startAction": "Aliran koin bergelombang masuk ke tangki penampung utama; Devlin bersiap di samping katup berikon Tgl 1.",
+          "endAction": "Saat cue 10 menyebut 'nominal tetap', Devlin memutar katup Tgl 1 sehingga aliran keluar berubah lurus stabil berwarna emas (#D99B52).",
+          "expression": "sigap-rapi",
+          "storyFunction": "Menjelaskan mekanisme Tim Gaji Diri Sendiri secara visual dalam satu gerakan.",
+          "componentId": null,
+          "status": "needs_implementation"
+        },
+        {
+          "character": "devlin",
+          "cueId": 11,
+          "triggerWord": "dipecah",
+          "timeOffsetSec": 36.2,
+          "startAction": "Kamera whip-pan ke kanan; Devlin mengarahkan koin invoice jatuh menabrak prisma pemilah.",
+          "endAction": "Saat cue 12, prisma memecah 3 jalur garis ke kantong Hidup (navy), Darurat (hijau sage), dan Investasi (emas).",
+          "expression": "antusias",
+          "storyFunction": "Menjelaskan mekanisme Tim Split Persentase tanpa membebani teks.",
+          "componentId": null,
+          "status": "needs_implementation"
+        },
+        {
+          "character": "devlin",
+          "cueId": 13,
+          "triggerWord": "aset likuid",
+          "timeOffsetSec": 43.2,
+          "startAction": "Kamera zoom-out memperlihatkan kedua sistem mengalir turun ke satu meteran tangki aset likuid besar.",
+          "endAction": "Saat cue 14, cairan hijau sage (#6B7A5A) mengisi meteran dari 0 menuju 6-12 bulan sementara Devlin memasang perisai emas (#D99B52).",
+          "expression": "lega-yakin",
+          "storyFunction": "Menyatukan kesimpulan kedua kubu pada fondasi wajib aset likuid 6-12 bulan.",
+          "componentId": null,
+          "status": "needs_implementation"
+        }
+      ],
+      "props": ["tangki-penampung-katup-tgl1", "prisma-pemilah-3-jalur", "meteran-likuid-6-12-bulan", "perisai-emas"],
+      "camera": {
+        "framing": "Zoom-in kiri -> whip-pan kanan -> pull-back penuh",
+        "movement": "Virtual Follow-Cam + Whip-Pan + Zoom-Out",
+        "eyeline": "Devlin mengikuti aliran koin dari tangki, prisma, hingga meteran likuid"
+      },
+      "overlay": {
+        "onScreenText": "2 Sistem -> Fondasi Likuid 6–12 Bln!",
+        "safeZoneCompliant": true
+      },
+      "financialComponent": {
+        "id": "25",
+        "name": "Asset25SideBySideCard",
+        "format": "HTML",
+        "status": "unverified"
+      },
+      "assetRefs": [
+        "bg-cream-lineart-canvas",
+        "char-devlin-poses",
+        "code-buffer-tank-valve",
+        "code-split-prism-3way",
+        "code-liquidity-gauge-shield",
+        "fin-asset-25-side-by-side"
+      ],
+      "status": "needs_implementation"
+    },
+    {
+      "id": "scene-06",
+      "start": 49.0,
+      "end": 55.0,
+      "cueIds": [15],
+      "visibleCharacters": ["devlin"],
+      "setting": {
+        "location": "Sudut kanan kanvas: tangki likuid sudah penuh di kiri, kotak investasi jangka panjang bertunas di kanan",
+        "backgroundColor": "#F2DEC4",
+        "continuityNotes": "Melanjutkan tangki penuh dari scene-05 agar transisi kausal terasa mulus."
+      },
+      "actions": [
+        {
+          "character": "devlin",
+          "cueId": 15,
+          "triggerWord": "surplus",
+          "timeOffsetSec": 49.8,
+          "startAction": "Koin surplus meluap rapi dari atas tangki likuid yang sudah penuh; Devlin menangkap dan memasukkannya ke kotak aset jangka panjang.",
+          "endAction": "Kotak mengunci halus dengan aksen emas dan tunas hijau sage muncul.",
+          "expression": "tenang-puas",
+          "storyFunction": "Menegaskan urutan prioritas: isi likuid dulu baru kunci surplus jangka panjang.",
+          "componentId": null,
+          "status": "needs_implementation"
+        }
+      ],
+      "props": ["koin-emas", "kotak-likuid-vs-terkunci"],
+      "camera": {
+        "framing": "Medium shot sedikit melebar",
+        "movement": "Subtle Zoom Out (Pull-Back)",
+        "eyeline": "Devlin menatap kotak jangka panjang lalu tersenyum ke penonton"
+      },
+      "overlay": {
+        "onScreenText": "Surplus Ramai -> Aset Jangka Panjang",
+        "safeZoneCompliant": true
+      },
+      "financialComponent": {
+        "id": "22",
+        "name": "Asset22Checklist",
+        "format": "HTML",
+        "status": "unverified"
+      },
+      "assetRefs": [
+        "bg-cream-lineart-canvas",
+        "char-devlin-poses",
+        "prop-wallet-coin",
+        "code-liquidity-vs-locked-boxes",
+        "fin-asset-22-checklist"
+      ],
+      "status": "needs_implementation"
+    },
+    {
+      "id": "scene-07",
+      "start": 55.0,
+      "end": 60.0,
+      "cueIds": [16],
+      "visibleCharacters": ["devlin"],
+      "setting": {
+        "location": "Latar krem bersih dengan dua ikon kubu kecil di kiri dan kanan atas bahu Devlin",
+        "backgroundColor": "#F2DEC4",
+        "continuityNotes": "Devlin berdiri di tengah atas area aman agar sepertiga bawah bebas untuk kartu CTA dan subtitle."
+      },
+      "actions": [
+        {
+          "character": "devlin",
+          "cueId": 16,
+          "triggerWord": "Komen",
+          "timeOffsetSec": 58.6,
+          "startAction": "Devlin menunjuk ikon kubu kiri lalu kanan secara bergantian.",
+          "endAction": "Devlin menunjuk ke bawah arah kolom komentar sambil tersenyum ramah.",
+          "expression": "ramah-mengajak",
+          "storyFunction": "Mendorong interaksi komentar tanpa mengganggu zona UI Reels.",
+          "componentId": null,
+          "status": "needs_implementation"
+        }
+      ],
+      "props": [],
+      "camera": {
+        "framing": "Medium close-up aman UI Reels",
+        "movement": "Static Medium Framing",
+        "eyeline": "Devlin menatap lurus ke penonton"
+      },
+      "overlay": {
+        "onScreenText": "Tim Gaji Sendiri atau Split %? Komen!",
+        "safeZoneCompliant": true
+      },
+      "financialComponent": {
+        "id": "30",
+        "name": "Asset30ClosingCta",
+        "format": "HTML",
+        "status": "unverified"
+      },
+      "assetRefs": [
+        "bg-cream-lineart-canvas",
+        "char-devlin-poses",
+        "fin-asset-30-closing-cta"
+      ],
+      "status": "needs_implementation"
+    }
+  ],
+  "unresolved": [
+    {
+      "type": "codex_animation_catalog",
+      "need": "Katalog animasi stickman terverifikasi dari Codex (catalogs/animations.json)",
+      "reason": "Katalog animasi Codex belum tersedia di workspace; seluruh aksi karakter memakai componentId=null.",
+      "status": "needs_implementation"
+    },
+    {
+      "type": "stickman_character_rig",
+      "need": "Komponen/rig stickman orisinal 'devlin' (rambut pendek, dasi navy, 6 pose berulang + ekspresi wajah)",
+      "reason": "Belum ada implementasi renderer stickman di Codex.",
+      "status": "needs_implementation"
+    },
+    {
+      "type": "code_drawn_explainer_diagrams",
+      "need": "Komponen SVG/Remotion untuk Tangki Buffer + Katup Tgl 1, Prisma Pemilah 3 Jalur, Meteran Aset Likuid 6-12 Bulan, dan Kotak Likuid vs Terkunci",
+      "reason": "Belum terverifikasi di renderer Codex.",
+      "status": "needs_implementation"
+    },
+    {
+      "type": "financial_components_verification",
+      "need": "Verifikasi tema latar krem (#F2DEC4) untuk Asset19HookCard, Asset07LineChart, Asset28WarningStrip, Asset20QuoteCallout, Asset25SideBySideCard, Asset22Checklist, Asset30ClosingCta",
+      "reason": "Komponen finansial baru berstatus referensi desain (unverified) di renderer Codex.",
+      "status": "unverified"
+    }
+  ]
+}

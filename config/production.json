@@ -1,0 +1,21 @@
+{
+  "wordsPerMinute": 130,
+  "avatarWordsPerSixSeconds": 13,
+  "subtitleWords": 3,
+  "voiceId": "2176094a92fc4008a0aa6e981dae3d2f",
+  "defaultLook": "a0c33c2505f5481399e0559cb0146f87",
+  "looks": {
+    "f22232767b4f456c875ab080fd3e8044": {"aspect":"16:9","center":0.5,"zoom":1,"headroom":0,"name":"Devlin"},
+    "efc42a384f75414eaaa31dd03b79c087": {"aspect":"9:16","center":0.5,"zoom":1,"headroom":0,"name":"Professional in white shirt"},
+    "9853d88119104149b94b6b809cefad19": {"aspect":"9:16","center":0.5,"zoom":1,"headroom":0,"name":"Devlin"},
+    "82f48c782bf44f568787fc16abc0c820": {"aspect":"9:16","center":0.5,"zoom":1,"headroom":0,"name":"Devlin"},
+    "7e48586ce6c84f6dbc3be891974c6309": {"aspect":"16:9","center":0.5,"zoom":1,"headroom":0,"name":"Devlin"},
+    "a40822ca53834ee1898603fcbbb0396a": {"aspect":"16:9","center":0.5,"zoom":1,"headroom":0,"name":"Devlin"},
+    "c77b59106b967e96bb4633a99e6d8545": {"aspect":"9:16","center":0.5,"zoom":1,"headroom":0,"name":"anya-geraldine"},
+    "588b17657289f6c24075d3f8eeb210c4": {"aspect":"9:16","center":0.5,"zoom":1,"headroom":0,"name":"Sari Dewi V2"},
+    "a107102fd6cf71ba561b831a0d85e2cf": {"aspect":"9:16","center":0.5,"zoom":1,"headroom":0,"name":"Sari Dewi"},
+    "38bd6752bb8e4eb1ae54a5fd4abaa1e6": {"aspect":"9:16","center":0.5,"zoom":1,"headroom":0},
+    "a0c33c2505f5481399e0559cb0146f87": {"aspect":"9:16","center":0.5,"zoom":1.15,"headroom":0},
+    "be40b0f9e0bc4a69aafa27f6d196a75d": {"aspect":"16:9","center":0.684375,"zoom":1,"headroom":0.054}
+  }
+}

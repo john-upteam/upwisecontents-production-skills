@@ -1,0 +1,711 @@
+{
+  "version": "1.0.0",
+  "schemaVersion": "1.0.0",
+  "mode": "plan-only",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "singleVoice": true,
+  "characters": [
+    {
+      "alias": "devlin",
+      "voiceName": "sampel",
+      "voiceId": "2176094a92fc4008a0aa6e981dae3d2f",
+      "appearance": "Rambut pendek, dasi navy"
+    },
+    {
+      "alias": "sari-dewi",
+      "voiceName": "sari-dewi",
+      "voiceId": "8747b89fc93c4eada119e0fa6edb57cd",
+      "appearance": "Rambut sebahu, blazer navy"
+    },
+    {
+      "alias": "anya-geraldine",
+      "voiceName": "Putri - Soft & Friendly",
+      "voiceId": "04f272957cc04779b67afd7a648e5783",
+      "appearance": "Rambut diikat dan kacamata bulat"
+    }
+  ],
+  "environments": [
+    "paper",
+    "office",
+    "home",
+    "city"
+  ],
+  "cameras": [
+    "static",
+    "push",
+    "pull",
+    "pan-left",
+    "pan-right"
+  ],
+  "animations": [
+    {
+      "id": "ST01",
+      "name": "Hook",
+      "financialId": "19",
+      "description": "Menoleh, kaget, dan garis kejutan",
+      "labels": 0,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [],
+      "trigger": "kata pemicu reaksi"
+    },
+    {
+      "id": "ST02",
+      "name": "Explain",
+      "financialId": "20",
+      "description": "Menjelaskan sambil mengangkat tangan ke catatan",
+      "labels": 1,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        20
+      ],
+      "trigger": "mulai menjelaskan"
+    },
+    {
+      "id": "ST03",
+      "name": "Think",
+      "financialId": "20",
+      "description": "Berpikir, tangan di dagu dan tanda tanya",
+      "labels": 0,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [],
+      "trigger": "kata pertanyaan"
+    },
+    {
+      "id": "ST04",
+      "name": "Laptop",
+      "financialId": "19",
+      "description": "Mengetik saat notifikasi pesanan masuk",
+      "labels": 1,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        13
+      ],
+      "trigger": "notifikasi pertama"
+    },
+    {
+      "id": "ST05",
+      "name": "Wallet",
+      "financialId": "28",
+      "description": "Membalik dompet, koin jatuh dan menggelinding",
+      "labels": 0,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [],
+      "trigger": "dompet dibalik"
+    },
+    {
+      "id": "ST06",
+      "name": "Shop",
+      "financialId": "28",
+      "description": "Berjalan dengan belanjaan lalu panik",
+      "labels": 0,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [],
+      "trigger": "panik"
+    },
+    {
+      "id": "ST07",
+      "name": "Line",
+      "financialId": "07",
+      "description": "Menunjuk grafik enam titik dari kiri ke kanan",
+      "labels": 1,
+      "values": 6,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        22
+      ],
+      "trigger": "grafik mulai muncul"
+    },
+    {
+      "id": "ST08",
+      "name": "Compare",
+      "financialId": "25",
+      "description": "Memisahkan dua kotak lalu menunjuk alternatif",
+      "labels": 2,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        13,
+        13
+      ],
+      "trigger": "koin masuk"
+    },
+    {
+      "id": "ST09",
+      "name": "Salary",
+      "financialId": "17",
+      "description": "Rekening penampung, katup dan gaji bulanan",
+      "labels": 2,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        11,
+        13
+      ],
+      "trigger": "putar katup"
+    },
+    {
+      "id": "ST10",
+      "name": "Split",
+      "financialId": "25",
+      "description": "Membagi koin ke tiga tujuan",
+      "labels": 3,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        10,
+        10,
+        10
+      ],
+      "trigger": "mulai pembagian"
+    },
+    {
+      "id": "ST11",
+      "name": "Reserve",
+      "financialId": "17",
+      "description": "Meteran cadangan dalam bulan biaya hidup, rentang ilustratif",
+      "labels": 0,
+      "values": 2,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [],
+      "trigger": "mulai meteran"
+    },
+    {
+      "id": "ST12",
+      "name": "Save",
+      "financialId": "22",
+      "description": "Menabung koin dari kotak kiri ke kanan, gembok dan tunas",
+      "labels": 2,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        13,
+        13
+      ],
+      "trigger": "tangkap koin"
+    },
+    {
+      "id": "ST13",
+      "name": "Vote",
+      "financialId": "30",
+      "description": "Menunjuk dua pilihan dan ajakan komentar",
+      "labels": 3,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        13,
+        13,
+        18
+      ],
+      "trigger": "ajakan penutup"
+    },
+    {
+      "id": "ST14",
+      "name": "BigNumber",
+      "financialId": "01",
+      "description": "Menunjuk angka utama dan satuan",
+      "labels": 2,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        12,
+        14
+      ],
+      "trigger": "angka muncul"
+    },
+    {
+      "id": "ST15",
+      "name": "Checklist",
+      "financialId": "22",
+      "description": "Mencentang tiga langkah berurutan",
+      "labels": 3,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        14,
+        14,
+        14
+      ],
+      "trigger": "centang pertama"
+    },
+    {
+      "id": "ST16",
+      "name": "Bars",
+      "financialId": "08",
+      "description": "Membandingkan tiga nilai nonnegatif dari dasar nol",
+      "labels": 3,
+      "values": 3,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        6,
+        6,
+        6
+      ],
+      "trigger": "awal grafik"
+    },
+    {
+      "id": "ST17",
+      "name": "Debate",
+      "financialId": "26",
+      "description": "Dua tokoh menimbang dua pilihan, tetap satu narator",
+      "labels": 2,
+      "values": 0,
+      "actors": 2,
+      "status": "implemented",
+      "labelLimits": [
+        13,
+        13
+      ],
+      "trigger": "pilihan pertama"
+    },
+    {
+      "id": "ST18",
+      "name": "Celebrate",
+      "financialId": "30",
+      "description": "Melompat merayakan hasil dengan konfeti",
+      "labels": 1,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        20
+      ],
+      "trigger": "lompat"
+    },
+    {
+      "id": "ST19",
+      "name": "Walk",
+      "financialId": "24",
+      "description": "Berjalan melewati penanda tujuan",
+      "labels": 1,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        20
+      ],
+      "trigger": "tujuan muncul"
+    },
+    {
+      "id": "ST20",
+      "name": "Warning",
+      "financialId": "28",
+      "description": "Panik dan tanda peringatan",
+      "labels": 1,
+      "values": 0,
+      "actors": 1,
+      "status": "implemented",
+      "labelLimits": [
+        20
+      ],
+      "trigger": "peringatan muncul"
+    }
+  ],
+  "financialComponents": [
+    {
+      "id": "10",
+      "name": "Asset10CompoundAreaChart",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "11",
+      "name": "Asset11CashflowWaterfall",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "12",
+      "name": "Asset12RiskGauge",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "13",
+      "name": "Asset13BalanceScale",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "14",
+      "name": "Asset14EconomicCycleRing",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "15",
+      "name": "Asset15InflationDomino",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "16",
+      "name": "Asset16LiquidityLadder",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "17",
+      "name": "Asset17FinancialBucket",
+      "format": "SVG",
+      "actionIds": [
+        "ST09",
+        "ST11"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "18",
+      "name": "Asset18RunwayBridge",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "19",
+      "name": "Asset19HookCard",
+      "format": "HTML",
+      "actionIds": [
+        "ST01",
+        "ST04"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "20",
+      "name": "Asset20QuoteCallout",
+      "format": "HTML",
+      "actionIds": [
+        "ST02",
+        "ST03"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "21",
+      "name": "Asset21MythVsFact",
+      "format": "HTML",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "22",
+      "name": "Asset22Checklist",
+      "format": "HTML",
+      "actionIds": [
+        "ST12",
+        "ST15"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "23",
+      "name": "Asset23LowerThirdSource",
+      "format": "HTML",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "24",
+      "name": "Asset24StepTimeline",
+      "format": "SVG",
+      "actionIds": [
+        "ST19"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "25",
+      "name": "Asset25SideBySideCard",
+      "format": "HTML",
+      "actionIds": [
+        "ST08",
+        "ST10"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "26",
+      "name": "Asset26ProsConsCard",
+      "format": "HTML",
+      "actionIds": [
+        "ST17"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "27",
+      "name": "Asset27NetReturnCard",
+      "format": "HTML",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "28",
+      "name": "Asset28WarningStrip",
+      "format": "SVG",
+      "actionIds": [
+        "ST05",
+        "ST06",
+        "ST20"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "29",
+      "name": "Asset29Scorecard",
+      "format": "HTML",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "30",
+      "name": "Asset30ClosingCta",
+      "format": "HTML",
+      "actionIds": [
+        "ST13",
+        "ST18"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "31",
+      "name": "Asset31CandlestickChart",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "32",
+      "name": "Asset32PieChart",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "33",
+      "name": "Asset33SparklineCard",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "34",
+      "name": "Asset34RadarRiskProfile",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "35",
+      "name": "Asset35HorizontalRanking",
+      "format": "HTML",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "36",
+      "name": "Asset36Thermometer",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "37",
+      "name": "Asset37RateTransmissionFlow",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "38",
+      "name": "Asset38ReceiptBreakdown",
+      "format": "HTML",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "39",
+      "name": "Asset39LoanSplitBar",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "40",
+      "name": "Asset40AssetPyramid",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "41",
+      "name": "Asset41CalendarBadge",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "42",
+      "name": "Asset42FxSwapCard",
+      "format": "HTML",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "43",
+      "name": "Asset43ProtectionShield",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "44",
+      "name": "Asset44BreakingNewsBanner",
+      "format": "HTML",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "45",
+      "name": "Asset45TransactionToast",
+      "format": "HTML",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "46",
+      "name": "Asset46YearBadge",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "47",
+      "name": "Asset47MagnifierSpotlight",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "48",
+      "name": "Asset48BeforeAfterSplit",
+      "format": "HTML",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "49",
+      "name": "Asset49ProgressDots",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "50",
+      "name": "Asset50EndScreenDualPanel",
+      "format": "HTML",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "01",
+      "name": "Asset01BigStatCard",
+      "format": "HTML",
+      "actionIds": [
+        "ST14"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "02",
+      "name": "Asset02DeltaPill",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "03",
+      "name": "Asset03SplitBar",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "04",
+      "name": "Asset04DonutProgress",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "05",
+      "name": "Asset05TickerBar",
+      "format": "HTML",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "06",
+      "name": "Asset06MilestoneLine",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    },
+    {
+      "id": "07",
+      "name": "Asset07LineChart",
+      "format": "SVG",
+      "actionIds": [
+        "ST07"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "08",
+      "name": "Asset08BarChart",
+      "format": "SVG",
+      "actionIds": [
+        "ST16"
+      ],
+      "status": "mapped"
+    },
+    {
+      "id": "09",
+      "name": "Asset09StackedBar",
+      "format": "SVG",
+      "actionIds": [],
+      "status": "reference_only"
+    }
+  ]
+}

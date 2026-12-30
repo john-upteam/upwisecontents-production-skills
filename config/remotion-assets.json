@@ -1,0 +1,407 @@
+{
+  "version": 1,
+  "components": {
+    "01": {
+      "component": "Asset01BigStatCard",
+      "format": "HTML",
+      "fields": {
+        "label": "string",
+        "value": "string",
+        "delta": "string",
+        "accentColor": "string"
+      }
+    },
+    "02": {
+      "component": "Asset02DeltaPill",
+      "format": "SVG",
+      "fields": {
+        "value": "string",
+        "subtitle": "string",
+        "positive": "boolean"
+      }
+    },
+    "03": {
+      "component": "Asset03SplitBar",
+      "format": "SVG",
+      "fields": {
+        "topLabel": "string",
+        "topValue": "string",
+        "topPct": "number",
+        "bottomLabel": "string",
+        "bottomValue": "string",
+        "bottomPct": "number"
+      }
+    },
+    "04": {
+      "component": "Asset04DonutProgress",
+      "format": "SVG",
+      "fields": {
+        "percent": "number",
+        "label": "string"
+      }
+    },
+    "05": {
+      "component": "Asset05TickerBar",
+      "format": "HTML",
+      "fields": {
+        "items": "TickerItem[]"
+      }
+    },
+    "06": {
+      "component": "Asset06MilestoneLine",
+      "format": "SVG",
+      "fields": {
+        "labels": "[string, string, string, string]",
+        "activeIndex": "number"
+      }
+    },
+    "07": {
+      "component": "Asset07LineChart",
+      "format": "SVG",
+      "fields": {
+        "title": "string"
+      }
+    },
+    "08": {
+      "component": "Asset08BarChart",
+      "format": "SVG",
+      "fields": {
+        "labels": "string[]",
+        "values": "number[]"
+      }
+    },
+    "09": {
+      "component": "Asset09StackedBar",
+      "format": "SVG",
+      "fields": {
+        "labels": "[string, string, string]"
+      }
+    },
+    "10": {
+      "component": "Asset10CompoundAreaChart",
+      "format": "SVG",
+      "fields": {
+        "title": "string"
+      }
+    },
+    "11": {
+      "component": "Asset11CashflowWaterfall",
+      "format": "SVG",
+      "fields": {
+        "labels": "[string, string, string, string]"
+      }
+    },
+    "12": {
+      "component": "Asset12RiskGauge",
+      "format": "SVG",
+      "fields": {
+        "label": "string",
+        "angleDeg": "number"
+      }
+    },
+    "13": {
+      "component": "Asset13BalanceScale",
+      "format": "SVG",
+      "fields": {
+        "leftLabel": "string",
+        "rightLabel": "string",
+        "tiltDeg": "number"
+      }
+    },
+    "14": {
+      "component": "Asset14EconomicCycleRing",
+      "format": "SVG",
+      "fields": {
+        "centerText": "string"
+      }
+    },
+    "15": {
+      "component": "Asset15InflationDomino",
+      "format": "SVG",
+      "fields": {}
+    },
+    "16": {
+      "component": "Asset16LiquidityLadder",
+      "format": "SVG",
+      "fields": {
+        "steps": "[string, string, string]"
+      }
+    },
+    "17": {
+      "component": "Asset17FinancialBucket",
+      "format": "SVG",
+      "fields": {
+        "label": "string"
+      }
+    },
+    "18": {
+      "component": "Asset18RunwayBridge",
+      "format": "SVG",
+      "fields": {
+        "label": "string"
+      }
+    },
+    "19": {
+      "component": "Asset19HookCard",
+      "format": "HTML",
+      "fields": {
+        "badge": "string",
+        "title": "string"
+      }
+    },
+    "20": {
+      "component": "Asset20QuoteCallout",
+      "format": "HTML",
+      "fields": {
+        "text": "string",
+        "accentColor": "string"
+      }
+    },
+    "21": {
+      "component": "Asset21MythVsFact",
+      "format": "HTML",
+      "fields": {
+        "mythLabel": "string",
+        "mythText": "string",
+        "factLabel": "string",
+        "factText": "string"
+      }
+    },
+    "22": {
+      "component": "Asset22Checklist",
+      "format": "HTML",
+      "fields": {
+        "title": "string",
+        "items": "string[]"
+      }
+    },
+    "23": {
+      "component": "Asset23LowerThirdSource",
+      "format": "HTML",
+      "fields": {
+        "source": "string",
+        "period": "string"
+      }
+    },
+    "24": {
+      "component": "Asset24StepTimeline",
+      "format": "SVG",
+      "fields": {
+        "steps": "[string, string, string]"
+      }
+    },
+    "25": {
+      "component": "Asset25SideBySideCard",
+      "format": "HTML",
+      "fields": {
+        "labelA": "string",
+        "valueA": "string",
+        "noteA": "string",
+        "labelB": "string",
+        "valueB": "string",
+        "noteB": "string"
+      }
+    },
+    "26": {
+      "component": "Asset26ProsConsCard",
+      "format": "HTML",
+      "fields": {
+        "proTitle": "string",
+        "proText": "string",
+        "conTitle": "string",
+        "conText": "string"
+      }
+    },
+    "27": {
+      "component": "Asset27NetReturnCard",
+      "format": "HTML",
+      "fields": {
+        "grossLabel": "string",
+        "grossValue": "string",
+        "taxLabel": "string",
+        "taxValue": "string",
+        "netLabel": "string",
+        "netValue": "string"
+      }
+    },
+    "28": {
+      "component": "Asset28WarningStrip",
+      "format": "SVG",
+      "fields": {
+        "text": "string"
+      }
+    },
+    "29": {
+      "component": "Asset29Scorecard",
+      "format": "HTML",
+      "fields": {
+        "metrics": "MetricItem[]"
+      }
+    },
+    "30": {
+      "component": "Asset30ClosingCta",
+      "format": "HTML",
+      "fields": {
+        "headline": "string",
+        "buttonText": "string"
+      }
+    },
+    "31": {
+      "component": "Asset31CandlestickChart",
+      "format": "SVG",
+      "fields": {}
+    },
+    "32": {
+      "component": "Asset32PieChart",
+      "format": "SVG",
+      "fields": {}
+    },
+    "33": {
+      "component": "Asset33SparklineCard",
+      "format": "SVG",
+      "fields": {
+        "ticker": "string",
+        "delta": "string"
+      }
+    },
+    "34": {
+      "component": "Asset34RadarRiskProfile",
+      "format": "SVG",
+      "fields": {
+        "topLabel": "string"
+      }
+    },
+    "35": {
+      "component": "Asset35HorizontalRanking",
+      "format": "HTML",
+      "fields": {
+        "items": "RankItem[]"
+      }
+    },
+    "36": {
+      "component": "Asset36Thermometer",
+      "format": "SVG",
+      "fields": {
+        "label": "string"
+      }
+    },
+    "37": {
+      "component": "Asset37RateTransmissionFlow",
+      "format": "SVG",
+      "fields": {
+        "steps": "[string, string, string]"
+      }
+    },
+    "38": {
+      "component": "Asset38ReceiptBreakdown",
+      "format": "HTML",
+      "fields": {
+        "title": "string",
+        "lines": "ReceiptLine[]",
+        "totalLabel": "string",
+        "totalAmount": "string"
+      }
+    },
+    "39": {
+      "component": "Asset39LoanSplitBar",
+      "format": "SVG",
+      "fields": {
+        "title": "string",
+        "principalLabel": "string",
+        "interestLabel": "string"
+      }
+    },
+    "40": {
+      "component": "Asset40AssetPyramid",
+      "format": "SVG",
+      "fields": {
+        "layers": "[string, string, string]"
+      }
+    },
+    "41": {
+      "component": "Asset41CalendarBadge",
+      "format": "SVG",
+      "fields": {
+        "topText": "string",
+        "day": "string",
+        "label": "string"
+      }
+    },
+    "42": {
+      "component": "Asset42FxSwapCard",
+      "format": "HTML",
+      "fields": {
+        "baseCode": "string",
+        "baseValue": "string",
+        "quoteCode": "string",
+        "quoteValue": "string"
+      }
+    },
+    "43": {
+      "component": "Asset43ProtectionShield",
+      "format": "SVG",
+      "fields": {
+        "label": "string"
+      }
+    },
+    "44": {
+      "component": "Asset44BreakingNewsBanner",
+      "format": "HTML",
+      "fields": {
+        "tag": "string",
+        "headline": "string"
+      }
+    },
+    "45": {
+      "component": "Asset45TransactionToast",
+      "format": "HTML",
+      "fields": {
+        "title": "string",
+        "amount": "string",
+        "positive": "boolean"
+      }
+    },
+    "46": {
+      "component": "Asset46YearBadge",
+      "format": "SVG",
+      "fields": {
+        "label": "string",
+        "value": "string"
+      }
+    },
+    "47": {
+      "component": "Asset47MagnifierSpotlight",
+      "format": "SVG",
+      "fields": {
+        "label": "string"
+      }
+    },
+    "48": {
+      "component": "Asset48BeforeAfterSplit",
+      "format": "HTML",
+      "fields": {
+        "beforeLabel": "string",
+        "beforeValue": "string",
+        "afterLabel": "string",
+        "afterValue": "string"
+      }
+    },
+    "49": {
+      "component": "Asset49ProgressDots",
+      "format": "SVG",
+      "fields": {
+        "total": "number",
+        "active": "number"
+      }
+    },
+    "50": {
+      "component": "Asset50EndScreenDualPanel",
+      "format": "HTML",
+      "fields": {
+        "nextVideoLabel": "string",
+        "ctaBadge": "string",
+        "tagline": "string"
+      }
+    }
+  }
+}

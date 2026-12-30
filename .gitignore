@@ -1,0 +1,17 @@
+node_modules/
+/contents/
+.env*
+*.link
+*.pem
+*.key
+*.log
+*.mp3
+*.wav
+*.mp4
+*.zip
+*.rar
+*.bundle
+.DS_Store
+Thumbs.db
+.cache/
+!/exports/AGY-Stickman-v1.1.0/contoh-episode.zip

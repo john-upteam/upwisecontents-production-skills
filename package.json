@@ -1,0 +1,25 @@
+{
+  "name": "upwisebank-konten",
+  "private": true,
+  "scripts": {
+    "konten:audio": "node scripts/audio.mjs",
+    "konten:final": "node scripts/final.mjs",
+    "konten:input": "pwsh -NoProfile -File scripts/input.ps1",
+    "preview": "node scripts/preview.mjs",
+    "konten:setup": "node scripts/konten.mjs",
+    "test": "node --test tests/konten.test.mjs tests/stickman-library.test.mjs tests/stickman-pilot.test.mjs tests/stickman-shopping.test.mjs",
+    "stickman:input": "pwsh -NoProfile -File scripts/input-stickman.ps1",
+    "stickman:mix": "node scripts/stickman/mix.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "konten:mix": "node scripts/stickman/mix.mjs",
+    "setup:device": "npm ci --no-audit --no-fund && npm run test && npm run smoke"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.550",
+    "@remotion/renderer": "^4.0.550",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.550"
+  }
+}

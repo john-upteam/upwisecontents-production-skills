@@ -1,0 +1,4 @@
+interface:
+  display_name: "Setup Konten Video"
+  short_description: "Siapkan folder konten, brief, SRT dan peta komponen"
+  default_prompt: "Gunakan $setup-konten-video untuk menyiapkan konten baru dari brief Markdown dan SRT voice-over."

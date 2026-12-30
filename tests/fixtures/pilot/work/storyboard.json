@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "id": "2026-12-29-03-stickman-freelancer",
+  "title": "Income Naik-Turun Tanpa Gaji Tetap: Tim 'Gaji Diri Sendiri' atau Tim 'Split Persentase' di 2027?",
+  "duration": 60,
+  "subtitle": "Ruang diskusi alokasi kekayaan bagi *freelancer*, kreator konten, dan pengusaha muda tanpa penghasilan tetap memasuki **2027** dalam format **stickman minimal line art**—membandingkan metode **Tim Gaji Diri Sendiri** vs **Tim Split Persentase**, serta peran krusial **aset likuid** (`6–12 bulan` cadangan) sebelum mengunci surplus di aset jangka panjang.",
+  "sections": {
+    "Ringkasan Kontrak Produksi Stickman": "- **Format & Teknis:** Vertikal `1080x1920` (`9:16`), `30 fps`, target durasi `60 detik` (`117 kata`, `16 cue` SRT).\n- **Mode Praproduksi:** `plan-only` (tanpa generate gambar otomatis, tanpa panggilan HeyGen/TTS, tanpa klip talking-head/`avatarId`, tanpa logo atau watermark otomatis).\n- **Narator (Suara Tunggal):** `sari-dewi` (`voiceName`: `sari-dewi`, `voiceId`: `8747b89fc93c4eada119e0fa6edb57cd`) — satu suara untuk seluruh episode.\n- **Karakter Pendamping Diam:** `devlin` (laki-laki, rambut pendek, dasi navy — karakter stickman orisinal, alias internal, beraksi tanpa berbicara).\n- **Gaya Visual:** Minimal line art, situasi sehari-hari, humor ringan; garis navy (`#1F3552`) di latar krem (`#F2DEC4`), aksen hijau sage (`#6B7A5A`) untuk tabungan/likuiditas, emas (`#D99B52`) untuk sorotan, dan cokelat (`#6E472B`) untuk peringatan.\n- **Total Adegan:** `7 Adegan` (dirancang alami mengikuti perubahan cerita, aksi karakter, dan tempo ucapan).",
+    "Hook Kasual (Pembuka — 0–5s)": "> \"Bulan ini ramai order, bulan depan sepi— gimana nabungnya?\"",
+    "Narasi (Skrip VO — 60 Detik | 117 Kata | Narator: `sari-dewi`)": "Bulan ini ramai order, bulan depan sepi— gimana nabungnya? [jeda singkat]\n\nIni tantangan nyata buat freelancer, kreator, dan pengusaha muda tanpa gaji bulanan tetap. [jeda singkat]\n\nJebakannya klasik: pas proyek ramai gaya hidup ikut naik, pas sepi langsung panik.\n\nMakanya alokasi kekayaanmu wajib membedakan aset likuid cair dan aset jangka panjang. [jeda singkat] Nah, biasanya ada dua kubu strategi di luar sana.\n\nPertama, tim gaji diri sendiri: semua duit masuk ditampung, lalu transfer nominal tetap tiap bulan. Kedua, tim split persentase: tiap cair langsung dipecah ke hidup, darurat, dan investasi. [jeda singkat] Apa pun metodenya, pertebal dulu aset likuid minimal enam sampai dua belas bulan. [jeda singkat]\n\nSisa surplus saat musim ramai baru dikunci di aset jangka panjang. [jeda singkat]\n\nKamu tim gaji diri sendiri atau split persentase? Komen!",
+    "Caption Instagram": "Punya penghasilan naik-turun sebagai *freelancer*, kreator konten, atau pemilik bisnis muda di **2027**? Tantangan terbesarnya bukan cuma cari klien—melainkan **cara mengelola tabungan tanpa penghasilan tetap** biar nggak panik pas musim sepi!\n\nDi komunitas *solopreneur*, biasanya ada **2 kubu metode alokasi kekayaan**:\n\n- **Tim \"Gaji Diri Sendiri\" (*Self-Salary*):** Semua pemasukan proyek/usaha masuk dulu ke satu **rekening penampung**. Setiap tanggal 1, transfer nominal \"gaji tetap\" ke rekening harian agar gaya hidup tetap stabil meski bulan itu lagi panen proyek.\n- **Tim \"Split Persentase\" (*Auto-Split*):** Setiap kali *invoice* cair, uang langsung dipecah otomatis sesuai porsi (misalnya kebutuhan hidup, **aset likuid** / dana darurat, dan investasi) supaya langsung terasa nabungnya.\n\n**Aturan emas untuk kedua kubu:** Sebelum agresif mengunci dana di aset tidak likuid (properti atau saham jangka panjang), pastikan **aset likuid** (tabungan terpisah, deposito fleksibel, atau reksa dana pasar uang) sudah aman **6–12 bulan** biaya hidup.\n\nBuka ruang diskusi buat *freelancer* & pengusaha muda: selama ini kamu pakai sistem **Gaji Diri Sendiri**, **Split Persentase**, atau punya cara unik lain? *Share* di komentar yuk!\n\n*Referensi edukasi pengelolaan tabungan non-gaji tetap & manajemen aset likuid (Literasi Keuangan 2026–2027).*",
+    "Pemetaan Visual Brief (Media = Grafis + ID & Komponen Remotion)": "> **Catatan Importer & Tabel:** Semua adegan menggunakan `Media = Grafis` berbasis kode/layer stickman (bukan `Avatar` dan bukan foto B-Roll). Rincian aksi per cue, pemicu kata, kamera, serta status komponen disimpan lengkap di `storyboard.json` dan `asset-manifest.json`.\n\n| Scene / Time | Mode Visual | Media & Gerak Kamera | Script Beat | ID & Komponen Remotion | Suggested On-Screen Text | Animation Hint |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 01 (0–5s) | Stickman Grafis | `Grafis` - `Static -> Follow-Cam Coin Drop` | Hook: ramai order lalu sepi; Devlin membalik dompet kosong, 1 koin jatuh | `19` `Asset19HookCard` (`HTML`, `unverified`) | Income Naik-Turun: Gimana Nabungnya? | Notifikasi berhenti saat kata \"sepi\"; kamera mengikuti koin jatuh |\n| 02 (5–11s) | Stickman Grafis | `Grafis` - `Slow Pan Left -> Right` | Tantangan nyata *freelancer*, kreator, & pengusaha muda tanpa gaji tetap | `07` `Asset07LineChart` (`SVG`, `unverified`) | Kurva Income Freelancer: Naik-Turun! | Devlin menunjuk kurva gelombang; `strokeDashoffset` line draw |\n| 03 (11–17s) | Stickman Grafis | `Grafis` - `Quick Cut-In -> Pull-Back` | Jebakan klasik: ramai gaya hidup naik, sepi langsung panik | `28` `Asset28WarningStrip` (`SVG`, `unverified`) | Jebakan: Boros Saat Ramai, Panik Sepi | Devlin memegang kopi & belanjaan -> berubah panik saat kalender kosong |\n| 04 (17–28s) | Stickman Grafis | `Grafis` - `Slow Pan Right -> Left` | Wajib bedakan aset likuid cair vs aset jangka panjang; pengantar dua kubu | `20` `Asset20QuoteCallout` (`HTML`, `unverified`) | Pisahkan Aset Likuid & Jangka Panjang | Devlin memisahkan 2 laci (hijau cair vs emas kunci) lalu menoleh kiri-kanan |\n| 05 (28–49s) | Stickman Explainer (21s) | `Grafis` - `Virtual Follow-Cam + Whip-Pan + Zoom-Out` | Duel 2 kubu: Tim Gaji Diri Sendiri (tangki + katup Tgl 1) vs Tim Split % (prisma 3 jalur) -> menyatu ke meteran likuid 6–12 bulan | `25` `Asset25SideBySideCard` (`HTML`, `unverified`) | 2 Sistem -> Fondasi Likuid 6–12 Bln! | Devlin memutar katup `Tgl 1` -> prisma 3 jalur -> meteran sage green `6–12 bln` + perisai emas |\n| 06 (49–55s) | Stickman Grafis | `Grafis` - `Subtle Zoom Out (Pull-Back)` | Sisa surplus saat musim ramai baru dikunci di aset jangka panjang | `22` `Asset22Checklist` (`HTML`, `unverified`) | Surplus Ramai -> Aset Jangka Panjang | Tangki likuid penuh; Devlin memasukkan koin surplus ke kotak kunci emas |\n| 07 (55–60s) | Stickman Grafis | `Grafis` - `Static Medium Framing` | Closing ruang diskusi: tim gaji diri sendiri atau split persentase? | `30` `Asset30ClosingCta` (`HTML`, `unverified`) | Tim Gaji Sendiri atau Split %? Komen! | Devlin menunjuk 2 opsi di papan; kartu CTA pop-in di zona aman |",
+    "Ringkasan Kebutuhan Aset Berlapis (`plan-only`)": "- **Grafis dari kode (`code_graphic`):** Latar krem `#F2DEC4`, garis lantai/meja minimal `#1F3552`, notifikasi pop-up, gelombang koin, tangki penampung + katup `Tgl 1`, prisma pemilah 3 jalur, meteran aset likuid `6–12 bulan`, serta 7 komponen finansial Remotion (`unverified` di renderer Codex).\n- **Aset layer baru yang direncanakan (`new_need` / `planned`):** Lembar pose stickman `devlin` (6 pose berulang), paket properti minimal (dompet + koin, laptop + ponsel notifikasi, kantong belanja + kalender), semuanya berlatar transparan/krem bersih tanpa teks terbakar. Lihat `asset-manifest.json` dan `prompts-stickman.txt`.",
+    "Keyword SEO": "`tabungan tanpa penghasilan, aset likuid, cara atur keuangan freelancer, gaji diri sendiri vs split persentase, dana darurat pekerja lepas, alokasi kekayaan anak muda 2027`",
+    "Hashtag": "`#KeuanganFreelancer #TabunganTanpaGajiTetap #AsetLikuid #AlokasiKekayaan #SolopreneurIndonesia #PengusahaMuda #LiterasiKeuangan`",
+    "Ringkasan Riset & Sumber Acuan (2026–2027)": "- **Tren *Gig Economy* & *Solopreneur* 2026–2027:** Pekerja lepas, kreator konten, dan pengusaha mikro menghadapi arus kas non-tetap sehingga pengelolaan **tabungan tanpa penghasilan tetap** dan **aset likuid** menjadi prioritas literasi keuangan.\n- **Prinsip Bantalan Likuiditas:** Pekerja tanpa gaji bulanan tetap dianjurkan menyiapkan bantalan **aset likuid** sebesar **6–12 bulan** biaya hidup (tabungan terpisah, deposito fleksibel, atau reksa dana pasar uang) sebelum menempatkan surplus ke instrumen jangka panjang yang kurang likuid.\n- **Naskah Sumber:** Menggunakan ulang naskah terverifikasi dari `konten-ig-diskusi-freelancer-alokasi-tanpa-gaji-tetap-2027.md` dan `.srt` dengan penyesuaian total ke kontrak produksi stickman (tanpa mengubah berkas sumber lama).",
+    "Mapping Visual": "| Scene / Time | Media | Beat | ID | Format | Teks | Gerak |\n|---|---|---|---|---|---|---|\n| 01 (0–5s) | Grafis | Hook: ramai order lalu sepi; Devlin membalik dompet kosong, 1 koin jatuh | 19 Asset19HookCard | HTML | Income Naik-Turun: Gimana Nabungnya? | Static -> Follow-Cam Coin Drop / Notifikasi berhenti saat kata \"sepi\"; kamera mengikuti koin jatuh |\n| 02 (5–11s) | Grafis | Tantangan nyata freelancer, kreator, & pengusaha muda tanpa gaji tetap | 07 Asset07LineChart | SVG | Kurva Income Freelancer: Naik-Turun! | Slow Pan Left -> Right / Devlin menunjuk kurva gelombang; strokeDashoffset line draw |\n| 03 (11–17s) | Grafis | Jebakan klasik: ramai gaya hidup naik, sepi langsung panik | 28 Asset28WarningStrip | SVG | Jebakan: Boros Saat Ramai, Panik Sepi | Quick Cut-In -> Pull-Back / Devlin memegang kopi & belanjaan -> berubah panik saat kalender kosong |\n| 04 (17–28s) | Grafis | Wajib bedakan aset likuid cair vs aset jangka panjang; pengantar dua kubu | 20 Asset20QuoteCallout | HTML | Pisahkan Aset Likuid & Jangka Panjang | Slow Pan Right -> Left / Devlin memisahkan 2 laci (hijau cair vs emas kunci) lalu menoleh kiri-kanan |\n| 05 (28–49s) | Grafis | Duel 2 kubu: Tim Gaji Diri Sendiri (tangki + katup Tgl 1) vs Tim Split % (prisma 3 jalur) -> menyatu ke meteran likuid 6–12 bulan | 25 Asset25SideBySideCard | HTML | 2 Sistem -> Fondasi Likuid 6–12 Bln! | Virtual Follow-Cam + Whip-Pan + Zoom-Out / Devlin memutar katup Tgl 1 -> prisma 3 jalur -> meteran sage green 6–12 bln + perisai emas |\n| 06 (49–55s) | Grafis | Sisa surplus saat musim ramai baru dikunci di aset jangka panjang | 22 Asset22Checklist | HTML | Surplus Ramai -> Aset Jangka Panjang | Subtle Zoom Out (Pull-Back) / Tangki likuid penuh; Devlin memasukkan koin surplus ke kotak kunci emas |\n| 07 (55–60s) | Grafis | Closing ruang diskusi: tim gaji diri sendiri atau split persentase? | 30 Asset30ClosingCta | HTML | Tim Gaji Sendiri atau Split %? Komen! | Static Medium Framing / Devlin menunjuk 2 opsi di papan; kartu CTA pop-in di zona aman |"
+  },
+  "palette": [],
+  "avatarSeconds": 0,
+  "avatarLimit": null,
+  "scenes": [
+    {
+      "id": "01",
+      "start": 0,
+      "end": 5,
+      "from": 0,
+      "durationInFrames": 150,
+      "mode": "Grafis",
+      "isAvatar": false,
+      "beat": "Hook: ramai order lalu sepi; Devlin membalik dompet kosong, 1 koin jatuh",
+      "assetId": "19",
+      "assetName": "Asset19HookCard",
+      "format": "HTML",
+      "text": "Income Naik-Turun: Gimana Nabungnya?",
+      "animation": "Static -> Follow-Cam Coin Drop / Notifikasi berhenti saat kata \"sepi\"; kamera mengikuti koin jatuh",
+      "component": "Asset19HookCard",
+      "props": {
+        "text": "Income Naik-Turun: Gimana Nabungnya?"
+      },
+      "cueIds": [
+        1
+      ]
+    },
+    {
+      "id": "02",
+      "start": 5,
+      "end": 11,
+      "from": 150,
+      "durationInFrames": 180,
+      "mode": "Grafis",
+      "isAvatar": false,
+      "beat": "Tantangan nyata freelancer, kreator, & pengusaha muda tanpa gaji tetap",
+      "assetId": "07",
+      "assetName": "Asset07LineChart",
+      "format": "SVG",
+      "text": "Kurva Income Freelancer: Naik-Turun!",
+      "animation": "Slow Pan Left -> Right / Devlin menunjuk kurva gelombang; strokeDashoffset line draw",
+      "component": "Asset07LineChart",
+      "props": {
+        "text": "Kurva Income Freelancer: Naik-Turun!"
+      },
+      "cueIds": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "03",
+      "start": 11,
+      "end": 17,
+      "from": 330,
+      "durationInFrames": 180,
+      "mode": "Grafis",
+      "isAvatar": false,
+      "beat": "Jebakan klasik: ramai gaya hidup naik, sepi langsung panik",
+      "assetId": "28",
+      "assetName": "Asset28WarningStrip",
+      "format": "SVG",
+      "text": "Jebakan: Boros Saat Ramai, Panik Sepi",
+      "animation": "Quick Cut-In -> Pull-Back / Devlin memegang kopi & belanjaan -> berubah panik saat kalender kosong",
+      "component": "Asset28WarningStrip",
+      "props": {
+        "text": "Jebakan: Boros Saat Ramai, Panik Sepi"
+      },
+      "cueIds": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "04",
+      "start": 17,
+      "end": 28,
+      "from": 510,
+      "durationInFrames": 330,
+      "mode": "Grafis",
+      "isAvatar": false,
+      "beat": "Wajib bedakan aset likuid cair vs aset jangka panjang; pengantar dua kubu",
+      "assetId": "20",
+      "assetName": "Asset20QuoteCallout",
+      "format": "HTML",
+      "text": "Pisahkan Aset Likuid & Jangka Panjang",
+      "animation": "Slow Pan Right -> Left / Devlin memisahkan 2 laci (hijau cair vs emas kunci) lalu menoleh kiri-kanan",
+      "component": "Asset20QuoteCallout",
+      "props": {
+        "text": "Pisahkan Aset Likuid & Jangka Panjang"
+      },
+      "cueIds": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "05",
+      "start": 28,
+      "end": 49,
+      "from": 840,
+      "durationInFrames": 630,
+      "mode": "Grafis",
+      "isAvatar": false,
+      "beat": "Duel 2 kubu: Tim Gaji Diri Sendiri (tangki + katup Tgl 1) vs Tim Split % (prisma 3 jalur) -> menyatu ke meteran likuid 6–12 bulan",
+      "assetId": "25",
+      "assetName": "Asset25SideBySideCard",
+      "format": "HTML",
+      "text": "2 Sistem -> Fondasi Likuid 6–12 Bln!",
+      "animation": "Virtual Follow-Cam + Whip-Pan + Zoom-Out / Devlin memutar katup Tgl 1 -> prisma 3 jalur -> meteran sage green 6–12 bln + perisai emas",
+      "component": "Asset25SideBySideCard",
+      "props": {
+        "text": "2 Sistem -> Fondasi Likuid 6–12 Bln!"
+      },
+      "cueIds": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "06",
+      "start": 49,
+      "end": 55,
+      "from": 1470,
+      "durationInFrames": 180,
+      "mode": "Grafis",
+      "isAvatar": false,
+      "beat": "Sisa surplus saat musim ramai baru dikunci di aset jangka panjang",
+      "assetId": "22",
+      "assetName": "Asset22Checklist",
+      "format": "HTML",
+      "text": "Surplus Ramai -> Aset Jangka Panjang",
+      "animation": "Subtle Zoom Out (Pull-Back) / Tangki likuid penuh; Devlin memasukkan koin surplus ke kotak kunci emas",
+      "component": "Asset22Checklist",
+      "props": {
+        "text": "Surplus Ramai -> Aset Jangka Panjang"
+      },
+      "cueIds": [
+        15
+      ]
+    },
+    {
+      "id": "07",
+      "start": 55,
+      "end": 60,
+      "from": 1650,
+      "durationInFrames": 150,
+      "mode": "Grafis",
+      "isAvatar": false,
+      "beat": "Closing ruang diskusi: tim gaji diri sendiri atau split persentase?",
+      "assetId": "30",
+      "assetName": "Asset30ClosingCta",
+      "format": "HTML",
+      "text": "Tim Gaji Sendiri atau Split %? Komen!",
+      "animation": "Static Medium Framing / Devlin menunjuk 2 opsi di papan; kartu CTA pop-in di zona aman",
+      "component": "Asset30ClosingCta",
+      "props": {
+        "text": "Tim Gaji Sendiri atau Split %? Komen!"
+      },
+      "cueIds": [
+        16
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "start": 0,
+      "end": 5,
+      "from": 0,
+      "durationInFrames": 150,
+      "assetId": "19",
+      "component": "Asset19HookCard",
+      "format": "HTML",
+      "fields": {
+        "badge": "string",
+        "title": "string"
+      },
+      "props": {
+        "title": "Income Naik-Turun: Gimana Nabungnya?",
+        "badge": ""
+      }
+    },
+    {
+      "start": 5,
+      "end": 11,
+      "from": 150,
+      "durationInFrames": 180,
+      "assetId": "07",
+      "component": "Asset07LineChart",
+      "format": "SVG",
+      "fields": {
+        "title": "string"
+      },
+      "props": {
+        "text": "Kurva Income Freelancer: Naik-Turun!"
+      }
+    },
+    {
+      "start": 11,
+      "end": 17,
+      "from": 330,
+      "durationInFrames": 180,
+      "assetId": "28",
+      "component": "Asset28WarningStrip",
+      "format": "SVG",
+      "fields": {
+        "text": "string"
+      },
+      "props": {
+        "text": "Jebakan: Boros Saat Ramai, Panik Sepi"
+      }
+    },
+    {
+      "start": 17,
+      "end": 28,
+      "from": 510,
+      "durationInFrames": 330,
+      "assetId": "20",
+      "component": "Asset20QuoteCallout",
+      "format": "HTML",
+      "fields": {
+        "text": "string",
+        "accentColor": "string"
+      },
+      "props": {
+        "text": "Pisahkan Aset Likuid & Jangka Panjang"
+      }
+    },
+    {
+      "start": 28,
+      "end": 49,
+      "from": 840,
+      "durationInFrames": 630,
+      "assetId": "25",
+      "component": "Asset25SideBySideCard",
+      "format": "HTML",
+      "fields": {
+        "labelA": "string",
+        "valueA": "string",
+        "noteA": "string",
+        "labelB": "string",
+        "valueB": "string",
+        "noteB": "string"
+      },
+      "props": {
+        "text": "2 Sistem -> Fondasi Likuid 6–12 Bln!"
+      }
+    },
+    {
+      "start": 49,
+      "end": 55,
+      "from": 1470,
+      "durationInFrames": 180,
+      "assetId": "22",
+      "component": "Asset22Checklist",
+      "format": "HTML",
+      "fields": {
+        "title": "string",
+        "items": "string[]"
+      },
+      "props": {
+        "title": "Surplus Ramai -> Aset Jangka Panjang",
+        "items": []
+      }
+    },
+    {
+      "start": 55,
+      "end": 60,
+      "from": 1650,
+      "durationInFrames": 150,
+      "assetId": "30",
+      "component": "Asset30ClosingCta",
+      "format": "HTML",
+      "fields": {
+        "headline": "string",
+        "buttonText": "string"
+      },
+      "props": {
+        "headline": "Tim Gaji Sendiri atau Split %? Komen!",
+        "buttonText": ""
+      }
+    }
+  ],
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "durationInFrames": 1800,
+  "cues": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 4.8,
+      "text": "Bulan ini ramai order, bulan depan sepi— gimana nabungnya?"
+    },
+    {
+      "id": 2,
+      "start": 5,
+      "end": 7.9,
+      "text": "Ini tantangan nyata buat freelancer, kreator,"
+    },
+    {
+      "id": 3,
+      "start": 7.95,
+      "end": 10.8,
+      "text": "dan pengusaha muda tanpa gaji bulanan tetap."
+    },
+    {
+      "id": 4,
+      "start": 11,
+      "end": 13.9,
+      "text": "Jebakannya klasik: pas proyek ramai gaya hidup ikut naik,"
+    },
+    {
+      "id": 5,
+      "start": 13.95,
+      "end": 16.8,
+      "text": "pas sepi langsung panik."
+    },
+    {
+      "id": 6,
+      "start": 17,
+      "end": 19.9,
+      "text": "Makanya alokasi kekayaanmu wajib membedakan"
+    },
+    {
+      "id": 7,
+      "start": 19.95,
+      "end": 22.8,
+      "text": "aset likuid cair dan aset jangka panjang."
+    },
+    {
+      "id": 8,
+      "start": 23,
+      "end": 27.8,
+      "text": "Nah, biasanya ada dua kubu strategi di luar sana."
+    },
+    {
+      "id": 9,
+      "start": 28,
+      "end": 31.2,
+      "text": "Pertama, tim gaji diri sendiri: semua duit masuk ditampung,"
+    },
+    {
+      "id": 10,
+      "start": 31.25,
+      "end": 34.2,
+      "text": "lalu transfer nominal tetap tiap bulan."
+    },
+    {
+      "id": 11,
+      "start": 34.25,
+      "end": 37.8,
+      "text": "Kedua, tim split persentase: tiap cair langsung dipecah"
+    },
+    {
+      "id": 12,
+      "start": 37.85,
+      "end": 41,
+      "text": "ke hidup, darurat, dan investasi."
+    },
+    {
+      "id": 13,
+      "start": 41.05,
+      "end": 44.9,
+      "text": "Apa pun metodenya, pertebal dulu aset likuid"
+    },
+    {
+      "id": 14,
+      "start": 44.95,
+      "end": 48.8,
+      "text": "minimal enam sampai dua belas bulan."
+    },
+    {
+      "id": 15,
+      "start": 49,
+      "end": 54.8,
+      "text": "Sisa surplus saat musim ramai baru dikunci di aset jangka panjang."
+    },
+    {
+      "id": 16,
+      "start": 55,
+      "end": 59.8,
+      "text": "Kamu tim gaji diri sendiri atau split persentase? Komen!"
+    }
+  ],
+  "missing": [],
+  "warnings": [],
+  "hashes": {
+    "brief": "66459934dfb32ca47c02b67cbd278219acd3cf2d17bed8392e8dd0fe7efda4d8",
+    "vo": "400d32ec177b3f1d608cc96ffbe9213237e8c1bd7c242f546d2eca82ac3a14df",
+    "mapping": "2557e6f7afe777f2f823acaeb7bd0441cd6be40225e027b1dbafaca849eada0c"
+  },
+  "output": "output/final_video.mp4"
+}
