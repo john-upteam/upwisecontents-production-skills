@@ -1,5 +1,12 @@
 # Upwise Contents Production Skills
 
+## AGY Preproduction v2
+
+Untuk B9 Whiteboard Animation dan B15 Storybook Economics, unggah [ZIP pembaruan](exports/AGY-Preproduction-v2.zip) ke AGY dan kirim [prompt pemasangan](exports/AGY-Preproduction-v2/PROMPT-UPDATE-AGY.txt). AGY menyusun 12 berkas sesuai [kontrak](exports/AGY-Preproduction-v2/KONTRAK.md). Kirim ZIP episode yang dihasilkan ke Codex dengan pesan “Proses ZIP AGY v2 ini dan buat pratinjau sesuai gaya dan narator di paket.” Codex memeriksa pembaruan dan memakai renderer bersama. Tidak perlu membuka terminal.
+
+Contoh uji [B9](exports/AGY-Preproduction-v2/contoh-B9.zip) dan [B15](exports/AGY-Preproduction-v2/contoh-B15.zip) memakai naskah yang sama. Pratinjau dapat dibuat sebelum rekaman. VO aktual dan sinkronisasi diperlukan untuk final. Musik lokal tidak disertakan. Paket v1 dan gaya lain tetap mengikuti alur sebelumnya.
+
+
 ## Prompt pertama di Codex
 
 Buka folder kerja di Codex Desktop. Salin pesan berikut ke chat. Codex akan menangani terminal. Jika ZIP sudah siap, lampirkan dan tambahkan pesan kedua dalam chat yang sama.

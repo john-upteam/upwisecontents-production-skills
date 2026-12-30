@@ -1,0 +1,17 @@
+{
+  "bgm": "none",
+  "effects": [
+    {
+      "scene": "scene-01",
+      "at": "trigger",
+      "sound": "tap",
+      "db": -24
+    },
+    {
+      "scene": "scene-02",
+      "at": 3.78,
+      "sound": "coin",
+      "db": -20
+    }
+  ]
+}

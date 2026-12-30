@@ -1,0 +1,56 @@
+[
+  {
+    "scene": "scene-01",
+    "events": [
+      {
+        "target": "gold",
+        "type": "move",
+        "at": 2.6,
+        "duration": 0.93,
+        "to": [
+          278,
+          610
+        ]
+      },
+      {
+        "target": "hero",
+        "type": "bounce",
+        "at": "trigger",
+        "duration": 0.58
+      },
+      {
+        "target": "marks",
+        "type": "pop",
+        "at": 2.7,
+        "duration": 0.42
+      }
+    ]
+  },
+  {
+    "scene": "scene-02",
+    "events": [
+      {
+        "target": "gold",
+        "type": "move",
+        "at": 2.79,
+        "duration": 1.04,
+        "to": [
+          408,
+          423
+        ]
+      },
+      {
+        "target": "hero",
+        "type": "point",
+        "at": 2.3,
+        "duration": 1.5
+      },
+      {
+        "target": "amount",
+        "type": "pop",
+        "at": 3.85,
+        "duration": 0.5
+      }
+    ]
+  }
+]

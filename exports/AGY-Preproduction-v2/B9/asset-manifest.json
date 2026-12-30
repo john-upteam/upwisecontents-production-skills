@@ -1,0 +1,27 @@
+{
+  "episodeSlug": "satu-koin-b9",
+  "schemaVersion": "1.0.0",
+  "mode": "plan-only",
+  "assets": [
+    {
+      "id": "art-ST01",
+      "catalogId": "ST01",
+      "category": "code_graphic",
+      "reusedInScenes": [
+        "scene-01"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    },
+    {
+      "id": "art-ST12",
+      "catalogId": "ST12",
+      "category": "code_graphic",
+      "reusedInScenes": [
+        "scene-02"
+      ],
+      "relativePath": null,
+      "availability": "available"
+    }
+  ]
+}

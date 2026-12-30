@@ -1,0 +1,72 @@
+[
+  {
+    "scene": "scene-01",
+    "strokes": [
+      {
+        "target": "title",
+        "at": 0,
+        "duration": 0.68
+      },
+      {
+        "target": "hero",
+        "at": 0.72,
+        "duration": 0.86
+      },
+      {
+        "target": "shop",
+        "at": 1.62,
+        "duration": 0.5
+      },
+      {
+        "target": "gold",
+        "at": 2.15,
+        "duration": 0.32
+      },
+      {
+        "target": "marks",
+        "at": 3.8,
+        "duration": 0.32
+      }
+    ]
+  },
+  {
+    "scene": "scene-02",
+    "strokes": [
+      {
+        "target": "title",
+        "at": 0,
+        "duration": 0.57
+      },
+      {
+        "target": "hero",
+        "at": 0.62,
+        "duration": 0.78
+      },
+      {
+        "target": "daily",
+        "at": 1.44,
+        "duration": 0.36
+      },
+      {
+        "target": "saving",
+        "at": 1.84,
+        "duration": 0.48
+      },
+      {
+        "target": "gold",
+        "at": 2.36,
+        "duration": 0.28
+      },
+      {
+        "target": "left",
+        "at": 3.9,
+        "duration": 0.34
+      },
+      {
+        "target": "right",
+        "at": 4.27,
+        "duration": 0.52
+      }
+    ]
+  }
+]

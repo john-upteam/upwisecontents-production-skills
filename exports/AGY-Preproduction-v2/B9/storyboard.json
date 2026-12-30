@@ -1,0 +1,144 @@
+{
+  "episodeSlug": "satu-koin-b9",
+  "schemaVersion": "1.0.0",
+  "mode": "plan-only",
+  "director": {
+    "style": "B9"
+  },
+  "catalogVersion": {
+    "animations": "1.1.0"
+  },
+  "narrator": "devlin",
+  "voiceId": "2176094a92fc4008a0aa6e981dae3d2f",
+  "voiceName": "sampel",
+  "cast": [
+    {
+      "alias": "devlin",
+      "voiceName": "sampel",
+      "voiceId": "2176094a92fc4008a0aa6e981dae3d2f",
+      "appearance": "Rambut pendek, dasi navy",
+      "speaks": true,
+      "role": "narrator"
+    }
+  ],
+  "multiVoice": false,
+  "unresolved": [],
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16"
+  },
+  "fps": 30,
+  "duration": 10,
+  "cues": [
+    {
+      "cueId": 1,
+      "speaker": "devlin",
+      "text": "Uang jajan sering habis sebelum sempat menabung?",
+      "start": 0,
+      "end": 4.8
+    },
+    {
+      "cueId": 2,
+      "speaker": "devlin",
+      "text": "Coba sisihkan satu koin ke tabungan.",
+      "start": 5,
+      "end": 9.8
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-01",
+      "start": 0,
+      "end": 5,
+      "cueIds": [
+        1
+      ],
+      "visibleCharacters": [
+        "devlin"
+      ],
+      "setting": {
+        "environmentId": "home"
+      },
+      "assetRefs": [
+        "art-ST01"
+      ],
+      "props": [],
+      "actions": [
+        {
+          "componentId": "ST01",
+          "cueId": 1,
+          "character": "devlin",
+          "triggerWord": "habis",
+          "timeOffsetSec": 2.1,
+          "labels": [],
+          "values": [],
+          "startAction": "Devlin terkejut saat koin terakhir keluar dari kantong"
+        }
+      ],
+      "camera": {
+        "movement": "static"
+      },
+      "overlay": {
+        "tag": "SATU KOIN",
+        "title": "Uang jajan",
+        "subtitle": "Cepat habis?",
+        "onScreenText": "Uang jajan cepat habis?"
+      },
+      "financialComponent": {
+        "name": "Asset19HookCard",
+        "id": "19",
+        "format": "HTML"
+      },
+      "status": "mapped"
+    },
+    {
+      "id": "scene-02",
+      "start": 5,
+      "end": 10,
+      "cueIds": [
+        2
+      ],
+      "visibleCharacters": [
+        "devlin"
+      ],
+      "setting": {
+        "environmentId": "home"
+      },
+      "assetRefs": [
+        "art-ST12"
+      ],
+      "props": [],
+      "actions": [
+        {
+          "componentId": "ST12",
+          "cueId": 2,
+          "character": "devlin",
+          "triggerWord": "tabungan",
+          "timeOffsetSec": 8.35,
+          "labels": [
+            "Uang jajan",
+            "Tabungan"
+          ],
+          "values": [],
+          "startAction": "Pindahkan satu koin dari pos jajan ke tabungan"
+        }
+      ],
+      "camera": {
+        "movement": "static"
+      },
+      "overlay": {
+        "tag": "SATU KOIN",
+        "title": "Sisihkan dulu",
+        "subtitle": "Satu koin",
+        "onScreenText": "Sisihkan dulu"
+      },
+      "financialComponent": {
+        "name": "Asset22Checklist",
+        "id": "22",
+        "format": "HTML"
+      },
+      "status": "mapped"
+    }
+  ]
+}

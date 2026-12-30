@@ -1,0 +1,163 @@
+[
+  {
+    "scene": "scene-01",
+    "objects": [
+      {
+        "id": "title",
+        "kind": "label",
+        "at": [
+          270,
+          172
+        ],
+        "size": 34,
+        "text": "Uang jajan habis?"
+      },
+      {
+        "id": "hero",
+        "kind": "actor",
+        "at": [
+          144,
+          442
+        ],
+        "size": 150,
+        "actor": "devlin",
+        "mood": "wow"
+      },
+      {
+        "id": "shop",
+        "kind": "bag",
+        "at": [
+          365,
+          440
+        ],
+        "size": 157,
+        "color": "ed845f"
+      },
+      {
+        "id": "gold",
+        "kind": "coin",
+        "at": [
+          364,
+          360
+        ],
+        "size": 51,
+        "color": "ffcd57"
+      },
+      {
+        "id": "marks",
+        "kind": "path",
+        "at": [
+          221,
+          346
+        ],
+        "size": 3,
+        "points": [
+          [
+            0,
+            13
+          ],
+          [
+            20,
+            -6
+          ],
+          [
+            18,
+            13
+          ],
+          [
+            40,
+            0
+          ]
+        ],
+        "color": "b83433"
+      }
+    ]
+  },
+  {
+    "scene": "scene-02",
+    "objects": [
+      {
+        "id": "title",
+        "kind": "label",
+        "at": [
+          270,
+          172
+        ],
+        "size": 34,
+        "text": "Sisihkan dulu"
+      },
+      {
+        "id": "hero",
+        "kind": "actor",
+        "at": [
+          267,
+          335
+        ],
+        "size": 132,
+        "actor": "devlin",
+        "mood": "happy"
+      },
+      {
+        "id": "daily",
+        "kind": "bag",
+        "at": [
+          119,
+          541
+        ],
+        "size": 146,
+        "color": "ef9267"
+      },
+      {
+        "id": "saving",
+        "kind": "jar",
+        "at": [
+          407,
+          539
+        ],
+        "size": 150,
+        "color": "64ae92"
+      },
+      {
+        "id": "gold",
+        "kind": "coin",
+        "at": [
+          119,
+          420
+        ],
+        "size": 51,
+        "color": "ffcd57"
+      },
+      {
+        "id": "left",
+        "kind": "label",
+        "at": [
+          119,
+          668
+        ],
+        "size": 25,
+        "text": "Jajan"
+      },
+      {
+        "id": "right",
+        "kind": "label",
+        "at": [
+          407,
+          668
+        ],
+        "size": 25,
+        "text": "Tabungan"
+      },
+      {
+        "id": "amount",
+        "kind": "price",
+        "at": [
+          270,
+          713
+        ],
+        "size": 29,
+        "amount": 1000,
+        "color": "95402e"
+      }
+    ]
+  }
+]

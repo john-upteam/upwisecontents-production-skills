@@ -17,6 +17,10 @@ const final=process.argv[3]==='--final'
 plan.production=final||process.argv[3]==='--avatar'
 const mapPath=path.join(dir,'input/mapping.json')
 const mapping=fs.existsSync(mapPath)?JSON.parse(fs.readFileSync(mapPath,'utf8').replace(/^\uFEFF/,'')):{}
+if(mapping.preproductionV2){
+  execFileSync(process.execPath,['scripts/agy/run.mjs',id,final?'final':process.argv[3]==='--sheet'?'sheet':'preview'],{stdio:'inherit'})
+  process.exit(0)
+}
 if(mapping.directorStyle){
   const {deliver}=await import('./stickman/deliver.mjs')
   if(!final)throw Error('Gunakan preview native sesuai work/director/plan.json dan panduan gaya.')

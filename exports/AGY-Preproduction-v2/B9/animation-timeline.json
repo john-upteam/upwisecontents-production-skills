@@ -1,0 +1,32 @@
+[
+  {
+    "scene": "scene-01",
+    "events": [
+      {
+        "target": "gold",
+        "type": "move",
+        "at": 2.6,
+        "duration": 0.93,
+        "to": [
+          278,
+          610
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "scene-02",
+    "events": [
+      {
+        "target": "gold",
+        "type": "drag",
+        "at": 2.79,
+        "duration": 1.04,
+        "to": [
+          408,
+          423
+        ]
+      }
+    ]
+  }
+]

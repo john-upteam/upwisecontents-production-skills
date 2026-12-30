@@ -1,3 +1,4 @@
+import {compile} from '../agy/contract.mjs'
 import {select} from './director.mjs'
 import fs from 'node:fs'
 import {pathToFileURL} from 'node:url'
@@ -52,6 +53,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  try{
  const payload=JSON.parse(fs.readFileSync(0,'utf8').replace(/^\uFEFF/,'')),{book,manifest,srt}=payload
  validate(book,manifest)
+ if(payload.v2)compile(book,payload.v2)
  const rows=srt.replace(/^\uFEFF/,'').trim().split(/\r?\n\s*\r?\n/)
  const ts=v=>new Date(Math.round(v*1000)).toISOString().slice(11,23).replace('.',',')
  ok(rows.length===book.cues.length,'jumlah SRT')

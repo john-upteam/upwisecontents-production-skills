@@ -1,3 +1,5 @@
+Untuk B9 dan B15 gunakan exports/AGY-Preproduction-v2.zip bersama exports/AGY-Preproduction-v2/PROMPT-UPDATE-AGY.txt. Panduan di bawah tetap berlaku untuk v1.
+
 # Prompt sekali pakai untuk AGY — buat workflow konten stickman
 
 Kerjakan langsung di workspace AGY yang berisi workflow konten Instagram saya. Buat salinan terpisah dari seluruh alur yang biasa saya panggil sekali untuk menghasilkan ZIP. Beri nama pemanggil baru "konten-ig-stickman" sesuai konvensi skill di workspace ini. Tujuan akhirnya adalah satu perintah per episode. Pada tahap ini buat skill, dokumentasi, dan uji lokal saja.
