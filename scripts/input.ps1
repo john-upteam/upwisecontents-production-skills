@@ -1,5 +1,13 @@
 param([Parameter(Mandatory)][string]$Id,[string]$Brief,[string]$Srt,[Parameter(Mandatory)][string]$Zip)
 $ErrorActionPreference='Stop'
+if(!$env:UPWISE_PARENT_CHECKED){
+  node (Join-Path $PSScriptRoot 'update.mjs') --entry
+  if($LASTEXITCODE -eq 42){
+    & $PSCommandPath @PSBoundParameters
+    exit $LASTEXITCODE
+  }
+  if($LASTEXITCODE -ne 0){throw 'Pemeriksaan versi gagal. ZIP belum diproses.'}
+}
 Set-Location (Split-Path $PSScriptRoot)
 if($Id -cnotmatch '^\d{4}-\d\d-\d\d-\d\d-[a-z0-9]+(-[a-z0-9]+)*$'){throw 'ID tidak valid'}
 Add-Type -AssemblyName System.IO.Compression.FileSystem

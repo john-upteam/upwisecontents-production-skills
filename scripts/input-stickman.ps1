@@ -1,5 +1,11 @@
 param([Parameter(Mandatory)][string]$Id,[Parameter(Mandatory)][string]$Zip,[switch]$CheckOnly)
 $ErrorActionPreference='Stop'
+node (Join-Path $PSScriptRoot 'update.mjs') --entry
+if($LASTEXITCODE -eq 42){
+  & $PSCommandPath @PSBoundParameters
+  exit $LASTEXITCODE
+}
+if($LASTEXITCODE -ne 0){throw 'Pemeriksaan versi gagal. ZIP belum diproses.'}
 $source=(Resolve-Path -LiteralPath $Zip).Path
 Set-Location (Split-Path $PSScriptRoot)
 if($Id -cnotmatch '^\d{4}-\d\d-\d\d-\d\d-[a-z0-9]+(-[a-z0-9]+)*$'){throw 'ID tidak valid'}

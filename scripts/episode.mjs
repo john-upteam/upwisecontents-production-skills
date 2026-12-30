@@ -1,7 +1,13 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import {execFileSync} from 'node:child_process'
+import {execFileSync,spawnSync} from 'node:child_process'
 import {fileURLToPath} from 'node:url'
+const check=spawnSync(process.execPath,[fileURLToPath(new URL('./update.mjs',import.meta.url)),'--entry'],{stdio:'inherit'})
+if(check.status===42){
+  const retry=spawnSync(process.execPath,process.argv.slice(1),{stdio:'inherit'})
+  process.exit(retry.status??1)
+}
+if(check.status!==0)process.exit(1)
 const [archive,lookId,voiceId,givenId]=process.argv.slice(2)
 if(!archive||![lookId,voiceId].every(v=>v&&/^[a-zA-Z0-9_-]{1,128}$/.test(v)))throw Error('Gunakan ZIP, avatar ID, voice ID dan opsional ID episode.')
 const zip=path.resolve(archive)
@@ -17,7 +23,7 @@ const id=givenId||date+'-'+pad(i)+'-'+slug
 if(!/^\d{4}-\d\d-\d\d-\d\d-[a-z0-9]+(-[a-z0-9]+)*$/.test(id)||id.length>100||fs.existsSync('contents/'+id))throw Error('Gunakan ID episode baru')
 const run=(exe,...args)=>execFileSync(exe,args,{stdio:'inherit'})
 console.log('Episode',id)
-run('pwsh','-NoProfile','-File','scripts/input.ps1','-Id',id,'-Zip',zip)
+execFileSync('pwsh',['-NoProfile','-File','scripts/input.ps1','-Id',id,'-Zip',zip],{stdio:'inherit',env:{...process.env,UPWISE_PARENT_CHECKED:'1'}})
 const dir='contents/'+id
 fs.writeFileSync(dir+'/input/mapping.json',JSON.stringify({version:1,components:{},avatar:{lookId,voiceId}},null,2),{flag:'wx'})
 const music=process.env.UPWISE_BGM||'bahan/bgm-1.MP3'

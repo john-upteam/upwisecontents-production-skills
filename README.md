@@ -32,9 +32,28 @@ Lanjutkan hingga MP4 final 9:16, 1080×1920, 30 fps dan periksa hasilnya.
 
 Jika membuka sesi baru, pilih folder repo agar Codex menemukan skill proyek. Perangkat baru mungkin meminta izin instalasi atau login HeyGen.
 
+## Pembaruan otomatis sebelum setiap ZIP
+
+Setelah fitur ini terpasang, cukup kirim ZIP dan ID seperti biasa. Codex memeriksa cabang main di GitHub sebelum membaca arsip. Importir presenter dan stickman juga memeriksa versi saat dijalankan langsung. Proses ini hanya mengambil perubahan dari GitHub. ZIP dan hasil produksi tetap lokal.
+
+- Jika versi sama, impor dilanjutkan.
+- Jika ada versi baru yang bisa diterapkan tanpa menimpa pekerjaan lokal, repo diperbarui dengan fast-forward. Codex menggunakan skill terbaru setelah validasi.
+- Jika GitHub tidak dapat dihubungi, validasi gagal, berkas Git sedang diedit atau riwayat bercabang, impor ditunda. Codex menjelaskan penyebabnya sebelum memakai kredit.
+- Gunakan clone Git resmi di cabang main. Salinan sumber ZIP tanpa riwayat Git memerlukan clone baru di folder terpisah.
+
+**Perangkat yang sudah memakai versi lama** perlu mengambil fitur ini satu kali. Kirim pesan berikut di chat Codex pada perangkat tersebut. Untuk clone baru, langkah ini tidak diperlukan.
+
+```text
+Aktifkan pembaruan otomatis sebelum setiap ZIP dari
+https://github.com/john-upteam/upwisecontents-production-skills.git
+Periksa origin dan main, pertahankan pekerjaan lokal, lalu perbarui dengan git pull --ff-only origin main jika aman.
+Jika belum ada clone Git, clone ke folder baru. Baca ulang AGENTS.md dan kedua SKILL.md.
+Jalankan setup perangkat dan node scripts/update.mjs untuk memastikan pengecekan aktif.
+```
+
 ## Cara memperbarui skill di perangkat lain
 
-Perubahan lokal belum otomatis tersedia di perangkat lain. Jalankan prompt pertama sekali setelah mengubah skill. Setelah Codex mengonfirmasi push berhasil, jalankan prompt kedua di setiap perangkat yang ingin diperbarui. Keduanya cukup dikirim lewat chat Codex.
+Sesudah mengubah skill di perangkat utama, gunakan prompt pertama untuk menerbitkannya. Perangkat lain mengambil perubahan saat menerima ZIP. Prompt kedua hanya diperlukan bila ingin memperbarui lebih awal.
 
 ### 1. Perangkat utama — terbitkan perubahan
 
@@ -79,7 +98,7 @@ Jika sesi lama masih memakai petunjuk sebelumnya, buka chat Codex baru di folder
 
 ## Petunjuk untuk Codex
 
-Jika repo belum tersedia, clone ke subfolder kosong. Bila Git belum terpasang, gunakan pengelola paket resmi perangkat atau unduh snapshot sumber GitHub dari cabang main ke folder baru. Jangan menimpa folder proyek yang sudah ada. Baca [AGENTS.md](AGENTS.md) dan ikuti alur di sana.
+Jika repo belum tersedia, clone ke subfolder kosong. Bila Git belum terpasang, gunakan pengelola paket resmi perangkat lalu clone cabang main ke folder baru. Jangan menimpa folder proyek yang sudah ada. Baca [AGENTS.md](AGENTS.md) dan ikuti alur di sana.
 
 Di Windows jalankan `.\setup.cmd` dari akar repo. Peluncur memeriksa PowerShell 7, Git, Node.js, FFmpeg, ffprobe dan Chrome serta memasang alat yang belum tersedia melalui WinGet. Selanjutnya Codex memasang paket npm terkunci, menjalankan tes dan memeriksa render. Pengulangan pada instalasi yang sama hanya memeriksa kesiapan. Untuk uji lengkap ulang gunakan `node scripts/device.mjs --full`.
 
