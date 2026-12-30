@@ -15,3 +15,6 @@ node_modules/
 Thumbs.db
 .cache/
 !/exports/AGY-Stickman-v1.1.0/contoh-episode.zip
+/bahan/
+*.pfx
+.npmrc

@@ -1,0 +1,93 @@
+# Studio video vertikal
+
+Buka folder ini sebagai workspace Codex. Skill `setup-konten-video` dan `stickman-video` berada di .agents/skills. Baca AGENTS.md untuk batas penggunaan layanan, media dan kredit. Seluruh proses instalasi dan uji lokal berjalan tanpa HeyGen.
+
+## Pasang di Windows
+
+Jika belum terpasang, jalankan perintah berikut di PowerShell. Lewati paket yang sudah tersedia. Gunakan Node LTS 24 atau lebih baru, PowerShell 7, Chrome, FFmpeg dengan libx264 dan ffprobe.
+
+```powershell
+winget install -e --id Git.Git
+winget install -e --id OpenJS.NodeJS.LTS
+winget install -e --id Microsoft.PowerShell
+winget install -e --id Gyan.FFmpeg
+winget install -e --id Google.Chrome
+```
+
+Buka terminal baru. Setelah repo privat tersedia, masuk ke GitHub dengan akun yang punya akses dan jalankan
+
+```powershell
+git clone https://github.com/john-upteam/upwisebank-konten.git
+cd upwisebank-konten
+npm.cmd run setup:device
+```
+
+Jika memakai bundle sebelum push, ganti perintah clone dengan `git clone .\upwisebank-konten.bundle upwisebank-konten`. Origin dari bundle mengarah ke berkas lokal. Ganti dengan `git remote set-url origin https://github.com/john-upteam/upwisebank-konten.git` saat repo tersedia. Jika memakai ZIP, ekstrak dan jalankan setup dari folder yang berisi package.json.
+
+Setup menjalankan npm ci dari lockfile, tes, pemeriksaan alat, lalu render uji lokal. Perlu internet untuk registry npm. Render memakai Chrome lokal tanpa membuka profil pengguna. Jika Chrome berada di lokasi lain, isi `$env:REEL_CHROME` dengan path executable. Untuk diagnosis jalankan `npm.cmd run doctor`, `npm.cmd run test` dan `npm.cmd run smoke` secara terpisah.
+
+Uji membuat ID unik di contents, memakai komponen 19 dari registry asli dan nada uji singkat, lalu memeriksa MP4 1080×1920, 30 fps, 60 frame, AAC dan dekode penuh. Pada macOS/Linux gunakan npm sebagai pengganti npm.cmd dan pasang sendiri pwsh, Chrome, Node serta FFmpeg. Platform uji adalah Windows. Ketersediaan font seperti Arial dan Comic Sans MS dapat memengaruhi hasil di OS lain.
+
+## Episode presenter
+
+Jalankan dari akar repo. Gunakan ID baru untuk setiap versi. Contoh ini memakai ZIP lengkap berisi tepat satu Markdown, satu SRT, B-roll PNG/JPG/MP4 dan broll-prompts.txt opsional. Periksa dahulu daftar arsip. Jangan menjalankan kode dari ZIP.
+
+```powershell
+$id = '2027-01-01-01-contoh'
+npm.cmd run konten:input -- -Id $id -Zip ".\bahan\episode.zip"
+npm.cmd run konten:audio -- $id --plan
+```
+
+Untuk sumber terpisah gunakan `npm.cmd run konten:input -- -Id $id -Brief .\bahan\brief.md -Srt .\bahan\vo.srt -Zip .\bahan\media.zip`. Lihat [contoh brief](contoh/brief.md). Tabel Visual otomatis dan Pemetaan Visual Brief tujuh kolom didukung. Untuk format khusus, periksa [kontrak](.agents/skills/setup-konten-video/references/pemetaan.md).
+
+Di contents/ID periksa input/brief.md, input/vo.srt, work/report.json, work/asset-requests.json dan work/storyboard.json. SRT menjadi acuan ucapan dan waktu. Laporkan konflik sebelum produksi. Storyboard memakai koordinat dasar 720×1280. Komposisi akhir memakai 1080×1920. Setelah perubahan, jalankan `npm.cmd run konten:setup -- $id`.
+
+### Grafis
+
+Renderer standar memakai tampilan lokal. Untuk komponen TSX asli gunakan input/mapping.json seperti contoh berikut. Pertahankan konfigurasi avatar atau layer lain jika sudah ada.
+
+```json
+{
+  "version": 1,
+  "components": {},
+  "finance50": true,
+  "layers": [
+    {"start": 0, "end": 2, "assetId": "19", "props": {"title": "Dana darurat", "badge": "BISNIS"}}
+  ]
+}
+```
+
+Jika menetapkan layers, sertakan seluruh adegan dan media, misalnya `{"start":2,"end":5,"file":"broll-scene-02.png"}`. Tanpa layers, sistem menurunkannya dari tabel. Cocokkan props dengan interface di vendor/remotion-finance-50/src/components. Sebagian komponen memiliki nilai contoh, jadi periksa teks dan angka sebelum final. Pilih satu mode per episode.
+
+Enam template di templates memakai animasi explainer-video dan teks serta durasi spesifik episode. Sesuaikan kode dan mapping sebelum memakainya untuk topik baru. Pilih melalui properti template dengan nilai DanaDarurat, KprMbt, DepositoP2P, Pesangon, Pendidikan atau Kris. Jalankan perencanaan audio dahulu. Jangan menetapkan template untuk renderer umum atau stickman.
+
+### Suara, avatar dan hasil
+
+1. Hubungkan ulang HeyGen di Codex perangkat baru untuk pekerjaan yang diizinkan. Periksa akses look, voice, kompatibilitas dan saldo tiap akun. ID default ada di config/production.json. Pilih sendiri lewat objek avatar dengan lookId dan voiceId di mapping.json. Izin lama tidak berpindah. Perintah npm tidak mengirim data atau membeli kredit.
+2. Simpan VO di input/assets/vo-master.wav dan waktu sumber di input/vo-timing.json. Gunakan original_words atau ranges seperti `{"ranges":[{"id":1,"start":0.1,"end":1.8}]}` dengan satu rentang per cue dalam detik. Jalankan `npm.cmd run konten:audio -- $id`. Pastikan work/master.wav dan potongan work/avatar-audio tersedia. Master tidak ditimpa.
+3. Untuk adegan avatar gunakan potongan sesuai namanya setelah memperoleh izin. Periksa MP4 hasil HeyGen. Simpan sebagai input/assets/heygen-pembuka.mp4, heygen-tengah.mp4, heygen-tengah-2.mp4 atau heygen-penutup.mp4 sesuai work/audio-plan.json. Durasi harus cocok dengan slot. Klip siap pakai di work/clips/pembuka.mp4 dan seterusnya diprioritaskan.
+4. Sediakan sendiri musik berizin di input/assets/bgm-1.MP3. Mix mengikuti preset -10 dB, ducking saat VO dan normalisasi -14 LUFS. Jika tanpa musik tambahkan `--tanpa-bgm` setelah ID pada perintah mix.
+
+```powershell
+npm.cmd run konten:mix -- $id
+npm.cmd run preview -- $id --sheet
+npm.cmd run konten:final -- $id
+ffprobe -v error -show_streams "contents/$id/output/final_video.mp4"
+```
+
+Periksa sampel adegan sebelum final. Sesudahnya dengarkan VO, cek sinkronisasi bibir, keterbacaan teks dan batas awal/akhir. Renderer memilih work/mix-stereo.wav lalu work/master.wav jika mix belum dibuat. Sisakan ruang untuk frame JPEG di work. MP4 final tidak ditimpa.
+
+## Stickman
+
+Ikuti [skill stickman](.agents/skills/stickman-video/SKILL.md) dan [panduan AGY](exports/AGY-Stickman-v1.1.0/PANDUAN.md). Untuk memeriksa contoh tanpa menulis episode jalankan
+
+```powershell
+npm.cmd run stickman:input -- -Id 2027-01-01-02-belanja -Zip exports/AGY-Stickman-v1.1.0/contoh-episode.zip -CheckOnly
+```
+
+## Portabilitas dan hak akses
+
+- [Explainer Video](https://github.com/doorlessai/explainer-video) memakai motion.js di vendor/explainer-video dan scripts/stickman beserta lisensi MIT. Snapshot mengikuti modul produksi lokal.
+- [Stickman Video Director](https://github.com/doorlessai/stickman-video-director/tree/a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88) memakai modul dan adaptasi di config/stickman, termasuk lisensi MIT. Lihat [asal modul](config/stickman/README.md). Repo hulu penuh dan koleksi medianya tidak dibutuhkan. Tidak ada submodule atau symlink eksternal.
+- vendor/remotion-finance-50 berisi seluruh sumber dari remotion-finance-50-assets.zip dengan SHA-256 E5C41D0A290CB7569F15BEABAD3E20FCA2E2EEFE87B3012F9EC9CF4B5409CF29. Arsip tidak menyertakan lisensi distribusi. Simpan repo privat dan periksa hak penggunaan sebelum berbagi. Periksa juga lisensi Remotion untuk tim.
+- Git mengabaikan contents, bahan lokal, node_modules, kredensial dan hasil render. Pindahkan bahan episode secara terpisah lewat penyimpanan yang berizin. Data uji pilot hanya berupa JSON. Jangan menaruh token di kode, mapping atau URL Git.
