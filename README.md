@@ -1,10 +1,36 @@
 # Upwise Contents Production Skills
 
-Di Codex Desktop, gunakan workspace yang bisa ditulis. Cukup kirim pesan ini di chat.
+## Prompt pertama di Codex
 
-> Jalankan https://github.com/john-upteam/upwisecontents-production-skills.git dan siapkan perangkat ini sampai siap menerima ZIP, avatar ID dan voice ID. Baca AGENTS.md repo dan kerjakan setup otomatis.
+Buka folder kerja di Codex Desktop. Salin pesan berikut ke chat. Codex akan menangani terminal. Jika ZIP sudah siap, lampirkan dan tambahkan pesan kedua dalam chat yang sama.
 
-Codex menangani terminal. Izinkan akses jaringan dan pemasangan aplikasi saat diminta. Setelah siap, lanjutkan di workspace yang sama dengan melampirkan ZIP dan menuliskan avatar ID serta voice ID. Untuk sesi baru buka folder repo atau sertakan lagi URL. Repo tidak memasang skill global.
+```text
+Siapkan perangkat ini untuk produksi video dari repo
+https://github.com/john-upteam/upwisecontents-production-skills.git
+
+Clone repo jika belum ada, lalu baca AGENTS.md dan README.md di dalamnya.
+Jalankan setup otomatis, tes, dan render uji sampai lulus.
+Gunakan skill $setup-konten-video untuk setiap ZIP presenter.
+Jika skill belum muncul, baca langsung .agents/skills/setup-konten-video/SKILL.md di repo.
+Jika belum ada lampiran, beri tahu saya saat siap menerima ZIP, avatar ID, dan voice ID.
+Jangan gunakan kredit HeyGen selama setup.
+```
+
+## Prompt untuk video pertama dan berikutnya
+
+Lampirkan ZIP di workspace yang sama dan ganti kedua nilai dalam tanda kurung siku.
+
+```text
+Gunakan $setup-konten-video untuk menyiapkan ZIP terlampir.
+Avatar ID: [isi ID avatar]
+Voice ID: [isi ID suara]
+
+Pertahankan SRT asli dan gunakan B-roll dari ZIP. Laporkan konflik sebelum produksi.
+Setelah validasi, minta izin untuk unggahan dan kredit HeyGen jika diperlukan.
+Lanjutkan hingga MP4 final 9:16, 1080×1920, 30 fps dan periksa hasilnya.
+```
+
+Jika membuka sesi baru, pilih folder repo agar Codex menemukan skill proyek. Perangkat baru mungkin meminta izin instalasi atau login HeyGen.
 
 ## Petunjuk untuk Codex
 
