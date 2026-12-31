@@ -1,3 +1,4 @@
+import {direction} from './stickman/direction.mjs'
 import {validate} from './stickman/validate.mjs'
 import {wordAt} from '../config/stickman/b-word-cues.mjs'
 import {bStyleCaptionLayout,bStylePortraitSafeArea} from '../config/stickman/b-style-portrait.mjs'
@@ -40,6 +41,7 @@ export function attachDirector(dir,plan) {
   }
  }
  const layout={...book.format,style:profile.style,captionSize:68}
- plan.director={caption:bStyleCaptionLayout(layout),safe:bStylePortraitSafeArea(layout),profile:profile.baseline_id,book,anchors}
- fs.writeFileSync(path.join(dir,'work/director-sync.json'),JSON.stringify({profile:profile.baseline_id,anchors},null,2))
+ const visual=direction(book,Object.fromEntries(plan.cues.map(c=>[c.id,c.starts])))
+ plan.director={visual,caption:bStyleCaptionLayout(layout),safe:bStylePortraitSafeArea(layout),profile:profile.baseline_id,book,anchors}
+ fs.writeFileSync(path.join(dir,'work/director-sync.json'),JSON.stringify({profile:profile.baseline_id,anchors,...(visual?{visual}:{})},null,2))
 }

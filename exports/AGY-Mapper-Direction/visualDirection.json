@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "style": "Stickman Mapper 1.1.0",
+  "audio": "none",
+  "scenes": [
+    {
+      "scene": "scene-01",
+      "component": "ST21",
+      "beat": "none",
+      "environment": "home",
+      "zoom": 1.04,
+      "transition": "cut",
+      "fx": [
+        {
+          "word": "tumpukan",
+          "sound": "tap"
+        }
+      ]
+    },
+    {
+      "scene": "scene-02",
+      "component": "ST22",
+      "beat": "none",
+      "environment": "office",
+      "zoom": 1.04,
+      "transition": "cut",
+      "fx": [
+        {
+          "word": "scroll",
+          "sound": "tick"
+        }
+      ]
+    },
+    {
+      "scene": "scene-03",
+      "component": "ST23",
+      "beat": "none",
+      "environment": "home",
+      "zoom": 1.04,
+      "transition": "cut",
+      "fx": [
+        {
+          "word": "stres",
+          "sound": "down"
+        }
+      ]
+    },
+    {
+      "scene": "scene-04",
+      "component": "ST24",
+      "beat": "none",
+      "environment": "city",
+      "zoom": 1.04,
+      "transition": "cut",
+      "fx": [
+        {
+          "word": "feed",
+          "sound": "swish"
+        }
+      ]
+    },
+    {
+      "scene": "scene-05",
+      "component": "ST25",
+      "beat": "notification",
+      "environment": "city",
+      "zoom": 1.06,
+      "transition": "coin",
+      "fx": [
+        {
+          "word": "promo",
+          "sound": "up"
+        }
+      ]
+    },
+    {
+      "scene": "scene-06",
+      "component": "ST26",
+      "beat": "drain",
+      "environment": "home",
+      "zoom": 1.04,
+      "transition": "hold",
+      "fx": [
+        {
+          "word": "sikat",
+          "sound": "coin"
+        }
+      ]
+    }
+  ]
+}

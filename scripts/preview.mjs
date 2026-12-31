@@ -72,6 +72,13 @@ if(frameBased){
   }
 }
 if(useLibrary)attachDirector(dir,plan)
+if(final&&plan.director?.visual){
+ const log=path.join(dir,'work/direction-audio.json')
+ const rendered=fs.existsSync(log)?JSON.parse(fs.readFileSync(log)):null
+ const visual=plan.director.visual
+ if(!fs.existsSync(mix)||rendered?.requestedAudio!==visual.audio||JSON.stringify(rendered.effects)!==JSON.stringify(visual.effects))
+   throw Error('Jalankan stickman:mix untuk arahan dan waktu VO terbaru')
+}
 if(plan.production)for(const s of plan.avatarClips){
   const name=s.clip
   const ready=path.join(dir,'work/clips',name)

@@ -1,3 +1,5 @@
+Untuk arahan Mapper ST01–ST26 baca exports/AGY-Mapper-Direction/PROMPT-AGY.txt dan PANDUAN.md di folder yang sama.
+
 Untuk B9 dan B15 gunakan exports/AGY-Preproduction-v2.zip bersama exports/AGY-Preproduction-v2/PROMPT-UPDATE-AGY.txt. Panduan di bawah tetap berlaku untuk v1.
 
 # Prompt sekali pakai untuk AGY — buat workflow konten stickman

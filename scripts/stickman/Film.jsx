@@ -7,6 +7,7 @@ const I='#172f49',G='#ffbf4e',M='#8fc6aa',D='#23695c',P='#fffaf0',R='#ea7959',in
 const step=(t,start,d=.48)=>S(start,start+d,t),pop=(t,start=0)=>Math.max(0,spring(t-start))
 const tr=(x,y,k=1,r=0)=>'translate('+x+' '+y+') rotate('+r+') scale('+k+')'
 const mix=(a,b,k)=>a.map((v,i)=>L(v,b[i],k))
+const Directed=React.createContext(false)
 const Palette=React.createContext(false)
 const Cast=React.createContext('devlin')
 function Tx({x=510,y,size=45,color=I,children,align='middle',rotate=0}){return <text x={x} y={y} textAnchor={align} fill={color} stroke="none" fontFamily={font} fontWeight="bold" fontSize={size} transform={'rotate('+rotate+' '+x+' '+y+')'}>{children}</text>}
@@ -20,15 +21,15 @@ function Arm({side,hand,point}){
 }
 function Actor({alias,t,x,y,k=1,look=0,tilt=0,mood='happy',l=[-105,320],r=[110,323],lp,rp,walk=0,sit=0}){
  const I=React.useContext(Palette)?'#1F3552':'#172f49',lead=React.useContext(Cast),kind=alias||lead,sari=kind==='sari-dewi',anya=kind==='anya-geraldine'
- const blink=sin(t*2.53)>.99,shock=mood==='shock',sad=mood==='sad',a=sin(t*8)*walk
+ const directed=React.useContext(Directed),blink=sin(t*2.53)>(directed ? .977 : .99),shock=mood==='shock',sad=mood==='sad',a=sin(t*8)*walk
  return <g transform={tr(x,y,k)} stroke={I} strokeWidth="10">
- {sari&&<path d="M-111 -18Q-140 97 -150 149Q0 197 150 149L111 -18Z" fill={I}/>}
- {anya&&<circle cx="-96" cy="-113" r="58" fill={I}/>}
+ {sari&&<path transform={directed?tr(0,0,1,4*sin(t*4)):undefined} d="M-111 -18Q-140 97 -150 149Q0 197 150 149L111 -18Z" fill={I}/>}
+ {anya&&<circle cx={-96+(directed?sin(t*4)*4:0)} cy={-113+(directed?6*sin(t*5):0)} r="58" fill={I}/>}
  {[-1,1].map(i=>{const fx=80*i+84*a*i+sit*103,fy=510-48*Math.max(0,i*Math.cos(t*8))*walk-30*sit
  return <g key={i}><path d={'M0 306L'+(42*i+sit*103+a*i*34+walk*32)+' '+(407-87*sit)+' '+fx+' '+fy} fill="none" strokeWidth="22"/><path d="M-14 0Q-15 -25 6 -24L40 -10Q53 3 37 4H-12Z" transform={'translate('+fx+' '+fy+') scale('+(sit?1:i)+' 1)'} fill={I}/></g>})}
  <path d="M0 83V307" strokeWidth="24"/><Arm side={-1} hand={l} point={lp}/><Arm side={1} hand={r} point={rp}/>
  {sari||anya?<g><path d="M-37 126H37L55 298H-55Z" fill={sari?ink:M}/><path d="M-24 126L0 212 24 126" fill={P}/><circle cy="253" r="9" fill={G} stroke="none"/></g>:<g><path d="M-24 124L0 147 22 124M-7 140L-29 249 -5 274 14 251 5 140Z" fill={ink} strokeWidth="8"/><path d="M-19 226L6 206" stroke={G} strokeWidth="8"/></g>}
- <g transform={tr(0,sin(t*4)*4,1,tilt+sin(t*3)*2)}>
+ <g transform={tr(0,sin(t*4)*4-(directed?12*Math.abs(a):0),1,tilt+sin(t*3)*2)}>
  <ellipse rx="119" ry="110" fill={P}/>
  <path d="M-110 23Q-150 -21 -116 -76L-132 -92 -83 -93Q-76 -117 -23 -127L-38 -145Q-4 -145 24 -129Q130 -139 124 -57L112 -16 86 -63Q35 -17 -46 -34L-32 -56Q-101 -48 -110 23Z" fill={I}/>
  <path d="M-79 -83Q-35 -116 20 -103M39 -103l21 5" stroke="#426077" fill="none" strokeWidth="7"/>
@@ -54,11 +55,11 @@ function Work({t,u,busy,labels}){
  {u>.42&&<Coin x={659-146*roll} y={944+138*fall-47*Math.sin(Math.PI*roll)} k={.75} r={roll*-220}/>}
  {u>.95&&<Lines x={592} y={1056} k={.64*(1-roll)}/>}</g>
 }
-function Graph({t,u,labels,values}){
+function Graph({t,u,labels,values,beat}){
  const pts=values.map((v,i)=>[422+88*i,885-261*(v-Math.min(...values))/(Math.max(...values)-Math.min(...values)||1)])
  const shrug=step(t,4,.55),q=step(u,-.58,3.33)
  return <g><Floor/><rect x="326" y="552" width="608" height="465" rx="24" fill={P}/><path d="M400 624V934H876" strokeWidth="6" fill="none"/>
- <path d={'M'+pts.map(p=>p.join(' ')).join('L')} stroke={D} strokeWidth="14" pathLength="1" strokeDasharray="1" strokeDashoffset={1-q} fill="none"/>
+ <path d={'M'+pts.map(p=>p.join(' ')).join('L')} stroke={beat==='trend'?R:D} strokeWidth="14" pathLength="1" strokeDasharray="1" strokeDashoffset={1-q} fill="none"/>
  {pts.map(([x,y],i)=><circle key={x} cx={x} cy={y} r={15*step(q,i*.18,.05)} fill={G} strokeWidth="5"/>)}
  <Actor t={t} x={266} y={939-51*step(t,0,.5)} k={.92} look={1-shrug} tilt={-10+22*shrug} mood={shrug>.4?'sad':'happy'} l={mix([-85,301],[-201,115],shrug)} r={mix([206,54-28*sin(t*3)],[201,115],shrug)} rp={shrug>.5?null:-40}/>
  <Tx x={706} y={1103} size={36} color={D}>{labels[0]}</Tx></g>
@@ -147,15 +148,15 @@ function Solo({id,t,u,labels}){
  {thinking?<g transform={tr(735,679,v,-12)}><Tx x={0} y={20} size={166} color={D}>?</Tx></g>:labels.length?<Card x={510} y={590} w={729} label={labels[0]} c={panic?R:cheer?M:G} k={v} size={52}/>:<Lines x={650} y={770} k={v}/>}
  {cheer&&Array.from({length:26},(_,i)=><rect key={i} transform={tr(115+i*32,730+((i*179+t*220)%556),spark,145*t+i*30)} width="14" height="32" fill={[R,G,M][i%3]} stroke="none"/>)}</g>
 }
-function Board({t,id,u,labels,values,partner}){
+function Board({t,id,u,labels,values,partner,beat}){
  const q=step(u,0,1.45),two=id==='ST17'
  const hi=Math.max(...values,1)
  return <g><Floor/>
  <Actor t={t} x={two?274:248} y={two?922:972} k={two?.84:.74} r={[196,63+sin(t*4)*30]} rp={-28} tilt={8*sin(t*2)} look={1}/>
  {two?<><Actor alias={partner} t={t+.3} x={753} y={922} k={.84} l={[-197,56+24*sin(t*4)]} lp={-132} look={-1} tilt={-9}/>
- {labels.map((l,i)=><Card key={i} x={288+i*447} y={649} c={i?M:G} label={l} w={397} r={i?5:-5} k={pop(u,.5*i)}/>)}</>:
+ {labels.map((l,i)=><Card key={i} x={288+i*447} y={649} c={i?M:G} label={l} w={397} r={i?5:-5} k={beat==='choice'?pop(t,1.2+i*1.5):pop(u,.5*i)}/>)}</>:
  id==='ST14'?<g transform={tr(644,872,pop(u),-4)}><rect x="-275" y="-175" width="550" height="337" rx="55" fill={G}/><Tx x={0} y={-10} size={Math.min(118,700/labels[0].length)}>{labels[0]}</Tx><Tx x={0} y={80} size={48}>{labels[1]}</Tx></g>:
- id==='ST15'?labels.map((l,i)=><g key={i} transform={tr(638,689+175*i,pop(u,i*.62))}><rect x="-256" y="-64" width="536" height="128" rx="20" fill={P}/><path d="M-218 0l20 19 37 -47" stroke={D} strokeWidth="14" fill="none"/><Tx x={-134} align="start" y={14} size={Math.min(42,555/l.length)}>{l}</Tx></g>):
+ id==='ST15'?labels.map((l,i)=><g key={i} transform={tr(638,689+175*i,beat==='checklist'?pop(t,[.55,2.58,4.13][i]):pop(u,i*.62))}><rect x="-256" y="-64" width="536" height="128" rx="20" fill={P}/><path d="M-218 0l20 19 37 -47" stroke={D} strokeWidth="14" fill="none"/><Tx x={-134} align="start" y={14} size={Math.min(42,555/l.length)}>{l}</Tx></g>):
  labels.map((l,i)=>{const h=values[i]/hi*401*q;return <g key={i} transform={tr(469+i*184,1155)}><rect x="-63" y={-h} width="126" height={h} rx="12" fill={[M,G,R][i]}/><Tx x={0} y={-h-31} size={37}>{values[i]}</Tx><Tx x={0} y={72} size={37}>{l}</Tx></g>})}</g>
 }
 function Backdrop({env}){
@@ -163,14 +164,47 @@ function Backdrop({env}){
  {env==='city'?Array.from({length:9},(_,i)=><g key={i} transform={tr(i*134-35,900+sin(i*2)*170)}><rect width="120" height={480-170*sin(i*2)}/><path d="M36 50h14m24 0h14M36 100h14m24 0h14M36 150h14m24 0h14" strokeWidth="18"/></g>):env==='office'?<path d="M0 610H256V941H0M132 610V941M0 781H256M875 535V1300M875 763H1080M875 963H1080M924 757V602M950 758V641M965 753L1022 609" />:env==='home'?<path d="M31 1370L16 1200H146L126 1370ZM85 1200Q-24 956 9 931Q97 940 85 1200Q86 930 170 920Q189 1049 85 1200M950 1298V733M866 733L910 599H994L1038 733Z"/>:null}
  </g>
 }
-function Stage({s,time}){
+function Atmos({cfg,t}){
+ const x=-45*step(t,0,5)
+ if(cfg.environment==='paper')return null
+ return <g transform={tr(x,0)} strokeWidth="5" opacity=".37" stroke="#9c8f72">
+ <path d="M-60 1300H1190V1430H-60Z" fill="#e7cd9f" stroke="none"/>
+ <g transform={tr(70,610)}><rect width="282" height="492" rx="115" fill="#bcdad4"/><circle cx="143" cy={148-t*8} r="72" fill="#ffcd6e" stroke="none"/><path d="M0 262H282M141 0V492" fill="none"/><path d="M-25 496H308" strokeWidth="16"/></g>
+ <g transform={tr(980,1315,1,4*sin(t*1.5))}><path d="M0 -92Q-149 -304 -94 -315Q2 -290 0 -92Q40 -360 112 -329Q138 -259 0 -92" fill="#77a988"/><path d="M-68 -120H68L46 0H-46Z" fill="#e39974"/></g>
+ {cfg.environment==='office'&&<g fill="#e5b474"><path d="M730 776H1090M716 922H1090" strokeWidth="15"/>{[0,1,2,3,4].map(i=><rect key={i} x={770+43*i} y={656+12*(i%3)} width="36" height={115-12*(i%3)} fill={i%2?M:G}/>)}</g>}
+ </g>
+}
+function Accent({cfg,t,u}){
+ const {beat}=cfg,q=step(t,2.85,.4)
+ if(beat==='calendar')return <g>
+ <g transform={tr(246,840,0.9,-7+2*sin(t*3))} strokeWidth="8"><rect x="-126" y="-156" width="252" height="304" rx="32" fill={I}/><rect x="-135" y="-169" width="252" height="304" rx="32" fill={P}/><path d="M-135 -79v-56q0 -34 34 -34H83q34 0 34 34v56Z" fill={q<.5?M:R}/><path d="M-71 -195v56M54 -195v56" strokeWidth="19"/><g transform={'scale(1 '+Math.abs(1-2*q)+')'}><Tx x={-9} y={31} size={77}>{cfg.calendar[q<.5?0:1]}</Tx><path d={q<.5?'M-57 73l28 26 63 -51':'M-34 57l54 45M20 57l-54 45'} stroke={q<.5?D:R} fill="none" strokeWidth="14"/></g></g>
+ <g transform={tr(812,1050,1,6)} strokeWidth="8"><rect x="-112" y="-86" width="224" height="300" rx="40" fill={P}/><rect x="-115" y="-106" width="230" height="48" rx="15" fill={M}/>{Array.from({length:6},(_,j)=><Coin key={j} x={j%2?43:-43} y={155-Math.floor(j/2)*68-410*step(t,3.04+j*.09,.55)} k={.68*(1-step(t,3.24+j*.09,.33))} r={j*17}/>)}</g></g>
+ if(beat==='pressure')return <g transform={tr(813,973,pop(t,.24),8)} strokeWidth="8"><rect x="-56" y="-202" width="112" height="404" rx="50" fill={P}/><rect x="-37" y={178-351*step(t,.2,2.2)} width="74" height={351*step(t,.2,2.2)+1} rx="34" fill={u>0?R:G}/><Tx x={0} y={-229} size={88} color={R}>!</Tx></g>
+ if(beat==='notification'&&t<2.05)return <g transform={tr(665+530*step(t,1.63,.42),915,pop(t,.01),6+sin(t*28)*2)} strokeWidth="10">
+ <rect x="-181" y="-320" width="362" height="640" rx="54" fill={I}/><rect x="-161" y="-297" width="322" height="586" rx="42" fill="#ffedcb"/><path d="M-50 -271H50" strokeWidth="20"/><Tx x={0} y={-142} size={52}>{cfg.promo}</Tx>
+ <circle r="104" cy="12" fill={R}/><Tx x={0} y={56} size={131} color={P}>%</Tx><Card x={0} y={194} w={395} h={94} c={G} label="Promo kilat!" k={pop(t,.4)} r={-9}/></g>
+ if(beat==='milestones')return <g>{[0,1,2,3].map(j=><g key={j} transform={tr(145+j*154,1280,pop(t,.58+j*1.36))}><Coin x={0} y={-55*Math.abs(sin(t*4))} k={.67} r={-10}/></g>)}</g>
+ if(beat==='celebrate')return <g>{Array.from({length:32},(_,i)=>{let z=step(t,3.62+(i%4)*.045,1.28);return <rect key={i} transform={tr(516+Math.cos(i*4)*540*z,1200-(420+i%6*85)*sin(z*2.7)+125*z,step(z,0,.08),i*31+z*260)} width="16" height="39" rx="5" stroke="none" fill={[R,M,G,D][i%4]}/>})}</g>
+ return null
+}
+function Bridge({cfg,t}){
+ const p=step(t,4.72,.28)
+ if(cfg.transition==='coin'&&t>4.48||cfg.incoming==='coin'&&t<.42){
+ const z=t>4.48?t-5:t
+ return <Coin x={z<0?L(710,540,step(z,-.52,.52)):L(540,230,step(z,0,.42))} y={z<0?L(1060,940,step(z,-.52,.52)):L(940,1040,step(z,0,.42))} k={z<0?step(z,-.52,.52)**3*24:(1-step(z,0,.42))**3*24} r={z*240}/>
+ }
+ return <g>{cfg.transition==='page'&&<path d={'M'+(1340-p*1380)+' 0h1400v1920H'+(1100-p*1380)+'Z'} fill={G} stroke="none"/>}{cfg.incoming==='page'&&t<.3&&<rect width="1180" height="1920" x={-1180*step(t,0,.3)} fill={G} stroke="none"/>}</g>
+}
+
+
+function Stage({s,time,cfg}){
  const {componentId:id,character,labels=[],values=[],at}=s.actions[0]
  const d=s.end-s.start,p=(time-s.start)/d,t=p*6,u=(time-at)*6/d
- const cam=s.camera.movement,zoom=cam==='push'?1+p*.045:cam==='pull'?1.045-.045*p:1
+ const cam=s.camera.movement,zoom=cfg?1+(cfg.zoom-1)*step(cam==='pull'?1-p:p,0,.96):cam==='push'?1+p*.045:cam==='pull'?1.045-.045*p:1
  const x=(cam==='pan-left'?-1:cam==='pan-right'?1:0)*(p-.5)*72
- const args={id,t,u,labels,values,partner:s.visibleCharacters[1]}
+ const args={id,t,u,beat:cfg?.beat,labels,values,partner:s.visibleCharacters[1]}
  return <Cast.Provider value={character}><g transform={tr(x+510*(1-zoom),950*(1-zoom),zoom)}>
- <Backdrop env={s.setting.environmentId}/>
+ <Backdrop env={cfg?.environment??s.setting.environmentId}/>
  {shopping[id]?<Shopping id={id} time={time} scene={s} Actor={Actor} labels={labels}/>:id==='ST04'||id==='ST05'?<Work {...args} busy={u} u={id==='ST04'?-10:u}/>:
  id==='ST06'?<Shop {...args} rise={u-1}/>:
  id==='ST07'?<Graph {...args}/>:
@@ -179,6 +213,7 @@ function Stage({s,time}){
  id==='ST12'?<Vault {...args}/>:
  id==='ST13'?<Vote {...args}/>:
  ['ST14','ST15','ST16','ST17'].includes(id)?<Board {...args}/>:<Solo {...args}/>}
+ {cfg&&<Accent cfg={cfg} t={5*p} u={u}/>}
  </g></Cast.Provider>
 }
 function Subtitles({cue,time,caption,safe}){
@@ -192,16 +227,22 @@ function Subtitles({cue,time,caption,safe}){
  return <div style={{position:'absolute',top:caption.y*.84375-56,left:safe.x*.84375,right:1080-(safe.x+safe.w)*.84375,textAlign:'center'}}><div style={{display:'inline-block',padding:'13px 28px 17px',borderRadius:20,background:'#172f49',fontSize:Math.min(caption.font_size*.84375,1360/group.join(' ').length),fontWeight:700,whiteSpace:'nowrap'}}>
  {group.map((w,i)=><span key={i} style={{color:active===i+first?G:'white'}}>{i?' ':''}{w}</span>)}</div></div>
 }
-function Film({plan}){
- const clock=useCurrentFrame()/30,{book,anchors:at,caption,safe}=plan.director
+export function MapperFrame({plan,clock}){
+ const {book,anchors:at,caption,safe}=plan.director
  const sc=book.scenes.find(s=>clock>=s.start&&clock<s.end),n=book.scenes.indexOf(sc)+1,t=clock-sc.start
+ const rows=plan.director.visual?.scenes,cfg=rows?.[n-1],phase=5*t/(sc.end-sc.start)
  const cue=plan.cues.find(c=>clock>=c.start&&clock<c.end)
  const {tag,title:a,subtitle:b}=sc.overlay
  const titleT=t,modern=!!shopping[sc.actions[0].componentId],I=modern?'#1F3552':'#172f49',G=modern?'#D99B52':'#ffbf4e',D=modern?'#6E472B':'#23695c'
  return <AbsoluteFill style={{background:modern?'#F2DEC4':'#fff4df',color:P,fontFamily:font}}>
  <svg width="1080" height="1920" viewBox="0 0 1080 1920" stroke={I} strokeWidth="10" strokeLinecap="round" strokeLinejoin="round">
- <defs><pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 52V0H52" stroke="#987849" strokeWidth="2" opacity=".115" fill="none"/></pattern></defs>
+ <defs><radialGradient id="shade" r="71%"><stop offset="23%" stopColor="#965326" stopOpacity="0"/><stop offset="75%" stopColor="#955420" stopOpacity=".09"/><stop offset="100%" stopColor="#633518" stopOpacity=".29"/></radialGradient><pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M0 52V0H52" stroke="#987849" strokeWidth="2" opacity=".115" fill="none"/></pattern></defs>
  <rect width="1080" height="1920" fill="url(#grid)" stroke="none"/>
+ {cfg&&<>
+   <rect width="1080" height="1920" fill="url(#shade)" stroke="none"/>
+   <Atmos cfg={cfg} t={phase}/>
+   <g stroke="none">{rows.length<=32?rows.map((r,i)=><rect key={r.scene} x={96+888*i/rows.length} y="119" width={888/rows.length-10} height="10" rx="5" fill={i<n?D:'#decbad'}/>):<rect x="96" y="119" width={888*n/rows.length} height="10" rx="5" fill={D}/>}</g>
+ </>}
  <g transform={tr(0,30*(1-pop(titleT+.09)))} opacity={step(titleT,-.08,.28)}>
  <path d="M95 168Q283 151 494 164L489 218Q249 213 93 226Z" fill={G} stroke="none"/>
  <Tx x={104} y={204} align="start" color={I} size={Math.min(32,556/tag.length)}>{tag}</Tx>
@@ -209,9 +250,11 @@ function Film({plan}){
  <Tx x={88} y={432} align="start" size={Math.min(82,1180/b.length)} color={D}>{b}</Tx>
  <path d="M100 461Q388 444 674 458" fill="none" stroke={G} strokeWidth="11" pathLength="1" strokeDasharray="1" strokeDashoffset={1-step(titleT,.06,.5)}/>
  </g>
- <Palette.Provider value={modern}><Stage s={sc} time={clock}/></Palette.Provider>
+ <Directed.Provider value={!!cfg}><Palette.Provider value={modern}><Stage s={sc} time={clock} cfg={cfg}/></Palette.Provider></Directed.Provider>
+ {cfg&&<Bridge cfg={cfg} t={phase}/>}
  </svg>
  <Subtitles cue={cue} time={clock} caption={caption} safe={safe}/>
  </AbsoluteFill>
 }
+function Film({plan}){return <MapperFrame plan={plan} clock={useCurrentFrame()/30}/>}
 registerRoot(()=> <Composition id="Reel" component={Film} width={1080} height={1920} fps={30} durationInFrames={30} calculateMetadata={({props})=>({durationInFrames:Math.round(props.plan.duration*30)})}/>)

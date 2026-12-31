@@ -40,6 +40,7 @@ try {
  $story=$parts['storyboard.json']|ConvertFrom-Json
  $manifest=$parts['asset-manifest.json']|ConvertFrom-Json
  if($story.mode -ne 'plan-only' -or $story.schemaVersion -ne '1.0.0' -or $story.episodeSlug -ne $manifest.episodeSlug -or $story.multiVoice -or $story.voiceId -notmatch '^[0-9a-f]{32}$' -or $story.fps -ne 30 -or !$story.scenes.Count){throw 'Periksa versi, format, episode atau suara. Hanya plan-only satu suara.'}
+ if($null -ne $story.visualDirection -and ($Style -or $v2 -or $story.catalogVersion.animations -ne '1.1.0')){throw 'visualDirection hanya untuk Mapper 1.1.0 tanpa override Director'}
  $isLibrary=$story.catalogVersion.animations -in @('1.0.0','1.1.0')
  if($v2 -and (!$isLibrary -or ($Style -and $Style -ne $story.director.style))){throw 'Gaya v2 sudah ditetapkan AGY. Sesuaikan paket terlebih dahulu.'}
  if($isLibrary){

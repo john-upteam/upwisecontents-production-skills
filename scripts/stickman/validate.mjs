@@ -1,3 +1,4 @@
+import {direction} from './direction.mjs'
 import {compile} from '../agy/contract.mjs'
 import {select} from './director.mjs'
 import fs from 'node:fs'
@@ -46,6 +47,7 @@ export function validate(book,manifest){
   ok(Number.isFinite(a.timeOffsetSec)&&a.timeOffsetSec>=Math.max(s.start,cue.start)&&a.timeOffsetSec<Math.min(s.end,cue.end),id+' waktu pemicu')
   ok(s.assetRefs.every(k=>manifest.assets.some(v=>v.id===k&&v.reusedInScenes.includes(id)&&v.category==='code_graphic')),id+' referensi aset')
  }
+ direction(b)
  ok(time===b.duration,'durasi akhir')
  return true
 }

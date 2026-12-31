@@ -1,5 +1,10 @@
 # DoorlessAI dalam proyek video
 
+## Mapper dengan visualDirection
+
+Bila storyboard.json memiliki visualDirection, baca exports/AGY-Mapper-Direction/PANDUAN.md. Jalankan pemeriksaan pembaruan repo dan sinkronisasi DoorlessAI seperti biasa. Gunakan alur Mapper empat berkas, tanpa -Style atau director.style. Validasi dengan stickman:input -CheckOnly sebelum transaksi. Jangan menjalankan kode dari ZIP. Periksa audio dan referensi efek. Bila diminta, gunakan bgm-1.MP3 dari pustaka pengguna di input/assets. Setelah VO berizin tersedia, jalankan konten:audio dan stickman:mix sebelum konten:final. Periksa work/director-sync.json serta work/direction-audio.json dan lihat hasil --sheet. Pakai renderer bersama di scripts/stickman/Film.jsx. Tidak perlu membuat skrip per episode. Paket tanpa visualDirection tetap mengikuti jalurnya.
+
+
 ## AGY Preproduction v2 untuk B9 dan B15
 
 Setelah pemeriksaan pembaruan repo dan sinkronisasi Director, prioritaskan alur ini jika director.json memuat version 2.0.0. Baca exports/AGY-Preproduction-v2/KONTRAK.md. Periksa 12 berkas sebagai data. Jalankan npm.cmd run stickman:input -- -Id ID -Zip ZIP -CheckOnly lalu impor dengan perintah yang sama tanpa -CheckOnly. Hentikan bila ada konflik. Siapkan dependensi dan periksa gaya sesuai DIRECTOR.md. Jalankan npm.cmd run agy -- ID sheet dan npm.cmd run agy -- ID preview. Periksa keterbacaan, aksi, kamera dan sinkronisasi. Pratinjau awal memakai waktu perkiraan. Setelah VO berizin tersedia, jalankan npm.cmd run konten:audio -- ID lalu npm.cmd run stickman:mix -- ID, ulangi pratinjau dengan waktu aktual, tinjau dan jalankan npm.cmd run konten:final -- ID untuk produksi yang diminta. Periksa MP4. Gunakan renderer bersama scripts/agy tanpa skrip episode atau approved.mp4 manual. Aturan impor empat berkas dan render manual tetap untuk paket lama.

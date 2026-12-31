@@ -1,0 +1,5 @@
+Perbarui skill konten-ig-stickman untuk jalur Stickman Mapper ST01–ST26. Gunakan PANDUAN.md, visualDirection.json dan contoh-mapper.zip dalam lampiran sebagai acuan format data. Jangan menjalankan kode dari arsip. Simpan perubahan di skill aktif setelah mencadangkan versi lama. Pertahankan gaya lain, presenter dan alur AGY v2.
+
+Untuk Mapper 1.1.0, tambahkan visualDirection versi 1 di akar storyboard.json dan tetap hasilkan ZIP empat berkas. Pilih latar, kamera, aksi, transisi, pemicu suara dan audio sesuai topik. Pakai beat none untuk aksi dasar. Gunakan variasi khusus hanya jika cocok. Jangan memasukkan director.style, musik atau berkas kelima. Uji setiap pemicu terhadap cue SRT dan periksa urutan, keterbacaan, angka dan kesinambungan visual.
+
+Buat satu episode uji bertopik baru serta laporkan lokasi skill dan hasil validasi. Jangan memesan VO, merender atau memakai kredit.

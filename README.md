@@ -1,5 +1,12 @@
 # Upwise Contents Production Skills
 
+## Arahan visual otomatis untuk ST01–ST26
+
+Unggah [paket AGY Mapper](exports/AGY-Mapper-Direction.zip) ke AGY dan kirim [prompt pembaruan](exports/AGY-Mapper-Direction/PROMPT-AGY.txt). Gunakan [panduan](exports/AGY-Mapper-Direction/PANDUAN.md) dan [contoh ZIP](exports/AGY-Mapper-Direction/contoh-mapper.zip) untuk membuat data baru.
+
+Di Codex, lampirkan ZIP episode dan tulis “Proses ZIP Mapper ini sesuai visualDirection dan narator yang tercantum.” Ikuti alur validasi, izin VO dan render yang biasa. Paket empat berkas dengan storyboard.visualDirection versi 1 memakai kamera, latar, transisi dan efek berbasis kata secara otomatis. Setiap komponen tetap mempunyai animasi dasarnya. Sembilan komponen memiliki variasi tambahan. Musik bgm-1.MP3 hanya dibaca dari input/assets lokal. Gunakan audio none bila tidak ingin musik. Paket klasik tanpa arahan dan alur Director B9/B15 tetap tersedia.
+
+
 ## AGY Preproduction v2
 
 Untuk B9 Whiteboard Animation dan B15 Storybook Economics, unggah [ZIP pembaruan](exports/AGY-Preproduction-v2.zip) ke AGY dan kirim [prompt pemasangan](exports/AGY-Preproduction-v2/PROMPT-UPDATE-AGY.txt). AGY menyusun 12 berkas sesuai [kontrak](exports/AGY-Preproduction-v2/KONTRAK.md). Kirim ZIP episode yang dihasilkan ke Codex dengan pesan “Proses ZIP AGY v2 ini dan buat pratinjau sesuai gaya dan narator di paket.” Codex memeriksa pembaruan dan memakai renderer bersama. Tidak perlu membuka terminal.
